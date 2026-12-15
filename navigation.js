@@ -1,77 +1,44 @@
-(()=>{
- const nav=document.querySelector('#kim-header nav')
- if(!nav)return
- const links=[...nav.querySelectorAll('a')]
- const active=nav.querySelector('[aria-current="page"]') || links[0]
- if(!active)return
- const pill=document.createElement('span')
- pill.className='nav-pill'
- pill.setAttribute('aria-hidden','true')
- pill.style.backdropFilter='none'
- pill.style.willChange='transform'
- nav.prepend(pill)
- const reduced=matchMedia('(prefers-reduced-motion: reduce)')
- let target,slide,pending
-
- function move(link,instant=false){
-  if(!instant && (target===link || pending))return
-  const r=link.getBoundingClientRect(),n=nav.getBoundingClientRect()
-  const x=r.left-n.left-nav.clientLeft+nav.scrollLeft
-  const y=r.top-n.top-nav.clientTop
-  const transform='translate3d('+x+'px,'+y+'px,0)'
-  const width=r.width+'px'
-  // Retarget from the visible position, even during rapid pointer movement.
-  const current=pill.getBoundingClientRect()
-  const fromX=current.left-n.left-nav.clientLeft+nav.scrollLeft
-  const fromY=current.top-n.top-nav.clientTop
-  slide?.cancel()
-  slide=null
-  target=link
-  Object.assign(pill.style,{transform,width,height:r.height+'px'})
-  if(instant || reduced.matches || !pill.animate)return
-  slide=pill.animate([
-   {transform:'translate3d('+fromX+'px,'+fromY+'px,0)',width:current.width+'px'},
-   {transform,width}
-  ],{duration:260,easing:'cubic-bezier(.25,.65,.3,1)'})
- }
-
- function align(){
-  move(pending||active,true)
-  if(nav.scrollWidth>nav.clientWidth)
-   nav.scrollLeft=target.offsetLeft+(target.offsetWidth-nav.clientWidth)/2
- }
- align()
- const observer=new ResizeObserver(()=>{
-  if(!pending)move(target,true)
- })
- observer.observe(nav)
- links.forEach(link=>{
-  observer.observe(link)
-  link.addEventListener('pointerenter',e=>{
-   if(e.pointerType!=='touch')move(link)
+(()=>{
+ const nav=document.querySelector('.top nav')
+ if(nav){
+  const pill=document.createElement('span');pill.className='nav-pill';pill.setAttribute('aria-hidden','true');nav.prepend(pill)
+  const links=[...nav.querySelectorAll('a')],active=links.find(a=>a.classList.contains('on'))||links[0]
+  let slide
+  function move(a,animate=true){
+   if(!a)return
+   const r=a.getBoundingClientRect(),n=nav.getBoundingClientRect()
+   const target='translate('+(r.left-n.left-nav.clientLeft+nav.scrollLeft)+'px,'+(r.top-n.top-nav.clientTop)+'px)'
+   const from=getComputedStyle(pill).transform,oldWidth=getComputedStyle(pill).width
+   slide?.cancel()
+   pill.style.transform=target;pill.style.width=r.width+'px';pill.style.height=r.height+'px'
+   if(animate&&!reduced&&from!=='none'){
+    slide=pill.animate([{transform:from,width:oldWidth},{transform:target,width:r.width+'px'}],{duration:500,easing:'cubic-bezier(.22,1,.36,1)'})
+   }
+  }
+
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+  let navigating=false,width=nav.clientWidth
+  move(active,false)
+  links.forEach((a,i)=>{
+   a.addEventListener('pointerenter',()=>{if(!navigating)move(a)})
+   a.addEventListener('focus',()=>{if(!navigating)move(a)})
+   a.addEventListener('click',e=>{
+    if(e.defaultPrevented||a.target||a.hasAttribute("download")||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return
+    e.preventDefault();if(navigating)return
+    navigating=true;move(a)
+    nav.classList.add('glass-travel')
+    setTimeout(()=>location.assign(a.href),reduced?0:510)
+   })
+  })
+  nav.addEventListener('pointermove',e=>{
+   const r=nav.getBoundingClientRect();nav.style.setProperty('--light-x',(e.clientX-r.left)+'px')
+  })
+  nav.addEventListener('pointerleave',()=>{if(!navigating)move(active)})
+  nav.addEventListener('focusout',()=>requestAnimationFrame(()=>{if(!navigating&&!nav.contains(document.activeElement))move(active)}))
+  window.addEventListener('pageshow',e=>{
+   if(e.persisted){navigating=false;nav.classList.remove('glass-travel');move(active,false)}
   })
-  link.addEventListener('focus',()=>move(link))
-  link.addEventListener('click',e=>{
-   if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||link.target||link.hasAttribute('download'))return
-   if(pending){e.preventDefault();return}
-   move(link)
-   // Only finish the remaining movement. A settled hover navigates immediately.
-   if(!slide || slide.playState==='finished' || reduced.matches)return
-   e.preventDefault()
-   pending=link
-   const go=()=>{
-    if(pending!==link)return
-    pending=null
-    location.assign(link.href)
-   }
-   slide.finished.then(go,go)
-  })
- })
- nav.addEventListener('pointerleave',()=>move(active))
- nav.addEventListener('focusout',()=>requestAnimationFrame(()=>{
-  if(!nav.contains(document.activeElement))move(active)
- }))
- window.addEventListener('pageshow',e=>{
-  if(e.persisted){pending=null;align()}
- })
+  new ResizeObserver(()=>{if(nav.clientWidth!==width){width=nav.clientWidth;move(active,false)}}).observe(nav)
+
+ }
 })()
