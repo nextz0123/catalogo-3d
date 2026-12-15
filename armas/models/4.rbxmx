@@ -1,0 +1,178 @@
+<roblox version="4"><External>null</External><External>nil</External><Item class="Part" referent="RBX90933">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-103.058914184570</X>
+<Y>179.753631591797</Y>
+<Z>63.276607513428</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<bool name="CanTouch">false</bool>
+<Color3 name="Color">
+<R>0.972549021244</R>
+<G>0.972549021244</G>
+<B>0.972549021244</B>
+</Color3>
+<bool name="Massless">true</bool>
+<string name="Name">BHandle</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+</Properties>
+<Item class="Weld" referent="RBX90934">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000000000</X>
+<Y>0.000000000000</Y>
+<Z>-2.300003051758</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>-1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">t</string>
+<Ref name="Part0">RBX90933</Ref>
+<Ref name="Part1">RBX90935</Ref>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX90936">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000000000</X>
+<Y>-1.000000000000</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">motor</string>
+<Ref name="Part1">RBX90933</Ref>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX90935">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-103.058914184570</X>
+<Y>179.753631591797</Y>
+<Z>60.976604461670</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>-1.000000000000</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<bool name="CanTouch">false</bool>
+<Color3 name="Color">
+<R>0.862745106220</R>
+<G>0.980392158031</G>
+<B>1.000000000000</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.480000019073</X>
+<Y>0.119999885559</Y>
+<Z>1.980000019073</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">272</token>
+<Content name="MeshId"><url>rbxassetid://4118164980</url></Content>
+<string name="Name">Sword</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="Size">
+<X>1.191541790962</X>
+<Y>0.297389835119</Y>
+<Z>5.842056274414</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://4118165025</url></Content>
+<float name="Transparency">1.000000000000</float>
+</Properties>
+<Item class="SurfaceAppearance" referent="RBX90937">
+<Properties>
+<Content name="ColorMap"><url>rbxassetid://138995599014611</url></Content>
+<Content name="TexturePack"><url>rbxassetid://90969447629893</url></Content>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX90938">
+<Properties>
+<Vector3 name="Acceleration">
+<X>0.000000000000</X>
+<Y>9.900000572205</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+<float name="Drag">3.000000000000</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="Lifetime">1 1 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<float name="Rate">100.000000000000</float>
+<NumberSequence name="Size">0 0.99 0 1 0.99 0 </NumberSequence>
+<NumberRange name="Speed">1.65 1.65 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxasset://textures/particles/fire_main.dds</url></Content>
+<NumberSequence name="Transparency">0 0 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX90939">
+<Properties>
+<Vector3 name="Acceleration">
+<X>0.000000000000</X>
+<Y>9.900000572205</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+<float name="Drag">5.000000000000</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">0.01 0.01 </NumberRange>
+<token name="FlipbookLayout">1</token>
+<bool name="FlipbookStartRandom">true</bool>
+<NumberRange name="Lifetime">0.5 0.75 </NumberRange>
+<float name="LightEmission">0.800000011921</float>
+<string name="Name">Number</string>
+<float name="Rate">50.000000000000</float>
+<NumberSequence name="Size">0 0.495 0 1 0.495 0 </NumberSequence>
+<NumberRange name="Speed">1.65 4.95 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<NumberSequence name="Squash">0 -3 0 0.0798005 -0.4875 0 0.174564 1.5 0 0.224439 0.6375 0 0.304239 -0.1875 0 1 0 0 </NumberSequence>
+<Content name="Texture"><url>rbxassetid://76589283603180</url></Content>
+<NumberSequence name="Transparency">0 0 0 0.625935 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">0.250000000000</float>
+</Properties>
+</Item>
+</Item>
+</Item>
+<SharedStrings><SharedString md5="RjhBNUU3RDhGNTY0OTg2Rg==">Q1NHUEhTAAAAAEJMT0NL</SharedString>
+</SharedStrings></roblox>

@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-117",
+    "collection": "bonecos",
+    "source_id": 117,
+    "name": "Bounty Hunter",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#117",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-117.json",
+    "license": null,
+    "original_name": "bounty_hunter",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "One Piece"
+    ],
+    "anime": "One Piece",
+    "character": "Roronoa Zoro",
+    "description": "Modelo de personagem ou objeto do catálogo. 27/27 peças  ·  1 material aproximado",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / bounty_hunter"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 27,
+      "original_parts_total": 27,
+      "rendered_parts": 27,
+      "rendered_parts_total": 27
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "approximate_materials",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "27/27 peças  ·  1 material aproximado"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-52"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/117.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1697092,
+        "sha256": "85aaf687c56f3443189d0ad85b02dec7054cb2154879e4277b8d443f963818ac"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0117%20-%20bounty_hunter.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 57971,
+        "sha256": "5ccfb76a7fb9591f1a3bac24cf88cf365bc647a0543e01a6f7d474a93c8b1a01"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/117.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "bounty_hunter",
+      "rigging": "static_representation"
+    }
+  }
+}

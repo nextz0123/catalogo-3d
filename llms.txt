@@ -1,0 +1,20 @@
+# Kim Library
+
+> Acervo de modelos 3D de anime, roupas, armas e VFX. Leia disponibilidade e avisos de qualidade antes de escolher arquivos.
+
+## Índices
+
+- [Vault completo](https://nextz0123.github.io/catalogo-3d/vault/index.json)
+- [Documentação dos dados](https://nextz0123.github.io/catalogo-3d/vault/README.md)
+- [Bonecos](https://nextz0123.github.io/catalogo-3d/vault/bonecos.json)
+- [Roupas](https://nextz0123.github.io/catalogo-3d/vault/roupas.json)
+- [Armas](https://nextz0123.github.io/catalogo-3d/vault/armas.json)
+- [VFX](https://nextz0123.github.io/catalogo-3d/vault/vfx.json)
+- [Referências em três vistas](https://nextz0123.github.io/catalogo-3d/vault/references/index.json)
+
+## Skills
+
+- [Consultar e baixar recursos](https://nextz0123.github.io/catalogo-3d/skills/kim-library-vault/SKILL.md)
+- [Modelar com referências](https://nextz0123.github.io/catalogo-3d/skills/kim-library-modeling/SKILL.md)
+
+Os downloads GLB são exportações estáticas do visualizador. Materiais aproximados, adaptações e partes ausentes são identificados nos registros. VFX usam o mecanismo Roblox e não têm uma animação Blender equivalente neste acervo. O catálogo não especifica uma licença de reutilização dos assets.

@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "roupas-68",
+    "collection": "roupas",
+    "source_id": 68,
+    "name": "Fire Mage",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#68",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/roupas-68.json",
+    "license": null,
+    "original_name": "fire_mage",
+    "categories": [
+      "Conjuntos",
+      "Túnicas e mantos",
+      "Cabeça e rosto",
+      "Cintos e bolsas"
+    ],
+    "tags": [
+      "Conjuntos",
+      "Túnicas e mantos",
+      "Cabeça e rosto",
+      "Cintos e bolsas",
+      "KonoSuba"
+    ],
+    "anime": "KonoSuba",
+    "character": "Megumin",
+    "description": "Roupa ou conjunto do catálogo. 7/7 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / fire_mage"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 7,
+      "original_parts_total": 7,
+      "rendered_parts": 7,
+      "rendered_parts_total": 7
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "7/7 peças"
+      ]
+    },
+    "relations": {
+      "body": "bonecos-136"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/68.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 658068,
+        "sha256": "bad2f9321824697140fc3aec9230c8ce04c53b2cca4ed6c6fe41b3ea4f436b5d"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/roupas/Modelos/Conjuntos/0068%20-%20fire_mage.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 13791,
+        "sha256": "3d990bd2d4c4b87febb2b267ed1dca73bdde5cc00393021690b4cdcfadf5a0df"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/roupas/Visualizador/68.webp",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-68-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-68-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-68-back.png"
+      },
+      "reference_set_url": "https://nextz0123.github.io/catalogo-3d/vault/references/index.json"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "clothing",
+      "selected_view": "Só a roupa",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "fire_mage",
+      "rigging": "static_representation"
+    }
+  }
+}

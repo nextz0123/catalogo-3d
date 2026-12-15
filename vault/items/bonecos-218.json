@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-218",
+    "collection": "bonecos",
+    "source_id": 218,
+    "name": "Traitor Ninja",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#218",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-218.json",
+    "license": null,
+    "original_name": "traitor_ninja",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Naruto"
+    ],
+    "anime": "Naruto",
+    "character": "Sasuke Uchiha",
+    "description": "Modelo de personagem ou objeto do catálogo. 24/25 peças  ·  1 material aproximado  ·  Prévia parcial",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / traitor_ninja"
+    },
+    "availability": {
+      "geometry": "partial",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 24,
+      "original_parts_total": 25,
+      "rendered_parts": 24,
+      "rendered_parts_total": 25
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "geometry_partial",
+        "approximate_materials",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "24/25 peças  ·  1 material aproximado  ·  Prévia parcial"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-133"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/218.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1356976,
+        "sha256": "54846b0f157b3e426186d520fed43c7021d9719a9ae66c0d3af8b7d0bc43cf16"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0218%20-%20traitor_ninja.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 53775,
+        "sha256": "8cc1d24b73503c8e5b75a80a72580af1a0bf2794452381a6e0add231a244b68e"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/218.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "traitor_ninja",
+      "rigging": "static_representation"
+    }
+  }
+}

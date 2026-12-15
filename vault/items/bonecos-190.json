@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-190",
+    "collection": "bonecos",
+    "source_id": 190,
+    "name": "Snake Ninja",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#190",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-190.json",
+    "license": null,
+    "original_name": "snake_ninja",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Naruto"
+    ],
+    "anime": "Naruto",
+    "character": "Orochimaru",
+    "description": "Modelo de personagem ou objeto do catálogo. 21/21 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / snake_ninja"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 21,
+      "original_parts_total": 21,
+      "rendered_parts": 21,
+      "rendered_parts_total": 21
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "21/21 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-114"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/190.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1542872,
+        "sha256": "8dbfdce567c1cd6d39a5b2280684e45ef5279ea3e6c319f8d4a2b989a76fab7a"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0190%20-%20snake_ninja.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 48154,
+        "sha256": "58d71a74f4ce763ff383c49df917d278569b06a71d7dc797a7f032048eac853c"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/190.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "snake_ninja",
+      "rigging": "static_representation"
+    }
+  }
+}

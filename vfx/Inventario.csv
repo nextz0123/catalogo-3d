@@ -1,0 +1,9 @@
+﻿Grupo;Nome;Caminho;Componentes;Variantes;Texturas
+Naruto;Rasengan;ReplicatedStorage/VisualEffects/Naruto/Rasengan;1099;1;338
+Naruto;UltHitFX;ReplicatedStorage/VisualEffects/Naruto/UltHitFX;22;1;13
+Naruto;HitFX;ReplicatedStorage/VisualEffects/Naruto/HitFX;18;1;16
+Naruto;BlockBreakFX;ReplicatedStorage/VisualEffects/Naruto/BlockBreakFX;3;1;3
+Zabuza;MistBlade;ReplicatedStorage/VisualEffects/Zabuza/MistBlade;632;1;170
+Zabuza;WaterTrap;ReplicatedStorage/VisualEffects/Zabuza/WaterTrap;177;1;100
+Zabuza;AreaMistFx;ReplicatedStorage/VisualEffects/Zabuza/AreaMistFx;24;1;19
+Zabuza;AreaMistMeshes;ReplicatedStorage/VisualEffects/Zabuza/AreaMistMeshes;0;1;1

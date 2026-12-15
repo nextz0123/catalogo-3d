@@ -1,0 +1,95 @@
+<roblox version="4"><External>null</External><External>nil</External><Item class="Part" referent="RBX0">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>140.267684936523</X>
+<Y>160.608001708984</Y>
+<Z>-434.929321289062</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<bool name="CanTouch">false</bool>
+<bool name="Massless">true</bool>
+<string name="Name">BlockBreakFX</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">1.000000000000</float>
+</Properties>
+<Item class="Attachment" referent="RBX1">
+<Properties>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX2">
+<Properties>
+<float name="Brightness">2.000000000000</float>
+<ColorSequence name="Color">0 1 0 0 0 1 1 0 0 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="Lifetime">0.2 0.2 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<token name="Orientation">3</token>
+<float name="Rate">1.000000000000</float>
+<NumberRange name="RotSpeed">-360 360 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 1 0 0.1 1.64013 0 0.2 2.24493 0 0.3 2.81025 0 0.4 3.33099 0 0.5 3.80074 0 0.6 4.21128 0 0.7 4.55178 0 0.8 4.80778 0 0.9 4.96068 0 1 5 0 1 5 0 </NumberSequence>
+<NumberRange name="Speed">0.01 0.01 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<NumberSequence name="Squash">0 0.1 0 1 0.1 0 </NumberSequence>
+<Content name="Texture"><url>rbxassetid://8172249266</url></Content>
+<NumberSequence name="Transparency">0 0 0 1 1 0 </NumberSequence>
+<float name="VelocityInheritance">1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX3">
+<Properties>
+<ColorSequence name="Color">0 1 0 0 0 1 1 0 0 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="Lifetime">0.1 0.2 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">1.000000000000</float>
+<float name="Rate">1.000000000000</float>
+<NumberRange name="RotSpeed">-360 360 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 2 1 0.1 2.82095 1 0.2 3.47032 1 0.3 3.97258 1 0.4 4.34935 1 0.5 4.62019 1 0.6 4.80324 1 0.7 4.91574 1 0.8 4.97457 1 0.9 4.99675 1 1 5 1 1 5 1 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://14163269969</url></Content>
+<NumberSequence name="Transparency">0 0.5 0 1 1 0 </NumberSequence>
+<float name="VelocityInheritance">1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX4">
+<Properties>
+<float name="Brightness">2.000000000000</float>
+<ColorSequence name="Color">0 1 0.52549 0.52549 0 1 1 0.52549 0.52549 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="Lifetime">0.1 0.2 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<float name="Rate">1.000000000000</float>
+<NumberRange name="RotSpeed">-360 360 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 1 0 0.1 2.44029 0 0.2 3.80109 0 0.3 5.07307 0 0.4 6.24473 0 0.5 7.30167 0 0.6 8.22537 0 0.7 8.9915 0 0.8 9.56751 0 0.9 9.91152 0 1 10 0 1 10 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13973691971</url></Content>
+<float name="TimeScale">0.500000000000</float>
+<NumberSequence name="Transparency">0 0.5 0 1 1 0 </NumberSequence>
+<float name="VelocityInheritance">1.000000000000</float>
+</Properties>
+</Item>
+</Item>
+</Item>
+</roblox>

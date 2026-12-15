@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "roupas-151",
+    "collection": "roupas",
+    "source_id": 151,
+    "name": "Wood Sage",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#151",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/roupas-151.json",
+    "license": null,
+    "original_name": "wood_sage",
+    "categories": [
+      "Conjuntos",
+      "Armaduras",
+      "Cintos e bolsas"
+    ],
+    "tags": [
+      "Conjuntos",
+      "Armaduras",
+      "Cintos e bolsas",
+      "Naruto"
+    ],
+    "anime": "Naruto",
+    "character": "Hashirama Senju",
+    "description": "Roupa ou conjunto do catálogo. 8/8 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / wood_sage"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 8,
+      "original_parts_total": 8,
+      "rendered_parts": 8,
+      "rendered_parts_total": 8
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "8/8 peças"
+      ]
+    },
+    "relations": {
+      "body": "bonecos-238"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/151.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 621732,
+        "sha256": "0ba8a8b15de8e34613bc67253711c349b4d2ba2862d15bcc2ae1c5b469c08060"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/roupas/Modelos/Conjuntos/0151%20-%20wood_sage.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 14630,
+        "sha256": "c50a1435e149bcb3f3a6c9a6ee46e4cadd68500030136c581eaea716f218a913"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/roupas/Visualizador/151.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "clothing",
+      "selected_view": "Só a roupa",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "wood_sage",
+      "rigging": "static_representation"
+    }
+  }
+}

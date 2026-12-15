@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-150",
+    "collection": "bonecos",
+    "source_id": 150,
+    "name": "Ice Princess",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#150",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-150.json",
+    "license": null,
+    "original_name": "ice_princess",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Bleach"
+    ],
+    "anime": "Bleach",
+    "character": "Rukia Kuchiki",
+    "description": "Modelo de personagem ou objeto do catálogo. 18/20 peças  ·  1 material aproximado  ·  Prévia parcial",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / ice_princess"
+    },
+    "availability": {
+      "geometry": "partial",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 18,
+      "original_parts_total": 20,
+      "rendered_parts": 18,
+      "rendered_parts_total": 20
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "geometry_partial",
+        "approximate_materials",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "18/20 peças  ·  1 material aproximado  ·  Prévia parcial"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-79"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/150.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 928848,
+        "sha256": "de157dbe1b1a25503a9654aa9a3982e3c285911138819a421434eb2b6602a115"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0150%20-%20ice_princess.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 45054,
+        "sha256": "9b14963f4de2e0effef7d22ce475c3a6581e69c875d4e66b07ab3c09f4031182"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/150.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "ice_princess",
+      "rigging": "static_representation"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-136",
+    "collection": "bonecos",
+    "source_id": 136,
+    "name": "Fire Mage",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#136",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-136.json",
+    "license": null,
+    "original_name": "fire_mage",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "KonoSuba"
+    ],
+    "anime": "KonoSuba",
+    "character": "Megumin",
+    "description": "Modelo de personagem ou objeto do catálogo. 25/25 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / fire_mage"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 25,
+      "original_parts_total": 25,
+      "rendered_parts": 25,
+      "rendered_parts_total": 25
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "25/25 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-68"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/136.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1647944,
+        "sha256": "743814257c9a246123f70fb4c205e711ca64db6ff1a883211f4e57552193365a"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0136%20-%20fire_mage.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 56113,
+        "sha256": "797e1b74fa4230ea6d657ce433f87190caf1236834a5f683b6c8d8bd7913a9fc"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/136.webp",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-back.png"
+      },
+      "reference_set_url": "https://nextz0123.github.io/catalogo-3d/vault/references/index.json"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "fire_mage",
+      "rigging": "static_representation"
+    }
+  }
+}

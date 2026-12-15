@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-182",
+    "collection": "bonecos",
+    "source_id": 182,
+    "name": "Puppet Master Shiny",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#182",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-182.json",
+    "license": null,
+    "original_name": "puppet_master_shiny",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Bleach",
+      "shiny"
+    ],
+    "anime": "Bleach",
+    "character": "Sosuke Aizen",
+    "description": "Modelo de personagem ou objeto do catálogo. 26/26 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / puppet_master_shiny"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 26,
+      "original_parts_total": 26,
+      "rendered_parts": 26,
+      "rendered_parts_total": 26
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "Provável pelo tapa-olho, correntes e traje",
+        "26/26 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-106"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/182.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1259604,
+        "sha256": "8f16fb0961c78eb27b009ec550e900070cd428fe8cf0a859a29dda12de94872a"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0182%20-%20puppet_master_shiny.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 65508,
+        "sha256": "ef03ade32076cf889c7d6a653db7400a493f4ad1ce4fc1e911bb9b95692749cb"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/182.webp",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-back.png"
+      },
+      "reference_set_url": "https://nextz0123.github.io/catalogo-3d/vault/references/index.json"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "puppet_master_shiny",
+      "rigging": "static_representation"
+    }
+  }
+}

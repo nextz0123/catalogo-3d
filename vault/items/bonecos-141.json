@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-141",
+    "collection": "bonecos",
+    "source_id": 141,
+    "name": "Flame Pirate",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#141",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-141.json",
+    "license": null,
+    "original_name": "flame_pirate",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "One Piece"
+    ],
+    "anime": "One Piece",
+    "character": "Portgas D. Ace",
+    "description": "Modelo de personagem ou objeto do catálogo. 21/21 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / flame_pirate"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 21,
+      "original_parts_total": 21,
+      "rendered_parts": 21,
+      "rendered_parts_total": 21
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "21/21 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-73"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/141.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1572640,
+        "sha256": "94c3c37b5247f01f320df9fc852a1b8a225fd502c7808c82d72c8f72c35fd592"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0141%20-%20flame_pirate.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 54853,
+        "sha256": "42f455bcc023b582d6877ae0ccbd6fab139352c7dea4f238835e9967abff77a7"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/141.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "flame_pirate",
+      "rigging": "static_representation"
+    }
+  }
+}

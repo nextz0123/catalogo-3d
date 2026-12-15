@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "vfx-60",
+    "collection": "vfx",
+    "source_id": 60,
+    "name": "Water Trap",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/vfx/#60",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/vfx-60.json",
+    "license": null,
+    "original_name": "WaterTrap",
+    "categories": [
+      "Natureza/Água",
+      "Modelos 3D/Malhas de efeitos"
+    ],
+    "tags": [
+      "Natureza/Água",
+      "Modelos 3D/Malhas de efeitos",
+      "Zabuza",
+      "ParticleEmitter",
+      "Trail",
+      "PointLight",
+      "Beam"
+    ],
+    "anime": null,
+    "character": null,
+    "description": "Grupo de VFX do catálogo. 65 conjuntos de cena.",
+    "source": {
+      "place_file": "Place_75408482168652.rbxlx",
+      "instance_path": "ReplicatedStorage/VisualEffects/Zabuza/WaterTrap",
+      "group": "Zabuza",
+      "occurrences": 1
+    },
+    "availability": {
+      "geometry": "engine_specific",
+      "glb": false,
+      "blend": false,
+      "roblox": true,
+      "available_meshes": 14,
+      "missing_mesh_ids": [
+        "4316118084"
+      ]
+    },
+    "quality": {
+      "flags": [
+        "continuous_preview_emission",
+        "external_assets_unavailable",
+        "illustrative_trails"
+      ],
+      "notes": [
+        "A prévia em loop mostra um conjunto representativo. A sequência de uma habilidade depende dos scripts e do mecanismo Roblox.",
+        "Algumas malhas estão indisponíveis e podem aparecer como volumes de referência.",
+        "Rastros usam trajetórias ilustrativas no visualizador."
+      ]
+    },
+    "relations": {},
+    "downloads": [
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/models/60.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 353740,
+        "sha256": "091e024f8bd5a74fe812bf2a0364286a417e471ae4f1d5a23622977b13114b53"
+      },
+      {
+        "format": "json",
+        "role": "scene_data",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/space/60.json",
+        "media_type": "application/json",
+        "bytes": 139572,
+        "sha256": "cd1e645cd9da26bc5d8044f06c1c1d606023341c41e9073194fee630eeec5a28"
+      },
+      {
+        "format": "json",
+        "role": "component_data",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/data/60.json",
+        "media_type": "application/json",
+        "bytes": 38288,
+        "sha256": "cc7007917b441caabd5f1140a97f9a28afc745fcd14535a010c9c30dfe33c856"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/vfx/previews/60-poster.webp",
+      "animated_preview": "https://nextz0123.github.io/catalogo-3d/vfx/previews/60.webp",
+      "sample_textures": [
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/94589378972165.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/17006147619.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/16865999711.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/74406026456360.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/70839003017395.png"
+      ]
+    },
+    "vfx": {
+      "component_counts": {
+        "ParticleEmitter": 162,
+        "Trail": 12,
+        "PointLight": 1,
+        "Beam": 2
+      },
+      "components_total": 177,
+      "groups": 65,
+      "mesh_binary_layout": {
+        "endianness": "little",
+        "header": "uint32 vertex_count",
+        "vertex": "float32 position3 normal3 uv2",
+        "indices": "uint32 triangles"
+      },
+      "meshes": [
+        {
+          "asset_id": "14425625600",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/14425625600.bin"
+        },
+        {
+          "asset_id": "15551223919",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/15551223919.bin"
+        },
+        {
+          "asset_id": "16711119976",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/16711119976.bin"
+        },
+        {
+          "asset_id": "18434669670",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/18434669670.bin"
+        },
+        {
+          "asset_id": "18651634841",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/18651634841.bin"
+        },
+        {
+          "asset_id": "4681227436",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/4681227436.bin"
+        },
+        {
+          "asset_id": "4924505990",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/4924505990.bin"
+        },
+        {
+          "asset_id": "4936753590",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/4936753590.bin"
+        },
+        {
+          "asset_id": "5423346840",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/5423346840.bin"
+        },
+        {
+          "asset_id": "5697180112",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/5697180112.bin"
+        },
+        {
+          "asset_id": "5697180531",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/5697180531.bin"
+        },
+        {
+          "asset_id": "6026288153",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/6026288153.bin"
+        },
+        {
+          "asset_id": "7722530552",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/7722530552.bin"
+        },
+        {
+          "asset_id": "8501563708",
+          "url": "https://nextz0123.github.io/catalogo-3d/vfx/geo/8501563708.bin"
+        }
+      ],
+      "viewer_engine": "Three.js spatial reconstruction"
+    }
+  }
+}

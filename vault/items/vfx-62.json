@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "vfx-62",
+    "collection": "vfx",
+    "source_id": 62,
+    "name": "Area Mist Fx",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/vfx/#62",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/vfx-62.json",
+    "license": null,
+    "original_name": "AreaMistFx",
+    "categories": [
+      "Natureza/Água",
+      "Natureza/Fumaça e névoa"
+    ],
+    "tags": [
+      "Natureza/Água",
+      "Natureza/Fumaça e névoa",
+      "Zabuza",
+      "ParticleEmitter"
+    ],
+    "anime": null,
+    "character": null,
+    "description": "Grupo de VFX do catálogo. 1 conjuntos de cena.",
+    "source": {
+      "place_file": "Place_75408482168652.rbxlx",
+      "instance_path": "ReplicatedStorage/VisualEffects/Zabuza/AreaMistFx",
+      "group": "Zabuza",
+      "occurrences": 1
+    },
+    "availability": {
+      "geometry": "engine_specific",
+      "glb": false,
+      "blend": false,
+      "roblox": true,
+      "available_meshes": 0,
+      "missing_mesh_ids": []
+    },
+    "quality": {
+      "flags": [
+        "continuous_preview_emission"
+      ],
+      "notes": [
+        "A prévia em loop mostra um conjunto representativo. A sequência de uma habilidade depende dos scripts e do mecanismo Roblox."
+      ]
+    },
+    "relations": {},
+    "downloads": [
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/models/62.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 30871,
+        "sha256": "4381b3b1d16c56e01d65c67445c1cd1c9078e0b6e381ba6220eae2b38a1bd09a"
+      },
+      {
+        "format": "json",
+        "role": "scene_data",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/space/62.json",
+        "media_type": "application/json",
+        "bytes": 16179,
+        "sha256": "125c5b4ea74b31d152ab5a776bcbc0848d16df4307bd1fd0cda8bd0086c20d29"
+      },
+      {
+        "format": "json",
+        "role": "component_data",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/data/62.json",
+        "media_type": "application/json",
+        "bytes": 6988,
+        "sha256": "cc7555668c154a6d5b7ad6a88651457b0f886848d61b0b09e92ad4ed9a3cffc5"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/vfx/previews/62-poster.webp",
+      "animated_preview": "https://nextz0123.github.io/catalogo-3d/vfx/previews/62.webp",
+      "sample_textures": [
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/11627083142.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/16172858603.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/16924719592.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/12906276200.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/125422171811940.png"
+      ]
+    },
+    "vfx": {
+      "component_counts": {
+        "ParticleEmitter": 24
+      },
+      "components_total": 24,
+      "groups": 1,
+      "mesh_binary_layout": {
+        "endianness": "little",
+        "header": "uint32 vertex_count",
+        "vertex": "float32 position3 normal3 uv2",
+        "indices": "uint32 triangles"
+      },
+      "meshes": [],
+      "viewer_engine": "Three.js spatial reconstruction"
+    }
+  }
+}

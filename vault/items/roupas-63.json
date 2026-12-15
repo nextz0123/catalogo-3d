@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "roupas-63",
+    "collection": "roupas",
+    "source_id": 63,
+    "name": "Elf Archer Shiny",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#63",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/roupas-63.json",
+    "license": null,
+    "original_name": "elf_archer_shiny",
+    "categories": [
+      "Conjuntos",
+      "Cabeça e rosto",
+      "Cintos e bolsas"
+    ],
+    "tags": [
+      "Conjuntos",
+      "Cabeça e rosto",
+      "Cintos e bolsas",
+      "Goblin Slayer",
+      "shiny"
+    ],
+    "anime": "Goblin Slayer",
+    "character": "High Elf Archer",
+    "description": "Roupa ou conjunto do catálogo. 3/3 peças  ·  Adaptação de Elf Archer",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / elf_archer_shiny"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 3,
+      "original_parts_total": 3,
+      "rendered_parts": 3,
+      "rendered_parts_total": 3
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "adapted_model"
+      ],
+      "notes": [
+        "3/3 peças  ·  Adaptação de Elf Archer"
+      ]
+    },
+    "relations": {
+      "body": "bonecos-130"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/63.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 229376,
+        "sha256": "541d6b93e657c6880ff6aa9f9e9f61356224fd7b0e92418f22294c30756b7586"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/roupas/Modelos/Conjuntos/0063%20-%20elf_archer_shiny.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 4263,
+        "sha256": "745f0c3c372eb63bf406b14c58b95a35a3ffde850918255c60d23a1e62d7305c"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/roupas/Visualizador/63.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "clothing",
+      "selected_view": "Só a roupa",
+      "part_names": [
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "elf_archer_shiny",
+      "rigging": "static_representation"
+    }
+  }
+}

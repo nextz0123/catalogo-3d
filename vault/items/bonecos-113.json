@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-113",
+    "collection": "bonecos",
+    "source_id": 113,
+    "name": "Berserker",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#113",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-113.json",
+    "license": null,
+    "original_name": "berserker",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Berserk"
+    ],
+    "anime": "Berserk",
+    "character": "Guts",
+    "description": "Modelo de personagem ou objeto do catálogo. 26/26 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / berserker"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 26,
+      "original_parts_total": 26,
+      "rendered_parts": 26,
+      "rendered_parts_total": 26
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "Atribuição da wiki comunitária. O visual difere do personagem.",
+        "26/26 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-50"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/113.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 2230332,
+        "sha256": "d10be888c695e856e20270f7d1f70021c764213c6fc8f18975d3c5951ee1440b"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0113%20-%20berserker.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 55989,
+        "sha256": "1715811d7858aa9484e9f6b1e7ab4de54d77b7674e12ea79967191d208a92941"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/113.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "berserker",
+      "rigging": "static_representation"
+    }
+  }
+}

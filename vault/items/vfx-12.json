@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "vfx-12",
+    "collection": "vfx",
+    "source_id": 12,
+    "name": "Hit FX",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/vfx/#12",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/vfx-12.json",
+    "license": null,
+    "original_name": "HitFX",
+    "categories": [
+      "Combate/Impactos"
+    ],
+    "tags": [
+      "Combate/Impactos",
+      "Naruto",
+      "ParticleEmitter"
+    ],
+    "anime": null,
+    "character": null,
+    "description": "Grupo de VFX do catálogo. 1 conjuntos de cena.",
+    "source": {
+      "place_file": "Place_75408482168652.rbxlx",
+      "instance_path": "ReplicatedStorage/VisualEffects/Naruto/HitFX",
+      "group": "Naruto",
+      "occurrences": 1
+    },
+    "availability": {
+      "geometry": "engine_specific",
+      "glb": false,
+      "blend": false,
+      "roblox": true,
+      "available_meshes": 0,
+      "missing_mesh_ids": []
+    },
+    "quality": {
+      "flags": [
+        "continuous_preview_emission"
+      ],
+      "notes": [
+        "A prévia em loop mostra um conjunto representativo. A sequência de uma habilidade depende dos scripts e do mecanismo Roblox."
+      ]
+    },
+    "relations": {},
+    "downloads": [
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/models/12.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 22227,
+        "sha256": "ab14f4da011da4e5d491b048f9d700421f071fe4aeba431c6461a3345473fe72"
+      },
+      {
+        "format": "json",
+        "role": "scene_data",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/space/12.json",
+        "media_type": "application/json",
+        "bytes": 10231,
+        "sha256": "e1fc65ee44da589e10d889c76cd2ee7d32c283919c2a2fe85c4c0370b4b1383c"
+      },
+      {
+        "format": "json",
+        "role": "component_data",
+        "url": "https://nextz0123.github.io/catalogo-3d/vfx/data/12.json",
+        "media_type": "application/json",
+        "bytes": 4524,
+        "sha256": "85ad44c71d7c2bec3a471bc1b5e7b436744e0c98ddd26fdc6ae4017b3282a698"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/vfx/previews/12-poster.webp",
+      "animated_preview": "https://nextz0123.github.io/catalogo-3d/vfx/previews/12.webp",
+      "sample_textures": [
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/15008670938.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/15021737014.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/13938110511.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/14985988624.png",
+        "https://nextz0123.github.io/catalogo-3d/vfx/tex/14277915348.png"
+      ]
+    },
+    "vfx": {
+      "component_counts": {
+        "ParticleEmitter": 18
+      },
+      "components_total": 18,
+      "groups": 1,
+      "mesh_binary_layout": {
+        "endianness": "little",
+        "header": "uint32 vertex_count",
+        "vertex": "float32 position3 normal3 uv2",
+        "indices": "uint32 triangles"
+      },
+      "meshes": [],
+      "viewer_engine": "Three.js spatial reconstruction"
+    }
+  }
+}

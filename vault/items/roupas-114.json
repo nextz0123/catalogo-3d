@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "roupas-114",
+    "collection": "roupas",
+    "source_id": 114,
+    "name": "Snake Ninja",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#114",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/roupas-114.json",
+    "license": null,
+    "original_name": "snake_ninja",
+    "categories": [
+      "Conjuntos",
+      "Túnicas e mantos",
+      "Cabeça e rosto",
+      "Cintos e bolsas"
+    ],
+    "tags": [
+      "Conjuntos",
+      "Túnicas e mantos",
+      "Cabeça e rosto",
+      "Cintos e bolsas",
+      "Naruto"
+    ],
+    "anime": "Naruto",
+    "character": "Orochimaru",
+    "description": "Roupa ou conjunto do catálogo. 4/4 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / snake_ninja"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 4,
+      "original_parts_total": 4,
+      "rendered_parts": 4,
+      "rendered_parts_total": 4
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "4/4 peças"
+      ]
+    },
+    "relations": {
+      "body": "bonecos-190"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/114.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 560100,
+        "sha256": "aaf14f16f4569e2090de4f1a2d1346e25fb93855d6f2bb73fd19b147ad735958"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/roupas/Modelos/Conjuntos/0114%20-%20snake_ninja.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 7349,
+        "sha256": "07f5824374138d9445d501b69e1b8635d9ac2d12949e762ff88f67ca0663c13b"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/roupas/Visualizador/114.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "clothing",
+      "selected_view": "Só a roupa",
+      "part_names": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "snake_ninja",
+      "rigging": "static_representation"
+    }
+  }
+}

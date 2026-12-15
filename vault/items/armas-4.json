@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "armas-4",
+    "collection": "armas",
+    "source_id": 4,
+    "name": "Espada · Broken",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/armas/#4",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/armas-4.json",
+    "license": null,
+    "original_name": "Espada · Broken",
+    "categories": [
+      "Espadas"
+    ],
+    "tags": [
+      "Espadas",
+      "Habilidades / VFX"
+    ],
+    "anime": null,
+    "character": null,
+    "description": "Arma extraída do arquivo salvo, com cópias agrupadas por geometria e materiais.",
+    "source": {
+      "place_file": "Place_75408482168652.rbxlx",
+      "instance_path": "ReplicatedStorage/VisualEffects/Broken/BHandle",
+      "occurrences": 14,
+      "paths": [
+        "ReplicatedStorage/VisualEffects/Broken/BHandle",
+        "ReplicatedStorage/VisualEffects/Broken/BladeLoop",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring1/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring1/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring1/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring1/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring2/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring2/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring2/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring2/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring3/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring3/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring3/Sword",
+        "ReplicatedStorage/VisualEffects/Broken/BladeStorm/Ring3/Sword"
+      ]
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": true,
+      "roblox": true,
+      "missing_mesh_ids": []
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "A textura de cor disponível é uma miniatura do asset original."
+      ]
+    },
+    "relations": {},
+    "downloads": [
+      {
+        "format": "blend",
+        "role": "model",
+        "url": "https://nextz0123.github.io/catalogo-3d/armas/blender/4.blend",
+        "media_type": "application/x-blender",
+        "bytes": 202720,
+        "sha256": "6a143bcf7b1e744c883afb0842583209b3e1daf89cde13cd506f6681803eb9c0"
+      },
+      {
+        "format": "glb",
+        "role": "model",
+        "url": "https://nextz0123.github.io/catalogo-3d/armas/blender/4.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 120096,
+        "sha256": "6235d599cdc27fb7853f9f322d8a6d22697339fc8def35458671f9e17cd8c5f9"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/armas/models/4.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 5514,
+        "sha256": "ffc57971c8de2619ca974f05323c98c8c06bca92b097d58962f3291c7b893d1b"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/armas/previews/4.webp"
+    },
+    "export": {
+      "representation": "reconstructed_geometry",
+      "scope": "weapon",
+      "rigging": "static_representation",
+      "blend_version": "5.3"
+    }
+  }
+}

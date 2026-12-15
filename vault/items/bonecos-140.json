@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-140",
+    "collection": "bonecos",
+    "source_id": 140,
+    "name": "First King Shiny",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#140",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-140.json",
+    "license": null,
+    "original_name": "first_king_shiny",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Fate",
+      "shiny"
+    ],
+    "anime": "Fate",
+    "character": "Gilgamesh",
+    "description": "Modelo de personagem ou objeto do catálogo. 26/26 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / first_king_shiny"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 26,
+      "original_parts_total": 26,
+      "rendered_parts": 26,
+      "rendered_parts_total": 26
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "26/26 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-72"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/140.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1668864,
+        "sha256": "eabf01b070d2c4c2b689c62eeaa387c999291f85967a969d06da1321cc77a680"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0140%20-%20first_king_shiny.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 66592,
+        "sha256": "a583a59e813aca36cee1177a5aca53674c951178116345dec6f3325b0098035e"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/140.webp",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-back.png"
+      },
+      "reference_set_url": "https://nextz0123.github.io/catalogo-3d/vault/references/index.json"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "first_king_shiny",
+      "rigging": "static_representation"
+    }
+  }
+}

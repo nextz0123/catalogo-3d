@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nextz0123.github.io/catalogo-3d/vault/schema.json",
+  "title": "Kim Library Vault 1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "name",
+    "updated_on",
+    "summary",
+    "collections",
+    "items"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "name": {
+      "type": "string"
+    },
+    "updated_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "collections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "count",
+          "index_url"
+        ]
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": [
+        "id",
+        "collection",
+        "source_id",
+        "name",
+        "categories",
+        "tags",
+        "viewer_url",
+        "details_url",
+        "availability",
+        "quality",
+        "downloads",
+        "references"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(bonecos|roupas|armas|vfx)-[1-9][0-9]*$"
+        },
+        "collection": {
+          "enum": [
+            "bonecos",
+            "roupas",
+            "armas",
+            "vfx"
+          ]
+        },
+        "source_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "viewer_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "details_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "availability": {
+          "type": "object",
+          "required": [
+            "geometry",
+            "glb",
+            "blend",
+            "roblox"
+          ],
+          "properties": {
+            "geometry": {
+              "enum": [
+                "available",
+                "partial",
+                "unavailable",
+                "engine_specific"
+              ]
+            },
+            "glb": {
+              "type": "boolean"
+            },
+            "blend": {
+              "type": "boolean"
+            },
+            "roblox": {
+              "type": "boolean"
+            }
+          }
+        },
+        "quality": {
+          "type": "object",
+          "required": [
+            "flags",
+            "notes"
+          ]
+        },
+        "downloads": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "format",
+              "role",
+              "url",
+              "media_type",
+              "bytes",
+              "sha256"
+            ],
+            "properties": {
+              "format": {
+                "enum": [
+                  "glb",
+                  "blend",
+                  "rbxmx",
+                  "json",
+                  "zip",
+                  "webp",
+                  "png"
+                ]
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        },
+        "references": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

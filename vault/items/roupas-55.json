@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "roupas-55",
+    "collection": "roupas",
+    "source_id": 55,
+    "name": "Curse King",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#55",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/roupas-55.json",
+    "license": null,
+    "original_name": "curse_king",
+    "categories": [
+      "Conjuntos",
+      "Túnicas e mantos",
+      "Cintos e bolsas"
+    ],
+    "tags": [
+      "Conjuntos",
+      "Túnicas e mantos",
+      "Cintos e bolsas",
+      "Jujutsu Kaisen"
+    ],
+    "anime": "Jujutsu Kaisen",
+    "character": "Ryomen Sukuna",
+    "description": "Roupa ou conjunto do catálogo. 3/3 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / curse_king"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 3,
+      "original_parts_total": 3,
+      "rendered_parts": 3,
+      "rendered_parts_total": 3
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "3/3 peças"
+      ]
+    },
+    "relations": {
+      "body": "bonecos-120"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/55.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 213684,
+        "sha256": "2822d1381f98af6a455082b8bebaf34a15d8da4177f3585148e60fd114d75296"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/roupas/Modelos/Conjuntos/0055%20-%20curse_king.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 4201,
+        "sha256": "d5c605c431ad941d6dbf85f4a00a198c85d8b4787c97ca76b1548dd2105fbcf8"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/roupas/Visualizador/55.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "clothing",
+      "selected_view": "Só a roupa",
+      "part_names": [
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "curse_king",
+      "rigging": "static_representation"
+    }
+  }
+}

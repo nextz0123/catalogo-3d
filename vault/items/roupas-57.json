@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "roupas-57",
+    "collection": "roupas",
+    "source_id": 57,
+    "name": "Cursed Vessel",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#57",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/roupas-57.json",
+    "license": null,
+    "original_name": "cursed_vessel",
+    "categories": [
+      "Conjuntos",
+      "Casacos e jaquetas"
+    ],
+    "tags": [
+      "Conjuntos",
+      "Casacos e jaquetas",
+      "Jujutsu Kaisen"
+    ],
+    "anime": "Jujutsu Kaisen",
+    "character": "Yuji Itadori",
+    "description": "Roupa ou conjunto do catálogo. 1/1 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / cursed_vessel"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 1,
+      "original_parts_total": 1,
+      "rendered_parts": 1,
+      "rendered_parts_total": 1
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "1/1 peças"
+      ]
+    },
+    "relations": {
+      "body": "bonecos-123"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/57.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 244560,
+        "sha256": "38b12c917749ce55816ca45613063f4b65a087b2895ee5cbe281d0c94aecffd7"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/roupas/Modelos/Conjuntos/0057%20-%20cursed_vessel.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 1668,
+        "sha256": "301e657cac2fe890576a356bbd6e923cb11af6012c83134fa771b0c98b791adc"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/roupas/Visualizador/57.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "clothing",
+      "selected_view": "Só a roupa",
+      "part_names": [
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "cursed_vessel",
+      "rigging": "static_representation"
+    }
+  }
+}

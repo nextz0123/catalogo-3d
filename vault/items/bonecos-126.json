@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-126",
+    "collection": "bonecos",
+    "source_id": 126,
+    "name": "Demon Fighter",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#126",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-126.json",
+    "license": null,
+    "original_name": "demon_fighter",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Demon Slayer"
+    ],
+    "anime": "Demon Slayer",
+    "character": "Akaza",
+    "description": "Modelo de personagem ou objeto do catálogo. 17/17 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / demon_fighter"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 17,
+      "original_parts_total": 17,
+      "rendered_parts": 17,
+      "rendered_parts_total": 17
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "17/17 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-60"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/126.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1503756,
+        "sha256": "20b32831f44a26a12e9c2b98a5953bcd5c81b912a99618f6a9a90104dd5a60aa"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0126%20-%20demon_fighter.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 40481,
+        "sha256": "9be54a6b75aac89e49384243fae219fc587452bc44d1d49791cc9507f1491b1a"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/126.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "demon_fighter",
+      "rigging": "static_representation"
+    }
+  }
+}

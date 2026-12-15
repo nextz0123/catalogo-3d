@@ -1,0 +1,34 @@
+.top nav a{white-space:nowrap}
+@media(min-width:761px){body.card-catalog:not(.vfx):not(.weapons) .catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){body.card-catalog:not(.vfx) main{display:block}body.card-catalog:not(.vfx) main>aside{position:static;margin:14px 0}}
+@media(max-width:590px){body header.top{padding:0 4px;justify-content:center}header.top .word,header.top .action{display:none!important}body header.top nav a.tab,body header.top nav a.tab.on{font-size:clamp(10px,2.9vw,12px);padding-inline:1.55vw}body header.top nav{gap:0;padding:3px}body.community header.top{height:auto;flex-wrap:wrap;padding:9px;gap:7px}}
+body.community{background:#060608;color:white;display:block;overflow:auto;height:auto}
+.community #login{justify-self:end}
+#hub{display:block;max-width:1120px;padding:48px 20px;min-height:84vh;height:auto;margin:auto}
+#hub h1{font:600 clamp(30px,5vw,46px)/1.1 system-ui;letter-spacing:-.05em;margin:0}
+#hub p,#hub small{font:14px/1.6 system-ui;color:#aaaaba}
+#hub .primary{background:white;color:#101014}
+#hub .hubtop{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#notice,#feed>p{padding:20px;border:1px solid #ffffff15;background:#101014;border-radius:18px;grid-column:1/-1}
+#hub label{display:grid;gap:8px;font-size:13px;margin:16px 0}
+#editor .kr{justify-content:space-between}
+#hub input{max-width:100%}
+#preview img,#feed img,#preview canvas{width:100%;height:220px;object-fit:contain;background:#17171e;border-radius:12px}
+#feed h3{overflow-wrap:anywhere}
+#feed .kcard{--x:50%;--y:20%}
+#hub #preview:empty{display:none}
+#hub .kb:disabled{cursor:default}
+.top .account-tools{display:flex;align-items:center;gap:10px;justify-self:end}
+.top #login,.login-note button{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;cursor:pointer;background:#515bd9;color:white;font:600 12px/1.2 system-ui;border:1px solid #ffffff30;border-radius:22px;padding:8px 14px;box-shadow:inset 0 1px #ffffff18;transition:background .2s,box-shadow .2s}
+.top #login:hover,.login-note button:hover{background:#5865f2;box-shadow:0 3px 20px #5865f23d}
+.top #login img{display:block;width:19px;height:19px}
+dialog.login-note{background:#121218;border:1px solid #ffffff24;color:#eeeef6;width:min(360px,90vw);border-radius:20px;margin:auto;padding:24px;font:14px/1.6 system-ui}
+.login-note p{margin:0 0 18px}
+.login-note::backdrop{background:#0009;backdrop-filter:blur(6px)}
+@media(max-width:1130px) and (min-width:591px){.top #login span{display:none}.top #login{padding:8px}}
+@media(max-width:950px){.top .account-tools .action{display:none}}
+@media(max-width:590px){body header.top:has(#login){display:flex;height:auto;flex-wrap:wrap;gap:7px;padding:8px 6px}header.top .account-tools{width:100%;justify-content:center}header.top #login{font-size:11px;padding:5px 12px}}
+.home .hero .quick{margin-bottom:20px}
+.home .free-roblox{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;margin:0 auto 34px;border-radius:32px;border:1px solid #ffffff26;color:#f5f5fa;background:linear-gradient(135deg,#ffffff10,#ffffff06);box-shadow:inset 0 1px #ffffff0f;font:500 13px/1.35 system-ui;text-decoration:none;transition:background .2s,border-color .2s}
+.home .free-roblox:hover,.home .free-roblox:focus-visible{background:#ffce7212;border-color:#ffce7266;color:#ffdc99}
+.home .free-roblox svg:last-child{opacity:.7}

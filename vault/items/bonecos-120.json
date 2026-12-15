@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-120",
+    "collection": "bonecos",
+    "source_id": 120,
+    "name": "Curse King",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#120",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-120.json",
+    "license": null,
+    "original_name": "curse_king",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Jujutsu Kaisen"
+    ],
+    "anime": "Jujutsu Kaisen",
+    "character": "Ryomen Sukuna",
+    "description": "Modelo de personagem ou objeto do catálogo. 19/19 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / curse_king"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 19,
+      "original_parts_total": 19,
+      "rendered_parts": 19,
+      "rendered_parts_total": 19
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "19/19 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-55"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/120.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1119772,
+        "sha256": "97e1dff0019e28cb7baf6b302950be49b2df9b67fdff6d7f1893a3409d4eaea7"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0120%20-%20curse_king.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 51732,
+        "sha256": "2cd5aec28920d9c1c81585cb005f7599e1f3fe10c91ae00824388169bde0c477"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/120.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "curse_king",
+      "rigging": "static_representation"
+    }
+  }
+}

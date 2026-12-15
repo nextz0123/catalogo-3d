@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-197",
+    "collection": "bonecos",
+    "source_id": 197,
+    "name": "Solo Hunter",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#197",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-197.json",
+    "license": null,
+    "original_name": "solo_hunter",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Solo Leveling"
+    ],
+    "anime": "Solo Leveling",
+    "character": "Sung Jinwoo",
+    "description": "Modelo de personagem ou objeto do catálogo. 28/28 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / solo_hunter"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 28,
+      "original_parts_total": 28,
+      "rendered_parts": 28,
+      "rendered_parts_total": 28
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "28/28 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-118"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/197.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 3050264,
+        "sha256": "8ca2f11a0a4f0f09f6e7cc0d5147662efdf2360da2ef96ef08fae4dabf2e973a"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0197%20-%20solo_hunter.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 85189,
+        "sha256": "d1a480fc259b8b2a82fd314186555b54b8b9338bbaef3562e4dddac84e1c76d9"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/197.webp",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-back.png"
+      },
+      "reference_set_url": "https://nextz0123.github.io/catalogo-3d/vault/references/index.json"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "solo_hunter",
+      "rigging": "static_representation"
+    }
+  }
+}

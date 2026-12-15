@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-177",
+    "collection": "bonecos",
+    "source_id": 177,
+    "name": "Nature Kunoichi",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#177",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-177.json",
+    "license": null,
+    "original_name": "nature_kunoichi",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Naruto"
+    ],
+    "anime": "Naruto",
+    "character": null,
+    "description": "Modelo de personagem ou objeto do catálogo. 25/25 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / nature_kunoichi"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 25,
+      "original_parts_total": 25,
+      "rendered_parts": 25,
+      "rendered_parts_total": 25
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "25/25 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-101"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/177.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1739928,
+        "sha256": "777032803e9a7765aceb30e69b0ff32bc5e7ff6203d6877f83d15f80d78380a0"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0177%20-%20nature_kunoichi.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 54328,
+        "sha256": "49ca74b2eef42d5f14805cbf7fbf152247edcc4298bfd94c73465c19ce578c05"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/177.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "nature_kunoichi",
+      "rigging": "static_representation"
+    }
+  }
+}

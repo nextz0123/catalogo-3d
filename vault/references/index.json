@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "updated_on": "2026-12-13",
+  "description": "Renders dos modelos do catálogo em frente, perfil e costas; cabelos isolados quando disponíveis.",
+  "items": [
+    {
+      "id": "bonecos-197",
+      "name": "Solo Hunter",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#197",
+      "render_notes": "28/28 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/197.glb",
+      "hair": {
+        "views": {
+          "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-hair-front.png",
+          "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-hair-side.png",
+          "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-hair-back.png"
+        },
+        "download": {
+          "format": "glb",
+          "role": "isolated_hair",
+          "url": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-197-hair.glb",
+          "media_type": "model/gltf-binary",
+          "bytes": 216780,
+          "sha256": "b0e628d749695329bf4d193e89698a5e7addce5dddc149d1650836bf96863703"
+        }
+      }
+    },
+    {
+      "id": "bonecos-140",
+      "name": "First King Shiny",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#140",
+      "render_notes": "26/26 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/140.glb",
+      "hair": {
+        "views": {
+          "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-hair-front.png",
+          "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-hair-side.png",
+          "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-hair-back.png"
+        },
+        "download": {
+          "format": "glb",
+          "role": "isolated_hair",
+          "url": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-140-hair.glb",
+          "media_type": "model/gltf-binary",
+          "bytes": 273492,
+          "sha256": "3349d38877388a29f3488b830917d334420e2683133913e42b8170843495250e"
+        }
+      }
+    },
+    {
+      "id": "bonecos-136",
+      "name": "Fire Mage",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#136",
+      "render_notes": "25/25 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/136.glb",
+      "hair": {
+        "views": {
+          "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-hair-front.png",
+          "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-hair-side.png",
+          "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-hair-back.png"
+        },
+        "download": {
+          "format": "glb",
+          "role": "isolated_hair",
+          "url": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-136-hair.glb",
+          "media_type": "model/gltf-binary",
+          "bytes": 236232,
+          "sha256": "6896e7309a924d76279e07e7ea9fa28ef57548dd5a72b39db276e4492924855d"
+        }
+      }
+    },
+    {
+      "id": "bonecos-182",
+      "name": "Puppet Master Shiny",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#182",
+      "render_notes": "26/26 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/182.glb",
+      "hair": {
+        "views": {
+          "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-hair-front.png",
+          "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-hair-side.png",
+          "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-hair-back.png"
+        },
+        "download": {
+          "format": "glb",
+          "role": "isolated_hair",
+          "url": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-182-hair.glb",
+          "media_type": "model/gltf-binary",
+          "bytes": 353968,
+          "sha256": "4105635eefca12030f0c12f009d93abbb2d8129d6e2a19c16a266bb13a223934"
+        }
+      }
+    },
+    {
+      "id": "bonecos-158",
+      "name": "Lightning Assassin",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#158",
+      "render_notes": "17/17 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-158-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-158-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-158-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/158.glb",
+      "hair": {
+        "views": {
+          "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-158-hair-front.png",
+          "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-158-hair-side.png",
+          "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-158-hair-back.png"
+        },
+        "download": {
+          "format": "glb",
+          "role": "isolated_hair",
+          "url": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-158-hair.glb",
+          "media_type": "model/gltf-binary",
+          "bytes": 560808,
+          "sha256": "b2e4279c75b6c274b9a276b60c9dd76a13c3685f2ee834accd830d2291473147"
+        }
+      }
+    },
+    {
+      "id": "bonecos-238",
+      "name": "Wood Sage",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#238",
+      "render_notes": "27/27 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-238-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-238-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-238-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/238.glb",
+      "hair": {
+        "views": {
+          "front": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-238-hair-front.png",
+          "side": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-238-hair-side.png",
+          "back": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-238-hair-back.png"
+        },
+        "download": {
+          "format": "glb",
+          "role": "isolated_hair",
+          "url": "https://nextz0123.github.io/catalogo-3d/vault/references/bonecos-238-hair.glb",
+          "media_type": "model/gltf-binary",
+          "bytes": 237700,
+          "sha256": "1fad1541ccfd1dbfed77a01c262537616a7705543e2784f0316c879a8774a923"
+        }
+      }
+    },
+    {
+      "id": "roupas-118",
+      "name": "Solo Hunter",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#118",
+      "render_notes": "3/3 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-118-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-118-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-118-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/118.glb"
+    },
+    {
+      "id": "roupas-72",
+      "name": "First King Shiny",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#72",
+      "render_notes": "8/8 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-72-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-72-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-72-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/72.glb"
+    },
+    {
+      "id": "roupas-68",
+      "name": "Fire Mage",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#68",
+      "render_notes": "7/7 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-68-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-68-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-68-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/68.glb"
+    },
+    {
+      "id": "roupas-106",
+      "name": "Puppet Master Shiny",
+      "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#106",
+      "render_notes": "9/9 peças",
+      "views": {
+        "front": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-106-front.png",
+        "side": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-106-side.png",
+        "back": "https://nextz0123.github.io/catalogo-3d/vault/references/roupas-106-back.png"
+      },
+      "glb": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/106.glb"
+    }
+  ]
+}

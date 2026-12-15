@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-116",
+    "collection": "bonecos",
+    "source_id": 116,
+    "name": "Bound Spirit",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#116",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-116.json",
+    "license": null,
+    "original_name": "bound_spirit",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Jujutsu Kaisen"
+    ],
+    "anime": "Jujutsu Kaisen",
+    "character": null,
+    "description": "Modelo de personagem ou objeto do catálogo. 16/16 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / bound_spirit"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 16,
+      "original_parts_total": 16,
+      "rendered_parts": 16,
+      "rendered_parts_total": 16
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "16/16 peças"
+      ]
+    },
+    "relations": {},
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/116.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 901684,
+        "sha256": "355de89a28bd52f7dd220ae861fbe8926eab19e9a5a0bb8b4c05bc246293c5b3"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0116%20-%20bound_spirit.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 40867,
+        "sha256": "7b27fb8d8bb1093e10c1fc0a01e2c37071c87f73cdd4e20a37922d398d48880a"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/116.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "bound_spirit",
+      "rigging": "static_representation"
+    }
+  }
+}

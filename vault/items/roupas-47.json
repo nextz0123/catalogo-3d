@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "roupas-47",
+    "collection": "roupas",
+    "source_id": 47,
+    "name": "Awakened Sorcerer",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#47",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/roupas-47.json",
+    "license": null,
+    "original_name": "awakened_sorcerer",
+    "categories": [
+      "Conjuntos",
+      "Cintos e bolsas"
+    ],
+    "tags": [
+      "Conjuntos",
+      "Cintos e bolsas",
+      "Jujutsu Kaisen"
+    ],
+    "anime": "Jujutsu Kaisen",
+    "character": "Satoru Gojo",
+    "description": "Roupa ou conjunto do catálogo. 1/1 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / awakened_sorcerer"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 1,
+      "original_parts_total": 1,
+      "rendered_parts": 1,
+      "rendered_parts_total": 1
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "1/1 peças"
+      ]
+    },
+    "relations": {
+      "body": "bonecos-110"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/47.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 112756,
+        "sha256": "b560f38c366990284b5967a028664255b98bed6592a55865c96c22bd09875b8f"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/roupas/Modelos/Conjuntos/0047%20-%20awakened_sorcerer.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 2066,
+        "sha256": "82309492b4d728dc07c5fe9d61e39cf182b71e6907245543c686d562d11700f9"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/roupas/Visualizador/47.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "clothing",
+      "selected_view": "Só a roupa",
+      "part_names": [
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "awakened_sorcerer",
+      "rigging": "static_representation"
+    }
+  }
+}

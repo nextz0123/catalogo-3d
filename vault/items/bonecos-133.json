@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-133",
+    "collection": "bonecos",
+    "source_id": 133,
+    "name": "Fire Devil Shiny",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#133",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-133.json",
+    "license": null,
+    "original_name": "fire_devil_shiny",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Fire Force",
+      "shiny"
+    ],
+    "anime": "Fire Force",
+    "character": "Shinra Kusakabe",
+    "description": "Modelo de personagem ou objeto do catálogo. 21/24 peças  ·  Adaptação de Fire Devil  ·  Prévia parcial",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / fire_devil_shiny"
+    },
+    "availability": {
+      "geometry": "partial",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 19,
+      "original_parts_total": 24,
+      "rendered_parts": 21,
+      "rendered_parts_total": 24
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "geometry_partial",
+        "adapted_model",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "21/24 peças  ·  Adaptação de Fire Devil  ·  Prévia parcial"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-65"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/133.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1387040,
+        "sha256": "5c179b708f48eed548ebafe755a965a78a9b971fdd6c6e2a735269fd3dff42aa"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0133%20-%20fire_devil_shiny.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 64189,
+        "sha256": "51d9eb1254eb74b82860eddc3960a983f6cef200c0b8b964a1ceba7887c1466c"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/133.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo adaptado",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "fire_devil_shiny",
+      "rigging": "static_representation"
+    }
+  }
+}

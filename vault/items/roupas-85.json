@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "roupas-85",
+    "collection": "roupas",
+    "source_id": 85,
+    "name": "Lightning Assassin",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/roupas/#85",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/roupas-85.json",
+    "license": null,
+    "original_name": "lightning_assassin",
+    "categories": [
+      "Conjuntos",
+      "Casacos e jaquetas"
+    ],
+    "tags": [
+      "Conjuntos",
+      "Casacos e jaquetas",
+      "Hunter x Hunter"
+    ],
+    "anime": "Hunter x Hunter",
+    "character": "Killua Zoldyck",
+    "description": "Roupa ou conjunto do catálogo. 1/1 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / lightning_assassin"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 1,
+      "original_parts_total": 1,
+      "rendered_parts": 1,
+      "rendered_parts_total": 1
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "1/1 peças"
+      ]
+    },
+    "relations": {
+      "body": "bonecos-158"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/roupas/85.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 183840,
+        "sha256": "a9d3df99f51fef7e96876f172c9a9162d953e41e70b1e5abb06079983980f619"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/roupas/Modelos/Conjuntos/0085%20-%20lightning_assassin.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 4216,
+        "sha256": "8c8013b1c9e8bd79e293ef097c7aeb43f977836338e8ef68a7090d3e67f946a0"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/roupas/Visualizador/85.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "clothing",
+      "selected_view": "Só a roupa",
+      "part_names": [
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "lightning_assassin",
+      "rigging": "static_representation"
+    }
+  }
+}

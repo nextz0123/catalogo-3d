@@ -1,0 +1,592 @@
+<roblox version="4"><External>null</External><External>nil</External><Item class="Part" referent="RBX0">
+<Properties>
+<bool name="Anchored">true</bool>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>167.028991699219</X>
+<Y>163.207870483398</Y>
+<Z>-364.486938476562</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="CanQuery">false</bool>
+<bool name="CanTouch">false</bool>
+<bool name="Massless">true</bool>
+<string name="Name">UltHitFX</string>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">1.000000000000</float>
+</Properties>
+<Item class="Attachment" referent="RBX1">
+<Properties>
+<string name="Name">Impact</string>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX2">
+<Properties>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">4.02377 4.02377 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.113792 0.216204 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">0.014999999665</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">FastShock</string>
+<token name="Orientation">2</token>
+<float name="Rate">2.010412693024</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 3 0.1 5.25903 3 0.2 7.29622 3 0.3 8.64501 3 0.4 9.62902 3 0.5 10.3741 3 0.6 10.9443 3 0.7 11.3762 3 0.8 11.6919 3 0.9 11.9023 3 1 12 3 1 12 3 </NumberSequence>
+<NumberRange name="Speed">0.019287 0.019287 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://15021737014</url></Content>
+<NumberSequence name="Transparency">0 0 0 0.0777917 0.5375 0 0.205772 0.79375 0 0.426617 0.925 0 0.702736 0.98125 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX3">
+<Properties>
+<float name="Brightness">0.600000023842</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">5.02972 5.02972 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.0910332 0.172963 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">FastShock</string>
+<token name="Orientation">2</token>
+<float name="Rate">2.513015985489</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 4 0.1 9.59788 4 0.2 12.7549 4 0.3 14.8368 4 0.4 16.353 4 0.5 17.5 4 0.6 18.3771 4 0.7 19.0413 4 0.8 19.5265 4 0.9 19.8499 4 1 20 4 1 20 4 </NumberSequence>
+<NumberRange name="Speed">0.0241087 0.0241087 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://13938110511</url></Content>
+<NumberSequence name="Transparency">0 0 0 0.426617 0.925 0 0.702736 0.98125 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX4">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.2 0.2 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">7.971614360809</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 10.0778 0 0.2 13.3927 0 0.3 15.5786 0 0.4 17.1706 0 0.5 18.375 0 0.6 19.296 0 0.7 19.9934 0 0.8 20.5028 0 0.9 20.8424 0 1 21 0 1 21 0 </NumberSequence>
+<NumberRange name="Speed">0.00298509 0.00298509 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16638843238</url></Content>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX5">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.1 0.1 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<float name="Rate">7.971614360809</float>
+<NumberRange name="Rotation">45 45 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.489089 8.74317 0 1 0 0 </NumberSequence>
+<NumberRange name="Speed">0.00298509 0.00298509 </NumberRange>
+<Content name="Texture"><url>rbxassetid://15017717512</url></Content>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX6">
+<Properties>
+<float name="Brightness">2.000000000000</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">0 0 </NumberRange>
+<token name="FlipbookMode">2</token>
+<bool name="FlipbookStartRandom">true</bool>
+<NumberRange name="Lifetime">0.222222 0.444444 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">12.362567901611</float>
+<NumberRange name="RotSpeed">-45 22.5 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 4 0.1 7.19841 4 0.2 9.56621 4 0.3 11.1276 4 0.4 12.2647 4 0.5 13.125 4 0.6 13.7828 4 0.7 14.281 4 0.8 14.6449 4 0.9 14.8874 4 1 15 4 1 15 4 </NumberSequence>
+<NumberRange name="Speed">0.00462935 0.00462935 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<NumberSequence name="Squash">0 -0.5 0 1 -0.5 0 </NumberSequence>
+<Content name="Texture"><url>rbxassetid://16631159895</url></Content>
+<NumberSequence name="Transparency">0 0.7375 0 0.0589711 0.81875 0 0.267252 0.925 0 0.526976 0.98125 0 1 1 0 </NumberSequence>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX7">
+<Properties>
+<float name="Brightness">4.000000000000</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">28.3274 28.3274 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.176637 0.529912 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Wind</string>
+<token name="Orientation">3</token>
+<float name="Rate">8.491981506348</float>
+<NumberRange name="RotSpeed">169.84 169.84 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 3.61885 0 0.2 4.80921 0 0.3 5.59415 0 0.4 6.16584 0 0.5 6.59831 0 0.6 6.92903 0 0.7 7.17946 0 0.8 7.3624 0 0.9 7.48432 0 1 7.54093 0 </NumberSequence>
+<NumberRange name="Speed">0.471308 0.471308 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://15008670938</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.118306 0 0 0.173149 0.4125 0 0.278545 0.74375 0 0.400251 0.9125 0 0.607277 0.98125 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX8">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.1 0.1 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">7.971614360809</float>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 15 0 0.1 14.8939 0 0.2 14.5095 0 0.3 13.6787 0 0.4 12.0255 0 0.5 8.74096 0 0.6 4.76167 0 0.7 2.60325 0 0.8 1.57867 0 0.9 1.12287 0 1 1 0 </NumberSequence>
+<NumberRange name="Speed">0.00298509 0.00298509 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>368.000000000000</X>
+<Y>368.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://14850810949</url></Content>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX9">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.2 0.2 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">7.971614360809</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 9.59788 0 0.2 12.7549 0 0.3 14.8368 0 0.4 16.353 0 0.5 17.5 0 0.6 18.3771 0 0.7 19.0413 0 0.8 19.5265 0 0.9 19.8499 0 1 20 0 1 20 0 </NumberSequence>
+<NumberRange name="Speed">0.00298509 0.00298509 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16638875175</url></Content>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX10">
+<Properties>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">11.9366 11.9366 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.4 0.4 </NumberRange>
+<float name="LightEmission">0.500000000000</float>
+<string name="Name">Wind</string>
+<token name="Orientation">2</token>
+<float name="Rate">3.578368425369</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 9.59788 0 0.2 12.7549 0 0.3 14.8368 0 0.4 16.353 0 0.5 17.5 0 0.6 18.3771 0 0.7 19.0413 0 0.8 19.5265 0 0.9 19.8499 0 1 20 0 1 20 0 </NumberSequence>
+<NumberRange name="Speed">0.273037 0.273037 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>45.000000000000</X>
+<Y>45.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16599202420</url></Content>
+<NumberSequence name="Transparency">0 0.6 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX11">
+<Properties>
+<float name="Brightness">3.000000000000</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">11.9366 11.9366 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.3 0.6 </NumberRange>
+<float name="LightEmission">0.500000000000</float>
+<string name="Name">Wind</string>
+<token name="Orientation">2</token>
+<float name="Rate">3.578368425369</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 5.75873 0 0.2 7.65297 0 0.3 8.90206 0 0.4 9.81179 0 0.5 10.5 0 0.6 11.0263 0 0.7 11.4248 0 0.8 11.7159 0 0.9 11.9099 0 1 12 0 1 12 0 </NumberSequence>
+<NumberRange name="Speed">0.273037 0.273037 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>35.000000000000</X>
+<Y>35.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16599022233</url></Content>
+<NumberSequence name="Transparency">0 0.8 0 1 0.8 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX12">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.2 0.2 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">7.972000122070</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 10.0778 0 0.2 13.3927 0 0.3 15.5786 0 0.4 17.1706 0 0.5 18.375 0 0.6 19.296 0 0.7 19.9934 0 0.8 20.5028 0 0.9 20.8424 0 1 21 0 1 21 0 </NumberSequence>
+<NumberRange name="Speed">0.00298509 0.00298509 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16639069372</url></Content>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX13">
+<Properties>
+<string name="Name">Impact2</string>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX14">
+<Properties>
+<float name="Brightness">5.000000000000</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">4.02377 4.02377 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.113792 0.216204 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">0.014999999665</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">FastShock</string>
+<token name="Orientation">2</token>
+<float name="Rate">2.010412693024</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 3.6943 0.1 6.47614 3.6943 0.2 8.9848 3.6943 0.3 10.6457 3.6943 0.4 11.8575 3.6943 0.5 12.775 3.6943 0.6 13.4771 3.6943 0.7 14.009 3.6943 0.8 14.3977 3.6943 0.9 14.6569 3.6943 1 14.7772 3.6943 1 14.7772 3.6943 </NumberSequence>
+<NumberRange name="Speed">0.0237506 0.0237506 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://15810833666</url></Content>
+<NumberSequence name="Transparency">0 0 0 0.0777917 0.5375 0 0.205772 0.79375 0 0.426617 0.925 0 0.702736 0.98125 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX15">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.2 0.2 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">7.971614360809</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 20 0 1 20 0 </NumberSequence>
+<NumberRange name="Speed">0.00298509 0.00298509 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16638843238</url></Content>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX16">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.1 0.1 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<float name="Rate">7.971614360809</float>
+<NumberRange name="Rotation">45 45 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.489089 13.2584 0 1 0 0 </NumberSequence>
+<NumberRange name="Speed">0.00452667 0.00452667 </NumberRange>
+<Content name="Texture"><url>rbxassetid://15017717512</url></Content>
+<float name="ZOffset">0.574769616127</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX17">
+<Properties>
+<float name="Brightness">2.000000000000</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">0 0 </NumberRange>
+<token name="FlipbookMode">2</token>
+<bool name="FlipbookStartRandom">true</bool>
+<NumberRange name="Lifetime">0.222222 0.444444 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">12.362567901611</float>
+<NumberRange name="RotSpeed">-45 22.5 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 4 0.1 7.19841 4 0.2 9.56621 4 0.3 11.1276 4 0.4 12.2647 4 0.5 13.125 4 0.6 13.7828 4 0.7 14.281 4 0.8 14.6449 4 0.9 14.8874 4 1 15 4 1 15 4 </NumberSequence>
+<NumberRange name="Speed">0.00462935 0.00462935 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<NumberSequence name="Squash">0 -0.5 0 1 -0.5 0 </NumberSequence>
+<Content name="Texture"><url>rbxassetid://16631159895</url></Content>
+<NumberSequence name="Transparency">0 0.7375 0 0.0589711 0.81875 0 0.267252 0.925 0 0.526976 0.98125 0 1 1 0 </NumberSequence>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX18">
+<Properties>
+<float name="Brightness">7.090000152588</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">28.3274 28.3274 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.176637 0.529912 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Wind</string>
+<token name="Orientation">3</token>
+<float name="Rate">8.491981506348</float>
+<NumberRange name="RotSpeed">169.84 169.84 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 1 0.1 11.0376 1 0.2 14.6682 1 0.3 17.0623 1 0.4 18.8059 1 0.5 20.125 1 0.6 21.1337 1 0.7 21.8975 1 0.8 22.4555 1 0.9 22.8274 1 1 23 1 1 23 1 </NumberSequence>
+<NumberRange name="Speed">0.979461 0.979461 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://117564918998126</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.118306 0 0 0.173149 0.4125 0 0.278545 0.74375 0 0.400251 0.9125 0 0.607277 0.98125 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX19">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.2 0.2 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">7.971614360809</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 9.59788 0 0.2 12.7549 0 0.3 14.8368 0 0.4 16.353 0 0.5 17.5 0 0.6 18.3771 0 0.7 19.0413 0 0.8 19.5265 0 0.9 19.8499 0 1 20 0 1 20 0 </NumberSequence>
+<NumberRange name="Speed">0.00298509 0.00298509 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16638875175</url></Content>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX20">
+<Properties>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">11.9366 11.9366 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.4 0.4 </NumberRange>
+<float name="LightEmission">0.500000000000</float>
+<string name="Name">Wind</string>
+<token name="Orientation">2</token>
+<float name="Rate">3.578368425369</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 14.5545 0 0.2 19.3419 0 0.3 22.4989 0 0.4 24.7981 0 0.5 26.5375 0 0.6 27.8676 0 0.7 28.8748 0 0.8 29.6105 0 0.9 30.1009 0 1 30.3285 0 1 30.3285 0 </NumberSequence>
+<NumberRange name="Speed">0.41404 0.41404 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>45.000000000000</X>
+<Y>45.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16599202420</url></Content>
+<NumberSequence name="Transparency">0 0.6 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX21">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">9.60825 9.60825 </NumberRange>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.2 0.2 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">extra</string>
+<token name="Orientation">2</token>
+<float name="Rate">7.972000122070</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">35.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 10.0778 0 0.2 13.3927 0 0.3 15.5786 0 0.4 17.1706 0 0.5 18.375 0 0.6 19.296 0 0.7 19.9934 0 0.8 20.5028 0 0.9 20.8424 0 1 21 0 1 21 0 </NumberSequence>
+<NumberRange name="Speed">0.00298509 0.00298509 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://16639069372</url></Content>
+<float name="ZOffset">0.379028916359</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX22">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<NumberRange name="Lifetime">0.1 0.1 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<string name="Name">Flash</string>
+<token name="Orientation">2</token>
+<float name="Rate">25.000000000000</float>
+<NumberRange name="Rotation">90 90 </NumberRange>
+<NumberSequence name="Size">0 62.3529 0 0.1 56.1176 0 0.2 49.8823 0 0.3 43.647 0 0.4 37.4117 0 0.5 31.1764 0 0.6 24.9411 0 0.7 18.7059 0 0.8 12.4706 0 0.9 6.23529 0 1 1.10761e-14 0 1 0 0 </NumberSequence>
+<NumberRange name="Speed">0.0339795 0.0339795 </NumberRange>
+<Content name="Texture"><url>rbxassetid://14850810949</url></Content>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX23">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.419608 0.0823529 0 1 1 0.419608 0.0823529 0 </ColorSequence>
+<float name="Drag">7.000000000000</float>
+<bool name="Enabled">false</bool>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.2 0.2 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<token name="Orientation">2</token>
+<float name="Rate">7.000000000000</float>
+<NumberRange name="Rotation">90 90 </NumberRange>
+<NumberSequence name="Size">0 35.0735 0 1 35.0735 0 </NumberSequence>
+<NumberRange name="Speed">0.0161939 0.0161939 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<NumberSequence name="Squash">0 0.2 0 1 0.2 0 </NumberSequence>
+<Content name="Texture"><url>rbxassetid://16638843238</url></Content>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX24">
+<Properties>
+<float name="Brightness">0.600000023842</float>
+<bool name="Enabled">false</bool>
+<NumberRange name="FlipbookFramerate">5.02972 5.02972 </NumberRange>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.0910332 0.172963 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">FastShock</string>
+<token name="Orientation">2</token>
+<float name="Rate">2.513015985489</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="Shape">3</token>
+<float name="ShapePartial">0.000000000000</float>
+<NumberSequence name="Size">0 0 4 0.1 9.59788 4 0.2 12.7549 4 0.3 14.8368 4 0.4 16.353 4 0.5 17.5 4 0.6 18.3771 4 0.7 19.0413 4 0.8 19.5265 4 0.9 19.8499 4 1 20 4 1 20 4 </NumberSequence>
+<NumberRange name="Speed">0.0241087 0.0241087 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://13938110511</url></Content>
+<NumberSequence name="Transparency">0 0 0 0.426617 0.925 0 0.702736 0.98125 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+</Item>
+</Item>
+</roblox>

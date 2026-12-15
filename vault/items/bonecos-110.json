@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "item": {
+    "id": "bonecos-110",
+    "collection": "bonecos",
+    "source_id": 110,
+    "name": "Awakened Sorcerer",
+    "viewer_url": "https://nextz0123.github.io/catalogo-3d/bonecos/#110",
+    "details_url": "https://nextz0123.github.io/catalogo-3d/vault/items/bonecos-110.json",
+    "license": null,
+    "original_name": "awakened_sorcerer",
+    "categories": [
+      "Personagens"
+    ],
+    "tags": [
+      "Personagens",
+      "Jujutsu Kaisen"
+    ],
+    "anime": "Jujutsu Kaisen",
+    "character": "Satoru Gojo",
+    "description": "Modelo de personagem ou objeto do catálogo. 17/17 peças",
+    "source": {
+      "place_file": "Place_78266264678775.rbxlx",
+      "instance_path": "ReplicatedStorage / Characters / awakened_sorcerer"
+    },
+    "availability": {
+      "geometry": "available",
+      "glb": true,
+      "blend": false,
+      "roblox": true,
+      "original_parts_available": 17,
+      "original_parts_total": 17,
+      "rendered_parts": 17,
+      "rendered_parts_total": 17
+    },
+    "quality": {
+      "flags": [
+        "static_geometry",
+        "thumbnail_textures"
+      ],
+      "notes": [
+        "As imagens de textura disponíveis no catálogo incluem miniaturas e reconstruções de UV. Não há garantia de resolução original.",
+        "17/17 peças"
+      ]
+    },
+    "relations": {
+      "outfit": "roupas-47"
+    },
+    "downloads": [
+      {
+        "format": "glb",
+        "role": "viewer_export",
+        "url": "https://nextz0123.github.io/catalogo-3d/vault/models/bonecos/110.glb",
+        "media_type": "model/gltf-binary",
+        "bytes": 1350408,
+        "sha256": "c3f150addc44a99ab7c1566a9cc1a137e184f86f0662ad7ceaae52936afd0c33"
+      },
+      {
+        "format": "rbxmx",
+        "role": "roblox_source",
+        "url": "https://nextz0123.github.io/catalogo-3d/bonecos/Modelos/Personagens/0110%20-%20awakened_sorcerer.rbxmx",
+        "media_type": "application/xml",
+        "bytes": 43205,
+        "sha256": "84c7d4d7a138d0edd6329c8d8f8bfce5d312a6c784b693d8c84217fe2a9fef8b"
+      }
+    ],
+    "references": {
+      "thumbnail": "https://nextz0123.github.io/catalogo-3d/bonecos/Visualizador/110.webp"
+    },
+    "export": {
+      "representation": "viewer_export",
+      "scope": "model",
+      "selected_view": "Modelo 3D",
+      "part_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "shared_with": null,
+      "file_root_name": "awakened_sorcerer",
+      "rigging": "static_representation"
+    }
+  }
+}
