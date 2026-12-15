@@ -23,17 +23,33 @@
     nav.scrollLeft=active.offsetLeft+(active.offsetWidth-nav.clientWidth)/2
   }
   align()
-  const observer=new ResizeObserver(align)
+  // Same-origin navigation keeps the previous page in the referrer.
+  const path=url=>new URL(url).pathname.replace(/index\.html$/, '')
+  const previous=document.referrer && links.find(a=>path(a.href)===path(document.referrer)
+    && new URL(a.href).origin===new URL(document.referrer).origin)
+  let arriving=false
+  if(previous && previous!==active && !reduced){
+   move(previous,false)
+   move(active)
+   arriving=true
+   slide.onfinish=slide.oncancel=()=>{arriving=false}
+  }
+  let layout=''
+  const observer=new ResizeObserver(()=>{
+   const next=[nav.clientWidth,...links.map(a=>a.offsetWidth)].join(',')
+   if(layout && next!==layout)align()
+   layout=next
+  })
   observer.observe(nav)
   links.forEach(a=>{
    observer.observe(a)
-   a.addEventListener('pointerenter',()=>move(a))
+   a.addEventListener('pointerenter',()=>{if(!arriving || a!==active)move(a)})
    a.addEventListener('focus',()=>move(a))
   })
-  nav.addEventListener('pointerleave',()=>move(active))
+  nav.addEventListener('pointerleave',()=>{if(!arriving)move(active)})
   nav.addEventListener('focusout',()=>requestAnimationFrame(()=>{
    if(!nav.contains(document.activeElement))move(active)
   }))
-  window.addEventListener('pageshow',align)
+  window.addEventListener('pageshow',e=>{if(e.persisted)align()})
  }
 })()
