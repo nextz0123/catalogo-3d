@@ -31,6 +31,7 @@ function openProfile(){
   if($('members'))$('members').click()
   else location.href=new URL('comunidade/#acessos',root)
  }
+ if(account.role==='admin')add('button','Gerenciar preços').onclick=()=>{dialog.close();location.href=new URL('loja/#precos',root)}
  add('button','Comunidade').onclick=()=>location.href=new URL('comunidade/',root)
  add('button','Sair da conta').onclick=async e=>{
   e.target.disabled=true
