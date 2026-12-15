@@ -1,10 +1,11 @@
 const $=id=>document.getElementById(id)
 const root=new URL('.',import.meta.url), login=$('login')
 const uiKind='Interface do Usuário (UI)'
-const uiPage=new URL('comunidade/?cat=ui',root)
-const uiSelected=location.pathname===uiPage.pathname&&new URLSearchParams(location.search).get('cat')==='ui'
+const uiPage=new URL('ui.html',root)
+const uiSelected=location.pathname===new URL("comunidade/",root).pathname&&new URLSearchParams(location.search).get('cat')==='ui'
+if(uiSelected)location.replace(uiPage.href)
 const communityTab=document.querySelector('.top nav #community, nav a[href$="comunidade/"]')
-if(communityTab){
+if(communityTab&&!document.querySelector('nav a[href="ui.html"]')){
  const link=Object.assign(document.createElement('a'),{href:uiPage.href,className:'tab',textContent:'UI',title:uiKind})
  link.setAttribute('aria-label',uiKind)
  communityTab.before(link)
