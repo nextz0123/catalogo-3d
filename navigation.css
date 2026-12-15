@@ -21,8 +21,20 @@
   overflow-x:auto;
   scrollbar-width:none;
 }
-#kim-header nav:after{display:block;content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(100px circle at var(--light-x,50%) 0,#e0efff15,transparent);z-index:3}
-#kim-header nav .nav-pill, #kim-header nav:not(:has(.nav-pill)) a.on{transition:none!important;display:block!important;opacity:1!important;z-index:0!important;background:linear-gradient(140deg,rgba(230,242,255,.28),rgba(163,188,225,.12) 60%,rgba(226,240,255,.24))!important;border:1px solid rgba(255,255,255,.38)!important;box-shadow:inset 0 1px 2px #ffffff77,inset 0 -1px 2px #ffffff20,0 3px 12px #0007!important}
+#kim-header nav:after {display:none}
+#kim-header nav .nav-pill, #kim-header nav:not(:has(.nav-pill)) a.on {
+  background:rgb(255 255 255 / 10%)!important;
+  box-shadow:inset 0 1px 0 rgb(255 255 255 / 16%)!important;
+  border:none!important;
+  backdrop-filter:none;
+}
+@media (prefers-reduced-motion:no-preference) {
+  #kim-header nav .nav-pill {
+    --slide:300ms cubic-bezier(.32,.72,0,1);
+    transition:transform var(--slide),width var(--slide),opacity var(--slide)!important;
+  }
+  #kim-header nav a.tab {transition:color 200ms cubic-bezier(.4,0,.2,1)}
+}
 #kim-header nav a.tab {
   flex:none;
   height:32px;
