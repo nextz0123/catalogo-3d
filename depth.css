@@ -1,0 +1,62 @@
+/* Pointer-driven depth. The actual 3D viewport stays fixed. */
+html.depth body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,.items .catalog-card,.kcard,.packCard,.reference-card,.vault-collections a,.skill-grid article) {
+  position:relative;
+  isolation:isolate;
+  transition:transform .62s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .35s,opacity .42s!important;
+}
+html.depth body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,.items .catalog-card,.kcard,.packCard,.reference-card,.vault-collections a,.skill-grid article).tilting {
+  z-index:2;
+  transform:perspective(950px) translateY(-4px) rotateX(var(--pitch)) rotateY(var(--yaw))!important;
+  transition-duration:.18s,.3s,.3s,.3s!important;
+  box-shadow:0 16px 30px -12px #000b,0 5px 16px #597bff18,inset 0 1px #ffffff20!important;
+  border-color:#a5c7ff60!important;
+}
+html.depth body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,.items .catalog-card,.kcard,.reference-card,.vault-collections a,.skill-grid article)::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  border-radius:inherit;
+  z-index:3;
+  background:radial-gradient(ellipse 75% 100% at var(--spot-x,50%) var(--spot-y,50%),#cce8ff20,transparent 90%);
+  opacity:0;
+  transition:opacity .32s!important;
+}
+html.depth body .tilting::after {opacity:1!important}
+html.depth body :is(.catalog-grid .catalog-card>img,.tiles a strong,.kthumb img,.grid a i,.reference-card img) {
+  transition:scale .55s cubic-bezier(.2,.8,.2,1),translate .55s ease!important;
+}
+html.depth body .tilting:is(.catalog-card,.reference-card)>img,
+html.depth body .tilting .kthumb img {scale:1.04}
+html.depth body .tilting :is(strong,i) {translate:0 -2px;scale:1.035}
+html.depth body :is(button:not(.catalog-card,.packCard,.depth-toggle),a.kb,.free-roblox,.vault-actions a,.downloads a) {
+  transition:scale .28s,translate .32s,background-color .25s,box-shadow .25s!important;
+}
+@media (hover:hover) {
+  html.depth body :is(button:not(.catalog-card,.packCard,.depth-toggle),a.kb,.free-roblox,.vault-actions a,.downloads a):enabled:hover,
+  html.depth body a:is(.kb,.free-roblox,.vault-actions a,.downloads a):hover {translate:0 -2px;scale:1.025}
+}
+html.depth body :is(button:not(:disabled),a.kb,.free-roblox,.vault-actions a,.downloads a):active {
+  scale:.965;
+  translate:0 1px;
+  transition-duration:.1s!important;
+}
+html.depth body :is(input[type=search],#query) {transition:box-shadow .32s!important}
+html.depth body :is(input[type=search],#query):focus {box-shadow:inset 0 -2px #99bfff88}
+@keyframes depth-open {
+  from {opacity:0;transform:perspective(1300px) translateY(14px) rotateX(4deg) scale(.96)}
+  to {opacity:1;transform:none}
+}
+@keyframes depth-shade {from{opacity:0}to{opacity:1}}
+html.depth body.portal dialog[open] {animation:depth-open .46s cubic-bezier(.2,.78,.2,1)!important}
+html.depth body.portal dialog[open]::backdrop {animation:depth-shade .3s ease-out}
+@media(prefers-reduced-motion:reduce) {
+  html.depth body.portal dialog[open] {animation:depth-shade .22s ease-out!important}
+}
+body button.depth-toggle {
+  display:inline-flex;align-items:center;gap:7px;padding:6px 10px;
+  background:#ffffff06;color:#b7bfd2;border:1px solid #ffffff20;
+  font:500 11px system-ui;border-radius:20px;cursor:pointer;
+}
+body button.depth-toggle:before {content:"";width:6px;height:6px;background:#888;border-radius:50%}
+body button.depth-toggle[aria-pressed=true]:before {background:#9ee7cf;box-shadow:0 0 8px #9ee7cf66}
