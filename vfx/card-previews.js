@@ -29,7 +29,7 @@
    const frame=document.createElement('div');frame.className='vfx-card-preview';frame.setAttribute('aria-hidden','true')
    const poster=document.createElement('img');poster.alt='';poster.loading='lazy';poster.decoding='async';poster.src='previews/'+id+'-poster.webp'
    const motion=document.createElement('img');motion.alt='';motion.className='vfx-card-motion';motion.decoding='async'
-   const badge=document.createElement('span');badge.className='vfx-preview-badge';badge.textContent='Prévia 3D'
+   const badge=document.createElement('span');badge.className='vfx-preview-badge';badge.textContent=card.classList.contains('is-locked')?'Prévia':'Prévia 3D'
    const state={id,frame,motion,visible:false,hovered:false,play:false}
    card.addEventListener('pointerenter',e=>{state.hovered=e.pointerType!=='touch';sync(state)})
    card.addEventListener('pointerleave',()=>{state.hovered=false;sync(state)})

@@ -2,7 +2,7 @@ const {client,role,full}=window.kimAccount
 const $=id=>document.getElementById(id)
 const labels={bonecos:'Modelos 3D',roupas:'Roupas',vfx:'VFX',armas:'Armas'}
 const colors={naruto:'#ffc077','dragon-ball':'#8cb9fc','one-piece':'#80e5dd','jujutsu-kaisen':'#b09afa',vfx:'#b4f998'}
-const {packs,demo}=await fetch('./packs.json').then(r=>r.json())
+const {packs,demo}=await fetch('./packs.json?v=51').then(r=>r.json())
 function add(parent,tag,text='',cls=''){
  const e=document.createElement(tag);e.className=cls;e.textContent=text;parent.append(e);return e
 }
@@ -12,7 +12,7 @@ function button(place,text,fn,cls=''){
 function art(box,x){
  const img=add(box,'img');img.alt='';img.src=x.image
  if(x.id.startsWith('vfx-')){
-  const move=x.free?x.image.replace('-poster',''):'img/'+x.id+'-move.webp'
+  const move=x.image.replace('-poster','')
   const play=()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)img.src=move}
   const stop=()=>img.src=x.image
   box.addEventListener('pointerenter',play);box.addEventListener('pointerleave',stop)
@@ -29,14 +29,14 @@ function gallery(parent,groups){
   grid.replaceChildren()
   for(const item of groups[k]){
    const [kind,num]=item.id.split('-')
-   const allowed=item.free||full
+   const allowed=window.kimAccount.allows(item.id)
    const card=add(grid,allowed?'a':'button','','sample')
    if(allowed)card.href='../'+kind+'/#'+num
    else card.onclick=()=>{
     const zoom=add(document.body,'dialog','','zoom')
     button(zoom,'Fechar ×',()=>zoom.close())
     const img=art(zoom,item)
-    if(kind==='vfx')img.src='img/'+item.id+'-move.webp'
+    if(kind==='vfx')img.src=item.image.replace('-poster','')
     add(zoom,'strong',item.title)
     zoom.onclose=()=>zoom.remove()
     zoom.showModal()
@@ -59,7 +59,10 @@ function openPack(p){
  gallery(box,p.samples)
  const bottom=add(box,'div','','bottom')
  add(bottom,'span',full?'Você já tem acesso ao catálogo completo.':'As vendas ainda não estão abertas.')
- button(bottom,'Em breve',null).disabled=true
+ if(full||window.kimAccount.packs.includes(p.id)){
+  bottom.firstChild.textContent='Acesso liberado'
+  for(const k of Object.keys(p.counts))add(bottom,'a',labels[k]+' ↗','more').href='../'+k+'/?pack='+p.id
+ }else button(bottom,'Em breve',null).disabled=true
  box.showModal()
 }
 for(const p of [packs[0],packs[4],...packs.slice(1,4)]){
@@ -71,11 +74,11 @@ for(const p of [packs[0],packs[4],...packs.slice(1,4)]){
  for(const i of (p.id==='vfx'?[4,3,7]:[1,2,0])){
   const pic=art(scene,pics[i])
   if(p.id==='vfx'){
-   card.addEventListener('pointerenter',()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)pic.src='img/'+pics[i].id+'-move.webp'})
+   card.addEventListener('pointerenter',()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)pic.src=pics[i].image.replace('-poster','')})
    card.addEventListener('pointerleave',()=>pic.src=pics[i].image)
   }
  }
- add(card,'small',total(p))
+ card.dataset.pack=p.id;add(card,'small',total(p)+(full||window.kimAccount.packs.includes(p.id)?' · Liberado':''))
  add(card,'strong',p.name==='VFX'?'Efeitos visuais':p.name)
  add(card,'span',summary(p),'desc')
  add(card,'span','Ver pack  ↗','more')
@@ -126,3 +129,19 @@ if(role==='admin'){
  pricing.onclose=()=>history.replaceState(null,'',location.pathname)
  addEventListener('hashchange',check);check()
 }
+
+function route(){
+ const slug=location.hash.slice(1)
+ const pack=packs.find(p=>p.id===slug)
+ if(pack&&!box.open)openPack(pack)
+ const own=slug==='meus'
+ for(const card of $('shelf').children)card.hidden=own&&!full&&!window.kimAccount.packs.includes(card.dataset.pack)
+ $('shop').querySelector('h1').textContent=own?'Meus packs':'Loja de packs'
+ $('ownNav')?.remove()
+ if(own){
+  const row=add($('shop'),'p',!full&&!window.kimAccount.packs.length?'Sua conta ainda não tem packs liberados. ':'')
+  row.id='ownNav';$('shelf').before(row);add(row,'a','Ver todos os packs ↗').href='#'
+ }
+}
+box.onclose=()=>{if(packs.some(p=>p.id===location.hash.slice(1)))history.replaceState(null,'',location.pathname)}
+addEventListener('hashchange',route);route()

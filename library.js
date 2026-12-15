@@ -39,8 +39,8 @@ if(grid){
  let bar=$('.dialog-top');bar.firstChild.textContent=''
  bar.prepend(btn('Ficha e downloads',()=>details(current())),btn('Link ↗',()=>{let x=current();if(x)navigator.clipboard.writeText(base+page(x)).then(()=>{bar.children[1].textContent='Copiado';setTimeout(()=>bar.children[1].textContent='Link ↗',1300)})}))
  function direct(){
- let b=[...$('#list').children].findIndex(b=>b.dataset.id===window.requestedItem)
- if(b>=0&&grid.children[b]){window.requestedItem='';grid.children[b].click()}
+ let b=[...grid.children].findIndex(b=>b.dataset.id===window.requestedItem)
+ if(window.requestedItem&&b>=0&&grid.children[b]){window.requestedItem='';grid.children[b].click()}
  }
  new MutationObserver(direct).observe(grid,{childList:true});direct()
  $('.model-dialog').addEventListener('close',()=>history.replaceState(null,'',location.pathname+location.search))

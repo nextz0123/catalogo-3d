@@ -25,13 +25,15 @@ function openProfile(){
  dialog.append(avatar())
  add('h2',meta.full_name||meta.name||meta.preferred_username||'Perfil do Discord')
  if(meta.preferred_username)add('small','@'+meta.preferred_username)
- add('p',account.role==='admin'?'Administrador':account.full?'Acesso completo':'Amostra gratuita')
+ add('p',account.role==='admin'?'Administrador':account.full?'Acesso completo':account.packs.length?account.packs.map(k=>account.names[k]).join(' · '):'Amostra gratuita')
  if(account.role==='admin')add('button','Gerenciar acessos').onclick=()=>{
   dialog.close()
   if($('members'))$('members').click()
   else location.href=new URL('comunidade/#acessos',root)
  }
  if(account.role==='admin')add('button','Gerenciar preços').onclick=()=>{dialog.close();location.href=new URL('loja/#precos',root)}
+ if(account.role==='admin')add('button','Ver como visitante').onclick=()=>{sessionStorage.setItem('kim-preview','guest');location.href=new URL('bonecos/',root);if(location.pathname.endsWith('/bonecos/'))location.reload()}
+ add('button','Meus packs').onclick=()=>location.href=new URL('loja/#meus',root)
  add('button','Comunidade').onclick=()=>location.href=new URL('comunidade/',root)
  add('button','Sair da conta').onclick=async e=>{
   e.target.disabled=true
@@ -85,7 +87,7 @@ if(config.url&&config.key){
   finally{login.disabled=false}
  }
  const sessionResult=await client.auth.getSession()
- if($('hub')&&sessionResult.data.session)import('./access.js').then(m=>m.panel(client)).then(()=>{if(location.hash==='#acessos')$('members')?.click()})
+ if($('hub')&&sessionResult.data.session)import('./access.js?v=51').then(m=>m.panel(client)).then(()=>{if(location.hash==='#acessos')$('members')?.click()})
 }
 if($('hub'))init().catch(()=>{$('notice').textContent='Não foi possível carregar a comunidade. Tente novamente.'})
 async function init(){
