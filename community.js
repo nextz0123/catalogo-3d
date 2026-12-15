@@ -1,5 +1,14 @@
 const $=id=>document.getElementById(id)
 const root=new URL('.',import.meta.url), login=$('login')
+const uiKind='Interface do Usuário (UI)'
+const uiPage=new URL('comunidade/?cat=ui',root)
+const uiSelected=location.pathname===uiPage.pathname&&new URLSearchParams(location.search).get('cat')==='ui'
+const communityTab=document.querySelector('.top nav #community, nav a[href$="comunidade/"]')
+if(communityTab){
+ const link=Object.assign(document.createElement('a'),{href:uiPage.href,className:'tab',textContent:'UI',title:uiKind})
+ link.setAttribute('aria-label',uiKind)
+ communityTab.before(link)
+}
 const config=await fetch(new URL('community.json',root),{cache:'no-store'}).then(r=>r.json()).catch(()=>({}))
 let client,user
 const account=window.kimAccount
@@ -95,10 +104,24 @@ async function init(){
  const db=await new Promise((ok,no)=>{const req=indexedDB.open('kim-community',1);req.onupgradeneeded=()=>req.result.createObjectStore('drafts',{keyPath:'id'});req.onsuccess=()=>ok(req.result);req.onerror=no})
  const local=(op,arg)=>new Promise((ok,no)=>{const t=db.transaction('drafts','readwrite'),req=t.objectStore('drafts')[op](arg);t.oncomplete=()=>ok(req.result);t.onabort=no})
  const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text})
- for(let cat of ['Modelos 3D','Cabelos','Roupas','Faces','Acessórios','Capas','VFX','Outros']){
+ for(let cat of ['Modelos 3D','Cabelos','Roupas','Faces','Acessórios','Capas','VFX',uiKind,'Outros']){
  $('kind').add(new Option(cat,cat));$('filterPosts').add(new Option(cat,cat))
  }
+ if(uiSelected)$('filterPosts').value=uiKind
+ const search=document.createElement('input')
+ search.type='search';search.placeholder='Pesquisar interfaces';search.setAttribute('aria-label',search.placeholder)
+ $('filterPosts').after(search)
+ function filterUI(){
+  search.hidden=$('filterPosts').value!==uiKind
+  const query=search.hidden?'':search.value.trim().toLocaleLowerCase('pt-BR')
+  const cards=[...$('feed').querySelectorAll('.kcard')]
+  for(const card of cards)card.hidden=!card.querySelector('h3').textContent.toLocaleLowerCase('pt-BR').includes(query)
+  $('uiEmpty')?.remove()
+  if(cards.length&&cards.every(c=>c.hidden))$('feed').append(Object.assign(el('p','Nenhuma interface encontrada.'),{id:'uiEmpty'}))
+ }
+ search.oninput=filterUI
  async function refresh(){
+ search.hidden=$('filterPosts').value!==uiKind
  $('feed').replaceChildren()
  $('drafts').textContent=drafts?'Ver publicações':'Meus rascunhos'
  let rows=[]
@@ -128,6 +151,7 @@ async function init(){
  }
  }
  if(!$('feed').children.length)$('feed').append(el('p',drafts?'Nenhum rascunho aqui. Use “Nova criação” para preparar uma peça.':client?'Ainda não há publicações nesta categoria.':'As publicações públicas ainda não estão disponíveis.'))
+ filterUI()
  }
  function clear(){rev++;dispose?.();dispose=null;$('preview').replaceChildren();file=null}
  async function preview(f){
@@ -147,12 +171,12 @@ async function init(){
  }catch{$('feedback').textContent='Escolha uma imagem válida ou um GLB com texturas incorporadas de até 20 MB.'}
  }
  function editor(x){
- active=x?.id||crypto.randomUUID();$('post').reset();$('caption').value=x?.title||'';$('kind').value=x?.kind||'Modelos 3D'
+ active=x?.id||crypto.randomUUID();$('post').reset();$('caption').value=x?.title||'';$('kind').value=x?.kind||$('filterPosts').value||'Modelos 3D'
  $('feedback').textContent='O rascunho fica salvo apenas neste navegador.';$('editor').showModal();preview(x?.file)
  }
  $('new').onclick=()=>editor();$('cancel').onclick=()=>$('editor').close();$('editor').onclose=clear
  $('asset').onchange=e=>preview(e.target.files[0])
- $('drafts').onclick=()=>{drafts=!drafts;refresh()};$('filterPosts').onchange=refresh
+ $('drafts').onclick=()=>{drafts=!drafts;refresh()};$('filterPosts').onchange=()=>{search.value='';const url=new URL(location.href);if($('filterPosts').value===uiKind)url.searchParams.set('cat','ui');else if(url.searchParams.get('cat')==='ui')url.searchParams.delete('cat');history.replaceState(null,'',url);refresh()}
  $('post').onsubmit=async e=>{
  e.preventDefault();let title=$('caption').value.trim(),kind=$('kind').value
  if(!file||!title){$('feedback').textContent='Preencha o título e aguarde uma prévia válida.';return}
@@ -167,7 +191,7 @@ async function init(){
  if(error){await bucket.remove([path]);throw error}
  drafts=false
  }else{await local('put',{id:active,file,title,kind});drafts=true}
- $('filterPosts').value='';$('editor').close();await refresh()
+ $('filterPosts').value=kind===uiKind?uiKind:'';search.value='';$('editor').close();await refresh()
  }catch{$('feedback').textContent='Não foi possível salvar. Confira a conexão e o espaço disponível.'}finally{button.disabled=false}
  }
  if(!client)$('notice').textContent='Login com Discord e publicações em breve. Você pode testar a prévia e salvar rascunhos neste navegador.'
