@@ -28,11 +28,11 @@
   border:none!important;
   backdrop-filter:none;
 }
+#kim-header nav .nav-pill {
+  --slide:1s cubic-bezier(.32,.72,0,1);
+  transition:transform var(--slide),width var(--slide),opacity var(--slide)!important;
+}
 @media (prefers-reduced-motion:no-preference) {
-  #kim-header nav .nav-pill {
-    --slide:1s cubic-bezier(.32,.72,0,1);
-    transition:transform var(--slide),width var(--slide),opacity var(--slide)!important;
-  }
   #kim-header nav a.tab {transition:color 200ms cubic-bezier(.4,0,.2,1)}
 }
 #kim-header nav a.tab {
