@@ -337,20 +337,61 @@ body .site-footer{display:flex;align-items:center;justify-content:center;gap:0;p
 body .site-footer{gap:22px;flex-wrap:wrap}
 .site-footer .vault-footer-link{font-size:11px;color:#a6aabb;text-decoration:none}
 .site-footer .vault-footer-link:hover{color:#fff}
-/* Superfícies do catálogo */
-body.portal,body.card-catalog,.home main{background:#090a0d!important}
-
-.home .hero .symbol,.home .hero .symbol img{background:transparent!important;box-shadow:none!important;mix-blend-mode:screen}
-.home .hero form{background:#121419!important;border:1px solid #30333b!important;box-shadow:none!important}
-.home .hero form input{background:transparent!important;border:0!important;box-shadow:none!important}
-.home .hero form:focus-within{outline:2px solid #94b5df;outline-offset:3px}
-body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,#gallery .kcard){background:#121419!important;border:1px solid #24272f!important;border-radius:14px!important;box-shadow:none!important;transform:none!important;transition:background-color .16s,border-color .16s!important}
-
-body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,#gallery .kcard):hover{background:#181b21!important;border-color:#404653!important;box-shadow:none!important;transform:none!important}
-body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card):focus-visible{outline:2px solid #accbff;outline-offset:3px}
-body .catalog-grid .catalog-card>img{background:#16191f;box-shadow:none}
-.home .browse .grid a p{color:#adb3bf;line-height:1.55}
-.home .browse .grid a i{background:none;box-shadow:none;color:#b8c5da}
-@media(min-width:761px){.home .browse .grid,.home .tiles,body .catalog-grid{gap:18px}
-.home .browse .grid a{padding:24px}
-.home .tiles a{padding:18px}}
+/* Kim Library — catálogo */
+:root { --ink:#07080c; --edge:#ffffff18; --accent:#91baff; --ease:cubic-bezier(.2,.8,.2,1); }
+body.portal,body.card-catalog {background:radial-gradient(ellipse 75% 440px at 75% 0,#11162566,transparent),var(--ink)!important}
+body .top nav {background:#0e1016eb!important;border:1px solid var(--edge)!important;box-shadow:none!important}
+body .top nav:after {display:none}
+body .top nav .nav-pill {background:#21242e!important;border:1px solid #ffffff0f!important;box-shadow:none!important}
+body .top nav a.tab:hover {color:white!important}
+.home main,.home .browse {box-sizing:border-box;width:min(1180px,92%);max-width:none;margin:auto;padding:0}
+.home main {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:6%;padding-block:clamp(54px,8vw,104px);background:none;border-bottom:1px solid var(--edge)}
+.home .hero {min-width:0;width:100%;margin:0;padding:0;text-align:left;z-index:2}
+.home .hero .symbol {display:none}
+.home .hero h1,#interfaces h1,#hub h1 {font:700 clamp(2.2rem,4vw,3.55rem)/1.07 system-ui;letter-spacing:-.05em;margin:0;color:#f5f6fa}
+.home .hero p {font-size:1rem;line-height:1.6;color:#aaaebb;margin:18px 0 28px}
+.home .hero form,.home #results {width:100%;margin:0;box-sizing:border-box;border-radius:16px;background:#101117;border:1px solid #ffffff25;box-shadow:0 6px 24px #0002}
+.home #results {left:0;transform:none;z-index:8}
+.home .hero form input {min-width:0;background:transparent;border:0;box-shadow:none;font-size:14px}
+.home .hero form button {border-radius:11px;background:#f3f5ff;color:#101117;transition:box-shadow .2s,transform .2s}
+.home .hero form button:hover {box-shadow:0 4px 20px #b5ceff35;transform:translateY(-1px)}
+.home .quick {font-size:13px;margin:16px 0 22px;line-height:2}
+.home .tiles {width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0}
+.home .browse {padding-bottom:72px}
+.home .browse .collection {margin-top:44px}
+.home .browse .grid {gap:16px}
+body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,#gallery .kcard,#feed .kcard) {
+  background:linear-gradient(155deg,#151720,#0d0e14 82%)!important;border:1px solid var(--edge)!important;border-radius:20px!important;
+  box-shadow:inset 0 1px #ffffff06,0 8px 26px #0002!important;
+  transition:opacity .42s,transform .32s var(--ease),border-color .25s,box-shadow .3s!important;
+}
+.home .tiles a {padding:22px;display:flex;flex-direction:column;justify-content:space-between;min-height:132px;box-sizing:border-box}
+.home .tiles span {font:500 14px system-ui;color:#b5bbcc}
+.home .tiles strong {font:600 32px/1.1 system-ui;letter-spacing:-.04em;color:#f4f6fd}
+.home .tiles a[href='comunidade/'] strong,.home .browse .grid a i {color:var(--accent);background:none;box-shadow:none}
+.home .browse .grid a {padding:23px}
+.home .browse .grid a p {font-size:14px;line-height:1.55;color:#abb0c0}
+body .catalog-grid .catalog-card>img {background:#101118}
+body.portal dialog {border-radius:22px;border:1px solid var(--edge);background:#101117;color:#f6f7fc}
+body.portal dialog::backdrop {background:#020308aa;backdrop-filter:blur(8px)}
+body :is(a,button,input,select):focus-visible,.home .hero form:focus-within {outline:2px solid var(--accent);outline-offset:3px}
+@media (hover:hover) {
+  body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,#gallery .kcard,#feed .kcard):hover {border-color:#85b4ff66!important;box-shadow:inset 0 -2px #80aaff66,0 10px 24px #0004!important}
+}
+@keyframes kim-enter {from{opacity:0;transform:translateY(12px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@media (prefers-reduced-motion:no-preference) {
+  .home .hero,#interfaces,#hub,body.portal dialog[open] {animation:kim-enter .48s var(--ease) backwards}
+  .home .tiles a:nth-child(2),.home .grid a:nth-child(2) {transition-delay:45ms!important}
+  .home .tiles a:nth-child(3),.home .grid a:nth-child(3) {transition-delay:90ms!important}
+  .home .tiles a:nth-child(4) {transition-delay:135ms!important}
+  @media (hover:hover) {body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card):hover {transform:translateY(-3px);transition-delay:0s!important}}
+}
+@media (max-width:900px) {
+  .home main {grid-template-columns:1fr;gap:32px;padding-block:44px}
+  .home .hero,.home .tiles {max-width:none}
+  .home .tiles a {min-height:104px;padding:16px}
+  .home .tiles strong {font-size:26px}
+  .home .hero p br {display:none}
+  .home .hero form button {padding-inline:13px}
+}
+@media (prefers-reduced-motion:reduce) {body .hero,body .reveal,body .catalog-grid .catalog-card,body .tiles a,body .grid a {animation:none!important;transition:none!important;transform:none!important;opacity:1!important}}
