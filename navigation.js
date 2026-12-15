@@ -7,9 +7,12 @@
  pill.className='nav-pill'
  pill.setAttribute('aria-hidden','true')
  nav.prepend(pill)
- let target=active
+ let target=active, direction=0
 
  function show(link,hover=false){
+  const next=hover ? Math.sign(link.offsetLeft-target.offsetLeft) : 0
+  const reversing=next*direction<0
+  direction=next
   target=link
   const r=link.getBoundingClientRect(),box=nav.getBoundingClientRect()
   const x=r.left-box.left-nav.clientLeft+nav.scrollLeft
@@ -19,7 +22,7 @@
   const current=pill.getBoundingClientRect()
   const distance=Math.abs(r.left+r.width/2-current.left-current.width/2)
   const span=distance/box.width
-  const duration=hover ? Math.min(300,Math.max(205,145+span*750)) : 300
+  const duration=hover && !reversing ? Math.min(300,Math.max(195,130+span*820)) : 300
   pill.style.setProperty('--travel',duration+'ms')
   pill.style.transform='translate3d('+x+'px,'+y+'px,0)'
   pill.style.width=r.width+'px'
