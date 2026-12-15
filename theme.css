@@ -236,3 +236,18 @@ body .site-footer{display:flex;align-items:center;justify-content:center;gap:0;p
 @media(max-width:540px){.top nav a.tab,.top nav a.tab.on{padding-inline:7px;font-size:11px}.top nav #home{padding-inline:8px}.vfx .top nav a.tab,.vfx .top nav a.tab.on{padding-inline:5px;font-size:10px}}
 
 body .site-footer{gap:22px;flex-wrap:wrap}.site-footer .vault-footer-link{font-size:11px;color:#a6aabb;text-decoration:none}.site-footer .vault-footer-link:hover{color:#fff}
+/* Superfícies do catálogo */
+body.portal,body.card-catalog,.home main{background:#090a0d!important}
+.home .hero:before{display:none}
+.home .hero .symbol,.home .hero .symbol img{background:transparent!important;box-shadow:none!important;mix-blend-mode:screen}
+.home .hero form{background:#121419!important;border:1px solid #30333b!important;box-shadow:none!important}
+.home .hero form input{background:transparent!important;border:0!important;box-shadow:none!important}
+.home .hero form:focus-within{outline:2px solid #94b5df;outline-offset:3px}
+body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,#gallery .kcard){background:#121419!important;border:1px solid #24272f!important;border-radius:14px!important;box-shadow:none!important;transform:none!important;transition:background-color .16s,border-color .16s!important}
+body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card)::before,body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card)::after{display:none!important}
+body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card,#gallery .kcard):hover{background:#181b21!important;border-color:#404653!important;box-shadow:none!important;transform:none!important}
+body :is(.tiles a,.browse .grid a,.catalog-grid .catalog-card):focus-visible{outline:2px solid #accbff;outline-offset:3px}
+body .catalog-grid .catalog-card>img{background:#16191f;box-shadow:none}
+.home .browse .grid a p{color:#adb3bf;line-height:1.55}
+.home .browse .grid a i{background:none;box-shadow:none;color:#b8c5da}
+@media(min-width:761px){.home .browse .grid,.home .tiles,body .catalog-grid{gap:18px}.home .browse .grid a{padding:24px}.home .tiles a{padding:18px}}
