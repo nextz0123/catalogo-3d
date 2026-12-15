@@ -9,11 +9,18 @@
  nav.prepend(pill)
  let target=active
 
- function show(link){
+ function show(link,hover=false){
   target=link
   const r=link.getBoundingClientRect(),box=nav.getBoundingClientRect()
   const x=r.left-box.left-nav.clientLeft+nav.scrollLeft
   const y=r.top-box.top-nav.clientTop
+  // Measure from the moving highlight, not from the last tab's destination.
+  // Short hops settle sooner while long sweeps retain the full easing curve.
+  const current=pill.getBoundingClientRect()
+  const distance=Math.abs(r.left+r.width/2-current.left-current.width/2)
+  const span=distance/box.width
+  const duration=hover ? Math.min(300,Math.max(205,145+span*750)) : 300
+  pill.style.setProperty('--travel',duration+'ms')
   pill.style.transform='translate3d('+x+'px,'+y+'px,0)'
   pill.style.width=r.width+'px'
   pill.style.height=r.height+'px'
@@ -23,8 +30,8 @@
  observer.observe(nav)
  nav.querySelectorAll('a').forEach(link=>{
   observer.observe(link)
-  link.addEventListener('pointerenter',()=>show(link))
-  link.addEventListener('focus',()=>show(link))
+  link.addEventListener('pointerenter',()=>show(link,true))
+  link.addEventListener('focus',()=>{if(target!==link)show(link)})
  })
  nav.addEventListener('pointerleave',()=>show(active))
  nav.addEventListener('focusout',()=>requestAnimationFrame(()=>{
