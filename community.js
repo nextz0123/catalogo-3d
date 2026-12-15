@@ -4,12 +4,6 @@ const uiKind='Interface do Usuário (UI)'
 const uiPage=new URL('ui.html',root)
 const uiSelected=location.pathname===new URL("comunidade/",root).pathname&&new URLSearchParams(location.search).get('cat')==='ui'
 if(uiSelected)location.replace(uiPage.href)
-const communityTab=document.querySelector('.top nav #community, nav a[href$="comunidade/"]')
-if(communityTab&&!document.querySelector('nav a[href="ui.html"]')){
- const link=Object.assign(document.createElement('a'),{href:uiPage.href,className:'tab',textContent:'UI',title:uiKind})
- link.setAttribute('aria-label',uiKind)
- communityTab.before(link)
-}
 const config=await fetch(new URL('community.json',root),{cache:'no-store'}).then(r=>r.json()).catch(()=>({}))
 let client,user
 const account=window.kimAccount

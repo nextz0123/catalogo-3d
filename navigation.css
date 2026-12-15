@@ -1,0 +1,69 @@
+/* Shared across Kim Library and Assets Roblox. */
+#kim-header {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center;
+  height:60px;
+  padding:0 max(16px,calc((100% - 1200px)/2));
+  gap:10px;
+  background:#08090df5;
+  border-bottom:1px solid #ffffff0f;
+  font:14px/1.3 system-ui,"Segoe UI",sans-serif;
+  color:#f5f5f7;
+}
+#kim-header nav {
+  grid-column:2;
+  gap:2px;
+  padding:4px 5px;
+  background:#0e1016!important;
+  border:1px solid #ffffff17!important;
+  box-shadow:none!important;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+#kim-header nav:after {display:none}
+#kim-header nav .nav-pill, #kim-header nav:not(:has(.nav-pill)) a.on {
+  background:#21242e!important;
+  box-shadow:inset 0 0 0 1px #ffffff0f!important;
+  border:none!important;
+}
+#kim-header nav a.tab {
+  flex:none;
+  height:32px;
+  padding:0 12px;
+  font:600 12px/1 system-ui,"Segoe UI",sans-serif;
+  letter-spacing:-.18px;
+  white-space:nowrap;
+  color:#b1b1bd;
+}
+#kim-header nav a.tab:is(.on,:hover,:focus-visible) {color:white}
+#kim-header nav a:focus-visible {outline:2px solid #a6f1c8}
+#kim-header nav #fxlink:before {color:#a6f1c8}
+#kim-header .word {font-size:17px}
+#kim-header .account-tools, #kim-header > .action {justify-self:end}
+@media(max-width:1220px){
+  #kim-header #login span {display:none}
+  #kim-header #login {padding:8px}
+}
+@media(max-width:1070px){
+  #kim-header .word strong, #kim-header .action {display:none}
+  #kim-header nav a.tab {padding-inline:7px}
+}
+@media(max-width:590px){
+  #kim-header {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    height:auto;
+    padding:8px 6px;
+    gap:7px;
+  }
+  #kim-header .word, #kim-header nav #home .home-label {display:none}
+  #kim-header nav {max-width:100%;gap:0;padding:3px}
+  #kim-header nav a.tab, #kim-header nav #home {padding-inline:1.15vw;font-size:clamp(10px,2.8vw,12px)}
+  #kim-header .account-tools {width:100%;justify-content:center}
+  #kim-header #login span {display:inline}
+  #kim-header #login, #kim-header > .action {display:flex!important;align-items:center;font-size:11px;padding:5px 12px;height:32px}
+}
+
+
