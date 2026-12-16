@@ -1,0 +1,12 @@
+.fresh{position:relative}
+.fresh .newTag{font:750 10px/1 system-ui;letter-spacing:1px;color:#052921;background:#9af7cf;box-shadow:0 2px 14px #51ffa12b;padding:6px 9px;border-radius:20px;position:absolute;right:15px;top:15px;z-index:2;pointer-events:none}
+.newGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px;margin:22px 0 52px}
+#newPacks .packCard{display:grid;gap:12px;padding:22px;text-align:left;background:radial-gradient(ellipse at 18% 0%,var(--glow),transparent 80%),#11131c;color:white;border:1px solid #ffffff20;border-radius:21px;cursor:pointer;min-height:180px}
+#newPacks .packCard strong{font-size:23px}
+#newPacks .packCard span{font-size:13px;color:#c0ccdf}
+#newPacks .packCard:hover{border-color:#baddff80}
+#extrasDialog{width:min(600px,90vw);max-height:80dvh;background:#10121b;color:white;padding:24px;border:1px solid #ffffff24;border-radius:22px}
+#extrasDialog::backdrop{background:#000a;backdrop-filter:blur(8px)}
+#extrasDialog a{display:block;color:#bcd8ff;padding:14px 0;border-bottom:1px solid #ffffff18}
+#extrasDialog button{float:right}
+article.fresh:target{outline:2px solid #9af7cf}
