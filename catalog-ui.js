@@ -19,15 +19,19 @@
  const filter=document.createElement('select')
  filter.className='pack-filter';filter.ariaLabel='Filtrar por acesso'
  filter.add(new Option('Todos os itens',''))
+ const releases=[["ramen", "Hanabira · Ramen", "3D", 8], ["crimson", "Crimson · Slash", "VFX", 10], ["shinobi", "Shinobi · Personagens", "3D", 10], ["movimentos", "Shinobi · Animações", "3D", 16], ["mapa", "Mini Skies · Cenário", "3D", 36], ["voo", "Mini Skies · Aeronaves", "3D", 105], ["fx-lighting", "Shindo · Lighting", "VFX", 34], ["fx-replicatedstorage", "Shindo · ReplicatedStorage", "VFX", 2312], ["fx-startergui", "Shindo · StarterGui", "VFX", 4], ["fx-starterplayer", "Shindo · StarterPlayer", "VFX", 688], ["fx-workspace", "Shindo · Workspace", "VFX", 164], ["vfx", "Efeitos de cena", "VFX", 587], ["raios", "Texturas de raios", "VFX", 4]].filter(x=>x[2]===({bonecos:'3D',vfx:'VFX'})[kind])
+ if(releases.length)filter.add(new Option('NEW · Novidades','new'))
  filter.add(new Option('Disponíveis para mim','mine'))
  filter.add(new Option('Gratuitos','free'))
  for(const [key,name] of Object.entries({...names,full:'Acervo completo'})){
   if(Object.keys(showcase).some(id=>id.startsWith(kind+'-')&&showcase[id].pack===key))filter.add(new Option(name,key))
  }
  filter.value=new URLSearchParams(location.search).get('pack')||''
- const host=document.querySelector('#family')||document.querySelector('#q')
+ const host=document.querySelector('#family')||document.querySelector('#q,#find')
  host?.after(filter)
  filter.onchange=update
+ const search=document.querySelector('#q,#find')
+ search?.addEventListener('input',()=>{if(filter.value==='new')update()})
  function locked(id,thumb){
   const item=showcase[id],pack=item.pack,dialog=document.createElement('dialog')
   dialog.className='pack-lock'
@@ -46,6 +50,21 @@
  }
  function update(){
   grid.replaceChildren()
+  if(filter.value==='new'){
+   const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+   for(const [key,title,category,n] of releases){
+    if(!norm(title+' '+category+' '+key).includes(norm(search?.value.trim()||'')))continue
+    const a=document.createElement('a');a.className='catalog-card';a.href=new URL('packs/'+key+'.zip',root);a.download=''
+    const label=document.createElement('span');label.textContent='NEW · '+category+' · '+n+' arquivos'
+    const name=document.createElement('b');name.textContent=title
+    const action=document.createElement('div');action.className='card-open';action.textContent='Baixar ZIP ↓'
+    a.append(label,name,action);grid.append(a)
+   }
+   const count=document.querySelector('#count')
+   if(count)count.textContent=grid.children.length+' packs novos'
+   if(!grid.children.length)grid.textContent='Nenhum pack novo com esse nome.'
+   return
+  }
   const buttons=[...source.children].filter(x=>x.tagName==='BUTTON')
   if(!window.kimAccount.full&&!filter.value&&!document.querySelector('#q,#find')?.value){
    const available=[],paid=[],rest=[]

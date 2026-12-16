@@ -20,7 +20,11 @@
    if(fresh)add(card,'b','NEW','newTag')
    add(card,'small',id+' · '+rows.length+' packs')
    const art=add(card,'span','','packArt art'+id)
-   if(id==='SFX'){
+   if(id==='UI'){
+    const img=add(art,'img','')
+    img.src='../packs/screens/ui-telas-79.webp';img.alt='Seleção de personagens'
+    img.style.cssText='width:100%;height:100%;left:0;padding:0;transform:none;object-fit:contain'
+   }else if(id==='SFX'){
     const audio=new Audio('../packs/art/demo.ogg')
     audio.preload='metadata'
     const play=add(wrap,'button','▶ Ouvir','listen')
