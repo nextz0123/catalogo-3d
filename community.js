@@ -30,7 +30,7 @@ function openProfile(){
  add('h2',meta.full_name||meta.name||meta.preferred_username||'Perfil do Discord')
  if(meta.preferred_username)add('small','@'+meta.preferred_username)
  add('p',account.role==='admin'?'Administrador':account.full?'Acesso completo':account.packs.length?account.packs.map(k=>account.names[k]).join(' · '):'Amostra gratuita')
- if(account.role==='admin')add('button','Gerenciar acessos').onclick=()=>{
+ if(account.role==='admin')add('button','Painel de administração').onclick=()=>{
   dialog.close()
   if($('members'))$('members').click()
   else location.href=new URL('comunidade/#acessos',root)
@@ -91,7 +91,7 @@ if(config.url&&config.key){
   finally{login.disabled=false}
  }
  const sessionResult=await client.auth.getSession()
- if($('hub')&&sessionResult.data.session)import('./access.js?v=51').then(m=>m.panel(client)).then(()=>{if(location.hash==='#acessos')$('members')?.click()})
+ if($('hub')&&sessionResult.data.session)import('./access.js?v=59').then(m=>m.panel(client)).then(()=>{if(location.hash==='#acessos')$('members')?.click()})
 }
 if($('hub'))init().catch(()=>{$('notice').textContent='Não foi possível carregar a comunidade. Tente novamente.'})
 async function init(){
