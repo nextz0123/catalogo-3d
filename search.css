@@ -1,0 +1,12 @@
+.card-catalog .catalog-search{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:8px;width:100%;grid-column:1/-1}
+.card-catalog .catalog-search :is(#q,#find){width:100%;min-width:0;margin:0;height:42px}
+.card-catalog .catalog-filter{position:relative}
+.card-catalog .catalog-filter summary{box-sizing:border-box;list-style:none;display:flex;align-items:center;gap:7px;min-height:42px;padding:0 12px;border:1px solid #ffffff25;border-radius:12px;background:#171922;color:#e5e9f4;cursor:pointer;white-space:nowrap}
+.card-catalog .catalog-filter summary::-webkit-details-marker{display:none}
+.card-catalog .catalog-filter summary::after{content:'⌄';color:#adb8d1}
+.card-catalog .catalog-filter[open] summary{border-color:#9ebcf9;color:white}
+.card-catalog .catalog-filter-options{position:absolute;z-index:12;top:calc(100% + 8px);right:0;width:min(290px,calc(100vw - 46px));box-sizing:border-box;max-height:min(65vh,460px);overflow:auto;display:grid;gap:9px;padding:12px;border:1px solid #ffffff25;border-radius:14px;background:#151721;box-shadow:0 15px 30px #0009}
+.card-catalog .catalog-filter:not([open]) .catalog-filter-options{display:none}
+.card-catalog .catalog-filter-options :is(.categories,.filters,#chips){display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:0}
+.card-catalog .catalog-filter-options select{box-sizing:border-box;width:100%;min-width:0;margin:0}
+.card-catalog .catalog-filter-options label{margin:0}

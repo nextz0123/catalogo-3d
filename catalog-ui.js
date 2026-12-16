@@ -27,10 +27,33 @@
   if(Object.keys(showcase).some(id=>id.startsWith(kind+'-')&&showcase[id].pack===key))filter.add(new Option(name,key))
  }
  filter.value=new URLSearchParams(location.search).get('pack')||''
- const host=document.querySelector('#family')||document.querySelector('#q,#find')
- host?.after(filter)
- filter.onchange=update
  const search=document.querySelector('#q,#find')
+ const fields=kind==='vfx'
+  ? ['.categories','.filters']
+  : ['#piece','#anime','#filter','#category','#origin','label:has(#complete),label:has(#available)']
+ if(search){
+  const toolbar=document.createElement('div')
+  toolbar.className='catalog-search'
+  const details=document.createElement('details')
+  details.className='catalog-filter'
+  const summary=document.createElement('summary')
+  summary.textContent='Filtros'
+  const options=document.createElement('div')
+  options.className='catalog-filter-options'
+  for(const selector of fields){
+   const element=document.querySelector(selector)
+   if(element)options.append(element)
+  }
+  options.append(filter)
+  details.append(summary,options)
+  search.before(toolbar)
+  toolbar.append(search,details)
+  if(filter.value)details.open=true
+  details.addEventListener('keydown',event=>{
+   if(event.key==='Escape'&&details.open){details.open=false;summary.focus()}
+  })
+ }
+ filter.onchange=update
  search?.addEventListener('input',()=>{if(filter.value==='new'||kind==='bonecos')update()})
  function locked(id,thumb){
   const item=showcase[id],pack=item.pack,dialog=document.createElement('dialog')
