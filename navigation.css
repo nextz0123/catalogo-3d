@@ -75,3 +75,16 @@
 }
 
 
+@media(min-width:1071px) and (max-width:1390px){
+ #kim-header nav a.tab{padding-inline:8px}
+ #kim-header #login span{display:none}
+ #kim-header #login{padding:8px}
+}
+@media(min-width:591px) and (max-width:780px){
+ #kim-header nav a.tab{padding-inline:4px;font-size:11px}
+ #kim-header nav #home .home-label{display:none}
+ #kim-header{padding-inline:6px;gap:4px}
+}
+@media(max-width:590px){
+ #kim-header nav{flex-wrap:wrap;justify-content:center;max-width:100%;border-radius:18px}
+}
