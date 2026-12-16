@@ -14,3 +14,4 @@ body.media-page{display:block;height:auto;overflow:auto;background:#08090f}
 #media audio{width:100%;height:34px;color-scheme:dark}
 #nextPage{margin:20px auto}
 #bundle a{font-size:12px;padding:8px 11px}
+.motionPreview{width:100%;display:grid;justify-items:center;border-radius:16px;background:radial-gradient(ellipse at 50% 77%,#344572,#11131d 80%);padding-bottom:10px}.motionPreview canvas{width:100%;cursor:pointer;display:block}.motionPreview button{font-size:12px!important;padding:7px 14px!important}
