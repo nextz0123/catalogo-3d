@@ -14,10 +14,38 @@
   const doc=new DOMParser().parseFromString(html,'text/html')
   for(const [id,title,color] of groups){
    const rows=[...doc.getElementById(id).nextElementSibling.querySelectorAll('article')]
-   const card=add(grid,'button','','packCard fresh')
+   const wrap=add(grid,'div','','previewWrap')
+   const card=add(wrap,'button','','packCard fresh')
    card.style.setProperty('--glow',color)
    if(fresh)add(card,'b','NEW','newTag')
    add(card,'small',id+' · '+rows.length+' packs')
+   const art=add(card,'span','','packArt art'+id)
+   if(id==='SFX'){
+    const audio=new Audio('../packs/art/demo.ogg')
+    audio.preload='metadata'
+    const play=add(wrap,'button','▶ Ouvir','listen')
+    play.setAttribute('aria-label','Ouvir amostra de efeitos sonoros')
+    play.onclick=()=>audio.paused?audio.play().catch(()=>play.textContent='Indisponível'):audio.pause()
+    audio.onplay=()=>{play.textContent='Ⅱ Pausar';art.classList.add('playing')}
+    audio.onpause=()=>{play.textContent='▶ Ouvir';art.classList.remove('playing')}
+    const bars=add(art,'span','','bars')
+    fetch('../packs/art/demo.ogg').then(r=>r.arrayBuffer()).then(buf=>new OfflineAudioContext(1,1,44100).decodeAudioData(buf)).then(decoded=>{
+     const data=decoded.getChannelData(0),step=Math.floor(data.length/46)
+     for(let i=0;i<46;i++){
+      let energy=0
+      for(let j=i*step;j<(i+1)*step;j++)energy+=data[j]*data[j]
+      const bar=add(bars,'i','')
+      bar.style.height=Math.min(100,6+Math.sqrt(energy/step)*320)+'%'
+      bar.style.animationDelay=(-i*0.072)+'s'
+     }
+    }).catch(()=>bars.textContent='♫')
+   }else{
+    const prefix={'3D':'model',UI:'ui',VFX:'fx'}[id]
+    for(const i of [0,2,1]){
+     const img=add(art,'img','')
+     img.alt='';img.src='../packs/art/'+prefix+i+'.png'
+    }
+   }
    add(card,'strong',title)
    add(card,'span','Ver arquivos ↗')
    card.onclick=()=>{
