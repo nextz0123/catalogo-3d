@@ -54,7 +54,7 @@
   })
  }
  let appendSakura=()=>{}
- if(kind==='bonecos'||kind==='vfx')import('./sakura-view.js?v=1').then(module=>{
+ if(kind==='bonecos'||kind==='vfx')import('./sakura-view.js?v=2').then(module=>{
   appendSakura=module.setupSakura(grid,filter,search,kind,root,update)
  }).catch(error=>console.warn(error))
  filter.onchange=update

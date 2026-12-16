@@ -1,3 +1,4 @@
+import {attachEffect} from './sakura-motion.js'
 export function setupSakura(grid, filter, search, kind, root, refresh) {
  if(kind!=='bonecos'&&kind!=='vfx')return ()=>{}
  const base=new URL('sakura/',root)
@@ -20,7 +21,7 @@ export function setupSakura(grid, filter, search, kind, root, refresh) {
   img.alt='Prévia aproximada de '+item.title
   return img
  }
- function open(item){
+ async function open(item){
   dialog.replaceChildren()
   const close=add(dialog,'button','Fechar ×')
   close.onclick=()=>dialog.close()
@@ -28,7 +29,24 @@ export function setupSakura(grid, filter, search, kind, root, refresh) {
   heading.id='sakura-title'
   dialog.setAttribute('aria-labelledby',heading.id)
   add(dialog,'p',item.path.join(' / '))
-  image(dialog,item)
+  const stage=add(dialog,'div')
+  stage.className='sakura-stage'
+  image(stage,item)
+  const controller=new AbortController()
+  let orbit
+  dialog.onclose=()=>{controller.abort();orbit?.dispose()}
+  if(item.orbit){
+   const help=add(dialog,'p','Arraste para girar · Roda ou pinça para aproximar')
+   help.className='sakura-help'
+   const reset=add(dialog,'button','Redefinir vista')
+   reset.className='sakura-reset'
+   reset.hidden=true
+   reset.onclick=()=>orbit?.reset()
+   import('./sakura-orbit.js').then(module=>module.showOrbit(stage,new URL(item.id+'.json',base),controller.signal)).then(result=>{
+    if(controller.signal.aborted){result?.dispose();return}
+    orbit=result;reset.hidden=false
+   }).catch(()=>{if(!controller.signal.aborted)help.textContent='Prévia estática disponível. Não foi possível abrir o 3D neste navegador.'})
+  }
   add(dialog,'small','Prévia aproximada. A aparência no Roblox Studio depende das malhas, texturas e efeitos do arquivo.')
   const download=add(dialog,'a','Baixar modelo Roblox ↓')
   download.href=new URL(item.id+'.zip',base)
@@ -39,7 +57,7 @@ export function setupSakura(grid, filter, search, kind, root, refresh) {
  function reset(){limit=30}
  filter.addEventListener('change',reset)
  search?.addEventListener('input',reset)
- fetch(new URL('index.json',base)).then(response=>{
+ fetch(new URL('index.json?v=2',base)).then(response=>{
   if(!response.ok)throw Error('Falha ao carregar Sakura')
   return response.json()
  }).then(rows=>{
@@ -60,6 +78,7 @@ export function setupSakura(grid, filter, search, kind, root, refresh) {
    card.dataset.sakura=item.id
    const img=image(card,item)
    img.loading='lazy'
+   if(kind==='vfx')attachEffect(card,item)
    const badge=add(card,'span','NEW')
    badge.className='sakura-badge'
    add(card,'b',item.title)

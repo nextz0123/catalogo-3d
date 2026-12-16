@@ -9,3 +9,12 @@ dialog.sakura-dialog{width:min(740px,94vw);height:auto;max-height:90dvh;padding:
 .sakura-dialog p,.sakura-dialog small{color:#c3cbdf;overflow-wrap:anywhere}
 .sakura-dialog img{display:block;width:100%;max-height:53dvh;object-fit:contain;background:#111624;border-radius:13px;margin:12px 0}
 .sakura-dialog a{margin-top:12px}
+.sakura-card .sakura-motion{position:absolute;top:0;left:0;width:100%;height:180px;object-fit:contain;pointer-events:none;opacity:0;mix-blend-mode:screen;z-index:1}
+.sakura-card .sakura-motion.playing{opacity:1}
+.sakura-stage:has(canvas){height:min(53dvh,460px);min-height:180px;background:#111624;border-radius:13px;margin:12px 0;overflow:hidden}
+.sakura-stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.sakura-stage canvas:active{cursor:grabbing}
+.sakura-help{font-size:13px}
+.sakura-dialog .sakura-reset{float:none;margin:0 12px 12px 0}
+.sakura-dialog .sakura-reset[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.sakura-card .sakura-motion{display:none}}
