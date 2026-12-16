@@ -136,7 +136,7 @@ function route(){
  if(pack&&!box.open)openPack(pack)
  const own=slug==='meus'
  for(const card of $('shelf').children)card.hidden=own&&!full&&!window.kimAccount.packs.includes(card.dataset.pack)
- $('shop').querySelector('h1').textContent=own?'Meus packs':'Loja de packs'
+ $('shop').querySelector('h1').textContent=own?'Meus packs':'Packs'
  $('ownNav')?.remove()
  if(own){
   const row=add($('shop'),'p',!full&&!window.kimAccount.packs.length?'Sua conta ainda não tem packs liberados. ':'')

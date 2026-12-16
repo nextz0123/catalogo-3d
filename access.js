@@ -14,7 +14,7 @@ export async function panel(client){
  const filter=make('select','',nav);filter.ariaLabel='Filtrar acesso'
  for(const t of ['Todas as contas','Administradores','Acesso completo','Packs individuais','Gratuito'])make('option',t,filter)
  const reload=make('button','Atualizar',nav)
- make('a','Preços e loja ↗',nav).href='../loja/#precos'
+ make('a','Preços e packs ↗',nav).href='../loja/#precos'
  make('a','Packs grátis ↗',nav).href='../packs/'
  const note=make('small','',box)
  const input=make('input','',box);input.placeholder='Buscar por nome ou ID do Discord'
