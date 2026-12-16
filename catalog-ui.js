@@ -56,9 +56,10 @@
     if(query&&!('ramen '+title+' '+key).toLowerCase().includes(query))continue
     const card=document.createElement('button');card.className='catalog-card';card.dataset.ramen=key
     const label=document.createElement('b');label.textContent=title
-    const image=document.createElement('img');image.src=new URL('packs/art/model'+(key==='MisoRamen'?0:key==='SpicyRamen'?2:1)+'.png',root);image.alt=''
+    const image=document.createElement('img');image.src=new URL('bonecos/ramen/'+key+'.webp',root);image.alt=''
     const action=document.createElement('div');action.className='card-open';action.textContent='Abrir em 3D ↗'
-    card.append(image,label,action);grid.append(card)
+    const badge=document.createElement('span');badge.className='ramen-new';badge.textContent='NEW'
+    card.append(image,badge,label,action);grid.append(card)
    }
   }
   if(filter.value==='new'){
