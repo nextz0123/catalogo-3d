@@ -53,8 +53,12 @@
    if(event.key==='Escape'&&details.open){details.open=false;summary.focus()}
   })
  }
+ let appendSakura=()=>{}
+ if(kind==='bonecos'||kind==='vfx')import('./sakura-view.js?v=1').then(module=>{
+  appendSakura=module.setupSakura(grid,filter,search,kind,root,update)
+ }).catch(error=>console.warn(error))
  filter.onchange=update
- search?.addEventListener('input',()=>{if(filter.value==='new'||kind==='bonecos')update()})
+ search?.addEventListener('input',()=>{if(filter.value==='new'||kind==='bonecos'||kind==='vfx')update()})
  function locked(id,thumb){
   const item=showcase[id],pack=item.pack,dialog=document.createElement('dialog')
   dialog.className='pack-lock'
@@ -73,6 +77,7 @@
  }
  function update(){
   grid.replaceChildren()
+  appendSakura()
   if(kind==='bonecos'&&['','free','mine','new'].includes(filter.value)){
    const query=(search?.value||'').trim().toLowerCase()
    for(const [key,title] of Object.entries(window.kimRamen||{})){
@@ -96,7 +101,7 @@
     a.append(label,name,action);grid.append(a)
    }
    const count=document.querySelector('#count')
-   if(count)count.textContent=grid.children.length+' packs novos'
+   if(count)count.textContent=grid.children.length+' novidades'
    if(!grid.children.length)grid.textContent='Nenhum pack novo com esse nome.'
    return
   }

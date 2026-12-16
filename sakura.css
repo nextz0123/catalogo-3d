@@ -1,0 +1,11 @@
+.sakura-card .sakura-badge{position:absolute;top:10px;right:10px;padding:5px 8px;border-radius:20px;background:#9af7cf;color:#052921;font:750 10px/1 system-ui;letter-spacing:1px;z-index:2;pointer-events:none}
+.sakura-card b{padding:10px 12px 0;overflow-wrap:anywhere}
+.sakura-card .sakura-source{padding:5px 12px;color:#b1bbce;font-size:12px}
+.sakura-more{grid-column:1/-1;margin:18px 0;text-align:center}
+.sakura-more:empty{display:none}
+.sakura-more button,.sakura-dialog :is(button,a){display:inline-block;border:1px solid #ffffff25;background:#202632;color:#eef3ff;padding:9px 14px;border-radius:12px;cursor:pointer}
+dialog.sakura-dialog{width:min(740px,94vw);height:auto;max-height:90dvh;padding:20px;box-sizing:border-box}
+.sakura-dialog button{float:right}
+.sakura-dialog p,.sakura-dialog small{color:#c3cbdf;overflow-wrap:anywhere}
+.sakura-dialog img{display:block;width:100%;max-height:53dvh;object-fit:contain;background:#111624;border-radius:13px;margin:12px 0}
+.sakura-dialog a{margin-top:12px}
