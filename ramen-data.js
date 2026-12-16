@@ -1,0 +1,1 @@
+window.kimRamen={"DeluxeRamen": "Ramen Deluxe", "MegaRamen": "Mega Ramen", "MisoRamen": "Ramen de missô", "Ramen": "Ramen clássico", "RamenCollection": "Coleção de ramen", "ShoyuRamen": "Ramen shoyu", "SpicyRamen": "Ramen picante", "TonkotsuRamen": "Ramen tonkotsu"}

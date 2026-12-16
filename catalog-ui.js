@@ -19,8 +19,8 @@
  const filter=document.createElement('select')
  filter.className='pack-filter';filter.ariaLabel='Filtrar por acesso'
  filter.add(new Option('Todos os itens',''))
- const releases=[["ramen", "Hanabira · Ramen", "3D", 8], ["crimson", "Crimson · Slash", "VFX", 10], ["shinobi", "Shinobi · Personagens", "3D", 10], ["movimentos", "Shinobi · Animações", "3D", 16], ["mapa", "Mini Skies · Cenário", "3D", 36], ["voo", "Mini Skies · Aeronaves", "3D", 105], ["fx-lighting", "Shindo · Lighting", "VFX", 34], ["fx-replicatedstorage", "Shindo · ReplicatedStorage", "VFX", 2312], ["fx-startergui", "Shindo · StarterGui", "VFX", 4], ["fx-starterplayer", "Shindo · StarterPlayer", "VFX", 688], ["fx-workspace", "Shindo · Workspace", "VFX", 164], ["vfx", "Efeitos de cena", "VFX", 587], ["raios", "Texturas de raios", "VFX", 4]].filter(x=>x[2]===({bonecos:'3D',vfx:'VFX'})[kind])
- if(releases.length)filter.add(new Option('NEW · Novidades','new'))
+ const releases=[["ramen", "Hanabira · Ramen", "3D", 8], ["crimson", "Crimson · Slash", "VFX", 10], ["shinobi", "Shinobi · Personagens", "3D", 10], ["movimentos", "Shinobi · Animações", "3D", 16], ["mapa", "Mini Skies · Cenário", "3D", 36], ["voo", "Mini Skies · Aeronaves", "3D", 105], ["fx-lighting", "Shindo · Lighting", "VFX", 34], ["fx-replicatedstorage", "Shindo · ReplicatedStorage", "VFX", 2312], ["fx-startergui", "Shindo · StarterGui", "VFX", 4], ["fx-starterplayer", "Shindo · StarterPlayer", "VFX", 688], ["fx-workspace", "Shindo · Workspace", "VFX", 164], ["vfx", "Efeitos de cena", "VFX", 587], ["raios", "Texturas de raios", "VFX", 4]].filter(x=>kind==='vfx'&&x[2]==='VFX')
+ if(releases.length||kind==='bonecos')filter.add(new Option('NEW · Novidades','new'))
  filter.add(new Option('Disponíveis para mim','mine'))
  filter.add(new Option('Gratuitos','free'))
  for(const [key,name] of Object.entries({...names,full:'Acervo completo'})){
@@ -31,7 +31,7 @@
  host?.after(filter)
  filter.onchange=update
  const search=document.querySelector('#q,#find')
- search?.addEventListener('input',()=>{if(filter.value==='new')update()})
+ search?.addEventListener('input',()=>{if(filter.value==='new'||kind==='bonecos')update()})
  function locked(id,thumb){
   const item=showcase[id],pack=item.pack,dialog=document.createElement('dialog')
   dialog.className='pack-lock'
@@ -50,6 +50,17 @@
  }
  function update(){
   grid.replaceChildren()
+  if(kind==='bonecos'&&['','free','mine','new'].includes(filter.value)){
+   const query=(search?.value||'').trim().toLowerCase()
+   for(const [key,title] of Object.entries(window.kimRamen||{})){
+    if(query&&!('ramen '+title+' '+key).toLowerCase().includes(query))continue
+    const card=document.createElement('button');card.className='catalog-card';card.dataset.ramen=key
+    const label=document.createElement('b');label.textContent=title
+    const image=document.createElement('img');image.src=new URL('packs/art/model'+(key==='MisoRamen'?0:key==='SpicyRamen'?2:1)+'.png',root);image.alt=''
+    const action=document.createElement('div');action.className='card-open';action.textContent='Abrir em 3D ↗'
+    card.append(image,label,action);grid.append(card)
+   }
+  }
   if(filter.value==='new'){
    const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
    for(const [key,title,category,n] of releases){
