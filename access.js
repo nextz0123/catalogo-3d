@@ -48,18 +48,18 @@ export async function panel(client){
   if(p[key])make('small',label+' · '+new Date(p[key]).toLocaleString('pt-BR'),name)
  }
  make('small',p.discord_id,name)
- if(p.is_owner){make('span','Administrador',row);continue}
+ if(p.is_owner)make('span','Administrador',row)
  const controls=make('section','',row)
  controls.style.cssText='display:grid;gap:6px;min-width:175px'
  const b=make('button',p.access_full?'Revogar acesso total':'Liberar acesso total',controls)
  const vaultBox=make('details','',controls)
  make('summary','Vaults · downloads',vaultBox)
  if(!vaults)make('small','Permissões de Vaults indisponíveis',vaultBox)
- else for(const slug of ['models','vfx','skills']){
+ else for(const slug of ['models','vfx','skills','characters','creatures','nature']){
   const line=make('label','',vaultBox);line.style.cssText='display:flex;align-items:center;gap:8px'
   const toggle=make('input','',line);toggle.type='checkbox';toggle.style.width='18px'
   toggle.checked=vaults.some(g=>g.uid===p.uid&&g.slug===slug)
-  make('span',slug,line)
+  make('span',({models:'Modelos 3D',vfx:'VFX',skills:'Skills',characters:'Personagens',creatures:'Criaturas',nature:'Natureza'})[slug],line)
   toggle.onchange=async()=>{
    toggle.disabled=true
    const {error}=await client.rpc('kim_vault_admin',{action:toggle.checked?'grant':'revoke',target:p.uid,slug})
@@ -70,6 +70,7 @@ export async function panel(client){
    note.textContent='Permissão atualizada · '+slug
   }
  }
+ if(p.is_owner){b.remove();continue}
  const group=make('details','',controls)
  make('summary','Packs individuais ('+p.packs.length+')',group).style.cursor='pointer'
  if(p.access_full)make('small','O acesso total já inclui todos os packs. As liberações individuais permanecem após revogar o total.',group)

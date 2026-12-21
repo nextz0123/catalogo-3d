@@ -64,11 +64,11 @@ if(nav&&!nav.querySelector('a[href*="roupas/"]')){
 if(nav){
  const tab=link('Vaults','vaults/','tab')
  tab.prepend(icon('M12 2 2 7l10 5 10-5z M2 12l10 5 10-5M2 17l10 5 10-5'))
- if(route==='vaults')tab.setAttribute('aria-current','page')
+ if(route==='vaults'){tab.classList.add('on');tab.setAttribute('aria-current','page')}
  nav.append(tab)
 }
 const extra=make('div','li-extras')
-for(const [path,name] of Object.entries({'loja/':'Packs','packs/':'Packs grátis','animacoes/':'Animações','sfx/':'Sons','ui.html':'Interfaces','ai/':'Vault IA','vaults/':'Vaults','comunidade/':'Comunidade'}))extra.append(link(name,path))
+for(const [path,name] of Object.entries({'animacoes/':'Animações','sfx/':'Sons','ui.html':'Interfaces','ai/':'Vault IA','vaults/':'Vaults','comunidade/':'Comunidade'}))extra.append(link(name,path))
 const footer=$('.site-footer')||$('footer')
 if(footer)footer.before(extra);else document.body.append(extra)
 const directory=make('dialog','li-directory')
@@ -77,8 +77,8 @@ directory.append(closeMenu,make('h2','','Explorar a biblioteca'))
 directory.setAttribute('aria-label','Explorar a biblioteca')
 const sections=[
  ['Acervo',{'':'Início','bonecos/':'Modelos 3D','armas/':'Armas','roupas/':'Roupas','vfx/':'Efeitos visuais'}],
- ['Mídia e interface',{'animacoes/':'Animações','sfx/':'Efeitos sonoros','ui.html':'Interfaces','packs/':'Packs gratuitos'}],
- ['Mais do Kim',{'loja/':'Loja de packs','comunidade/':'Comunidade','vaults/':'Vaults','ai/':'Vault para IAs','https://nextz0123.github.io/kim-roblox-gratis/':'Assets Roblox ↗'}]]
+ ['Mídia e interface',{'animacoes/':'Animações','sfx/':'Efeitos sonoros','ui.html':'Interfaces'}],
+ ['Mais do Kim',{'comunidade/':'Comunidade','vaults/':'Vaults','ai/':'Vault para IAs','recursos/':'Assets Roblox'}]]
 const cols=make('div','li-cols')
 for(const [title,entries] of sections){
  const col=make('div')
@@ -262,7 +262,7 @@ async function run(){
   for(const s of ['#search','#results'])if($(s))copy.append($(s))
   $('#search-source')?.remove()
   const actions=make('div','ed-actions'),main=link('Explorar modelos','bonecos/','ed-solid')
-  main.append(arrow());actions.append(main,link('Ver packs','loja/','ed-pill'));copy.append(actions)
+  main.append(arrow());actions.append(main);copy.append(actions)
   const orb=make('div','li-orb'),stage=make('div','li-scene'),mark=make('div','signature')
   mark.tabIndex=0;mark.role='button';mark.ariaLabel='Girar o símbolo 3D com as setas ou arrastando'
   const fallback=make('img');fallback.src=href('assets/kim-k-64.png');fallback.alt='K';mark.append(fallback)
@@ -289,7 +289,7 @@ async function run(){
   const cards=make('div','li-grid');hub.append(cards)
   Object.entries(labels).forEach(([key,title],i)=>cards.append(groupCard(title,all.filter(x=>x.kind===key),i,()=>location.assign(href(key+'/')))))
   const quick=make('div','li-extras')
-  quick.append(link('Ascendia Online  ·  NOVO','bonecos/?pack=ascendia'),link('Assets gratuitos ↗','https://nextz0123.github.io/kim-roblox-gratis/'),link('Packs','loja/'))
+  quick.append(link('Ascendia Online  ·  NOVO','bonecos/?pack=ascendia'),link('Assets gratuitos','recursos/'))
   hub.append(quick);watch()
   return
  }
