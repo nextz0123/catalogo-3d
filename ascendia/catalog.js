@@ -55,9 +55,17 @@ window.setupAscendia = function ({grid,filter,search,kind,root,refresh}) {
   download.href=url('zip/'+item.id+'.zip');download.download='Ascendia-'+item.id+'.zip'
   const hint=node('small',item.count+' arquivo'+(item.count===1?'':'s')+' .rbxmx · Roblox Studio')
   stage.append(preview(item,0,true))
+  dialog.classList.remove('is-wide')
   dialog.replaceChildren(close,badge(),title,note,stage,tools,hint,download)
   dialog.setAttribute('aria-labelledby',title.id)
   dialog.onclose=()=>{controller.abort();dialog.replaceChildren()}
+  const expand=node('button','Ampliar'),bg=node('button','Fundo claro'),share=node('button','Copiar link')
+  expand.onclick=()=>{expand.textContent=dialog.classList.toggle('is-wide')?'Reduzir':'Ampliar'}
+  bg.onclick=()=>{bg.textContent=stage.classList.toggle('is-light')?'Fundo escuro':'Fundo claro'}
+  share.onclick=async()=>{
+   const address=new URL(kind+'/?pack=ascendia&asc='+item.id,root).href
+   try{await navigator.clipboard.writeText(address);share.textContent='Link copiado'}catch{prompt('Copie o link',address)}
+  }
   dialog.showModal()
   if(item.model){
    tools.textContent='Carregando modelo 3D…'
@@ -66,7 +74,7 @@ window.setupAscendia = function ({grid,filter,search,kind,root,refresh}) {
     const reset=node('button','Centralizar'),spin=node('button','Giro automático')
     reset.onclick=()=>controls.reset()
     spin.onclick=()=>{controls.autoRotate=!controls.autoRotate;spin.textContent=controls.autoRotate?'Pausar giro':'Giro automático'}
-    tools.replaceChildren(node('small','Arraste para girar · Roda ou pinça para zoom'),reset,spin)
+    tools.replaceChildren(node('small','Arraste para girar · Roda ou pinça para zoom'),reset,spin,expand,bg,share)
    }).catch(()=>{if(!controller.signal.aborted)tools.textContent='Prévia estática. Ative o WebGL para girar.'})
   }else if(item.pics){
    let i=0
@@ -77,6 +85,7 @@ window.setupAscendia = function ({grid,filter,search,kind,root,refresh}) {
      const next=node('button','Próxima textura')
      next.onclick=()=>{i=(i+1)%item.pics.length;show()};tools.append(next)
     }
+    tools.append(expand,bg,share)
     const anim=stage.firstChild.getAnimations()[0]
     if(anim){
      const pause=node('button','Pausar')
@@ -129,6 +138,7 @@ window.setupAscendia = function ({grid,filter,search,kind,root,refresh}) {
  search?.addEventListener('input',refresh)
  fetch(url('items.json')).then(r=>r.json()).then(data=>{
   items=data.filter(x=>x.k===kind)
+  window.kimAscOpen=id=>{const x=items.find(i=>i.id===id);if(x)open(x)}
   for(const c of [...new Set(items.map(x=>x.c))].sort((a,b)=>a.localeCompare(b,'pt-BR')))category.add(new Option(c,c))
   refresh()
   const hit=items.find(x=>x.id===params.get('asc'))

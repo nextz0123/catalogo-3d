@@ -157,6 +157,7 @@
  let scheduled=false
  new MutationObserver(()=>{if(!scheduled){scheduled=true;requestAnimationFrame(()=>{scheduled=false;update()})}}).observe(source,{childList:true})
  update()
+ document.dispatchEvent(new Event('kim-catalog-ready'))
  const stamp=document.createElement('div');stamp.className='catalog-heading'
  const title=document.createElement('h1');title.textContent=document.body.classList.contains('weapons')?'Armas 3D':document.body.classList.contains('vfx')?'Efeitos visuais':'Modelos 3D'
  const subtitle=document.createElement('p');subtitle.textContent=document.body.classList.contains('weapons')?'Kunais, espadas, lanças e shurikens do arquivo salvo. Abra um card para inspecionar o modelo.':'Explore a coleção e abra um card para visualizar em 3D.'
