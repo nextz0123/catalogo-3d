@@ -136,7 +136,7 @@ window.setupAscendia = function ({grid,filter,search,kind,root,refresh}) {
  }
  category.onchange=()=>{if(category.value)filter.value='ascendia';refresh()}
  search?.addEventListener('input',refresh)
- fetch(url('items.json')).then(r=>r.json()).then(data=>{
+ window.kimAscReady=fetch(url('items.json')).then(r=>r.json()).then(data=>{
   items=data.filter(x=>x.k===kind)
   window.kimAscOpen=id=>{const x=items.find(i=>i.id===id);if(x)open(x)}
   for(const c of [...new Set(items.map(x=>x.c))].sort((a,b)=>a.localeCompare(b,'pt-BR')))category.add(new Option(c,c))

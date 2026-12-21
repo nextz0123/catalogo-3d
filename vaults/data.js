@@ -1,0 +1,15 @@
+export const names=['Singularidade','Corte lunar','Arco elétrico','Coluna de fogo','Geada radial','Escudo facetado','Estilhaços orbitais','Eco espectral','Sol cadente','Coroa prismática','Pulso de choque','Selo astral','Feixe de plasma','Vórtice','Chuva de meteoros','Florescer','Portal duplo','Cascata de luz','Dardos de gelo','Explosão estelar']
+export const colors=['#9871ff','#98efff','#59aeff','#ff7329','#89e9ff','#a483ff','#ea9b68','#677dff','#ffbb48','#3bfaf3','#ff9274','#bf8cff','#ff4389','#67f6d2','#ff8045','#55ffa4','#7799ff','#ffe58c','#a0eaff','#f8cef8']
+export const models=['Espada do zênite','Cajado orbital','Coroa de sal','Guardião de quartzo','Machado bifacial','Frasco de essência','Farol de névoa','Portal do eclipse','Arauto alado','Sentinela flutuante']
+export const materials=['Titânio','Gelo','Obsidiana','Cobre','Jade','Porcelana','Vidro','Plasma']
+export const skills=['Void Rupture','Celestial Slash','Thunder Step','Infernal Burst','Frost Domain','Arcane Barrier','Gravity Collapse','Phantom Dash','Solar Descent','Crystal Ascension']
+export const categories=['Espaço','Corpo a corpo','Movimento','Fogo','Gelo','Defesa','Gravidade','Movimento','Solar','Transformação','Impacto','Magia','Energia','Vento','Fogo','Cura','Espaço','Luz','Gelo','Energia']
+export const phases=[[13,0,19],[11,1,18],[2,7,10],[13,3,14],[11,4,18],[11,5,10],[6,0,10],[7,13,16],[17,8,19],[6,9,15]]
+export const assets=[]
+for(const [type,prefix,list] of [['skills','s',skills],['models','m',models],['vfx','f',names],['materials','p',materials]])list.forEach((name,i)=>assets.push({id:prefix+i,type,i,name,cat:type==='models'?['Espada','Cajado','Acessório','Criatura','Machado','Poção','Cenário','Cenário','Criatura','Drone'][i]:type==='materials'?'PBR':categories[i],origin:'Kim Originals',img:'thumb/'+prefix+i+'.webp',format:type==='models'?'Malha procedural':type==='skills'?'Timeline':type==='vfx'?'WebGL':'PBR'}))
+export const event=(fx,start=0,len=3)=>({fx,start,len,color:colors[fx],accent:'#ffffff',size:1,x:0,y:0,z:0,turn:0,opacity:1,count:190,spread:1,gravity:0,seed:4,glow:1,anchor:'Centro',endSize:1})
+export function project(a){
+ const skill=a.type==='skills',i=a.i||0
+ const events=skill?phases[i].map((fx,j)=>({...event(fx,[0,1.05,2.52][j],[1.75,2.42,1.68][j]),anchor:j===2?'Destino':j===1?'Trajeto':'Origem',color:colors[i]})):a.type==='vfx'&&!a.ref?[event(i)]:[]
+ return {name:a.name,model:skill?'m'+[1,0,3,1,2,3,4,8,6,9][i]:a.type==='materials'?'m1':a.type==='models'?a.id:'',material:a.type==='materials'?i:-1,events,duration:skill?4.2:3,distance:skill?3:0,direction:0,scale:1,pose:skill?['Elevar','Cortar','Avançar','Elevar','Girar','Guarda','Girar','Avançar','Elevar','Girar'][i]:'Guarda',tint:'#a7ddff',metal:.4,rough:.24,alpha:1,emission:.16,light:'Polar',env:'Estúdio',mode:'Original',exposure:1}
+}

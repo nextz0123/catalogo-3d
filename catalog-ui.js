@@ -2,8 +2,9 @@
  const source=document.getElementById('list'),viewer=document.querySelector('main article')
  if(!source||!viewer)return
  document.body.classList.add('card-catalog')
+ const classic=document.documentElement.classList.contains('li-classic')
  const grid=document.createElement('div');grid.className='catalog-grid'
- const main=document.querySelector('main');main.append(grid)
+ const main=document.querySelector('main');if(classic)main.append(grid)
  const modal=document.createElement('dialog');modal.className='model-dialog'
  const close=document.createElement('button');close.className='close-viewer';close.textContent='✕ Fechar';close.setAttribute('aria-label','Fechar visualizador')
  const heading=document.createElement('div');heading.className='dialog-top';heading.textContent='Visualizador 3D';heading.append(close)
@@ -73,7 +74,19 @@
   document.body.append(dialog);dialog.showModal()
  }
  const renderAscendia=window.setupAscendia?.({grid,filter,search,kind,root,refresh:update})||(()=>0)
+ if(!classic){
+  window.kimOpenItem=id=>{
+   const target=Array.from(source.children).find(b=>b.tagName==='BUTTON'&&kind+'-'+b.dataset.id===id)
+   if(!target)return false
+   if(allows(id))open(target)
+   else locked(id,target.querySelector('img')?.src)
+   return true
+  }
+  document.dispatchEvent(new Event('kim-catalog-ready'))
+  return
+ }
  function update(){
+  if(!classic)return
   grid.replaceChildren()
   if(filter.value==='ascendia'){
    if(!renderAscendia()){
@@ -163,4 +176,5 @@
  const subtitle=document.createElement('p');subtitle.textContent=document.body.classList.contains('weapons')?'Kunais, espadas, lanças e shurikens do arquivo salvo. Abra um card para inspecionar o modelo.':'Explore a coleção e abra um card para visualizar em 3D.'
  subtitle.textContent='Itens com cadeado têm prévia. Filtre por pack ou veja os itens disponíveis para você.';stamp.append(title,subtitle)
  if(!document.body.classList.contains('vfx'))main.prepend(stamp)
+ document.querySelector('.ed-wait')?.remove()
 })()

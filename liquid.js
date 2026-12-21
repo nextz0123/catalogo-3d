@@ -34,14 +34,41 @@ document.addEventListener('pointermove',e=>{
  item.style.setProperty('--x',x*100+'%');item.style.setProperty('--y',y*100+'%')
  item.style.setProperty('--tiltX',(0.5-y)*7+'deg');item.style.setProperty('--tiltY',(x-.5)*8+'deg')
 },{passive:true})
+root.dataset.page=route||'home'
+const header=$('header.top')
+if(header)header.id='kim-header'
+const icon=d=>{
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg')
+ svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('class','ed-icon');svg.setAttribute('aria-hidden','true')
+ svg.innerHTML='<path d="'+d+'"/>'
+ return svg
+}
+const arrow=()=>icon('M5 19 19 5M6 5h13v13')
+document.addEventListener('pointermove',e=>{
+ if(pause||e.pointerType!=='mouse')return
+ glow.style.setProperty('--cursor',30+e.clientX/innerWidth*50+'%')
+ const b=e.target.closest('.ed-solid,.li-launch')
+ if(b){const r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.07)+'px '+((e.clientY-r.top-r.height/2)*.12)+'px';b.onpointerleave=()=>b.style.translate=''}
+},{passive:true})
+document.addEventListener('keydown',e=>{
+ if(e.key==='/'&&!$('dialog[open]')&&!e.ctrlKey&&!e.metaKey&&!e.target.matches('input,textarea,select,[contenteditable]')){
+ const field=$('.li-query,.li-copy #search input,#findUI,#media input')
+ if(field){e.preventDefault();field.focus()}}
+})
 const nav=$('#kim-header nav')
 if(nav&&!nav.querySelector('a[href*="roupas/"]')){
  const wardrobe=link('Roupas','roupas/','tab')
  if(route==='roupas')wardrobe.setAttribute('aria-current','page')
  nav.querySelector('#weapons')?.after(wardrobe)
 }
+if(nav){
+ const tab=link('Vaults','vaults/','tab')
+ tab.prepend(icon('M12 2 2 7l10 5 10-5z M2 12l10 5 10-5M2 17l10 5 10-5'))
+ if(route==='vaults')tab.setAttribute('aria-current','page')
+ nav.append(tab)
+}
 const extra=make('div','li-extras')
-for(const [path,name] of Object.entries({'loja/':'Packs','packs/':'Packs grátis','animacoes/':'Animações','sfx/':'Sons','ui.html':'Interfaces','ai/':'Vault','comunidade/':'Comunidade'}))extra.append(link(name,path))
+for(const [path,name] of Object.entries({'loja/':'Packs','packs/':'Packs grátis','animacoes/':'Animações','sfx/':'Sons','ui.html':'Interfaces','ai/':'Vault IA','vaults/':'Vaults','comunidade/':'Comunidade'}))extra.append(link(name,path))
 const footer=$('.site-footer')||$('footer')
 if(footer)footer.before(extra);else document.body.append(extra)
 const directory=make('dialog','li-directory')
@@ -51,7 +78,7 @@ directory.setAttribute('aria-label','Explorar a biblioteca')
 const sections=[
  ['Acervo',{'':'Início','bonecos/':'Modelos 3D','armas/':'Armas','roupas/':'Roupas','vfx/':'Efeitos visuais'}],
  ['Mídia e interface',{'animacoes/':'Animações','sfx/':'Efeitos sonoros','ui.html':'Interfaces','packs/':'Packs gratuitos'}],
- ['Mais do Kim',{'loja/':'Loja de packs','comunidade/':'Comunidade','ai/':'Vault para IAs','https://nextz0123.github.io/kim-roblox-gratis/':'Assets Roblox ↗'}]]
+ ['Mais do Kim',{'loja/':'Loja de packs','comunidade/':'Comunidade','vaults/':'Vaults','ai/':'Vault para IAs','https://nextz0123.github.io/kim-roblox-gratis/':'Assets Roblox ↗'}]]
 const cols=make('div','li-cols')
 for(const [title,entries] of sections){
  const col=make('div')
@@ -61,12 +88,15 @@ for(const [title,entries] of sections){
 }
 directory.append(cols)
 const launch=button('☰',()=>directory.showModal(),'li-launch')
+launch.replaceChildren(icon('M3 8h18M3 16h18'))
+launch.setAttribute('aria-haspopup','dialog')
 launch.ariaLabel='Todas as seções';launch.title='Todas as seções'
 directory.onclick=e=>{if(e.target===directory&&e.clientX<directory.getBoundingClientRect().left)directory.close()}
 document.body.append(directory)
 const account=$('#kim-header .account-tools')
 if(account)account.prepend(launch)
 else{launch.classList.add('li-fixed');document.body.append(launch)}
+if($('#login')&&!$('#login').hasAttribute('aria-label'))$('#login').setAttribute('aria-label','Entrar com Discord')
 if($('#media')){
  const media=$('#media'),filter=media.querySelector('select')
  const picker=make('div','li-media')
@@ -82,16 +112,42 @@ if($('#media')){
   filter.addEventListener('change',sync);sync()
  })
 }
+// Controls operate on the original lists so permissions and downloads remain in place.
+if($('#shop')){
+ const jump=make('div','ed-jump')
+ for(const [id,title] of [['shelf','Coleções'],['newPacks','Packs gratuitos'],['try','Testar em 3D']]){
+  const anchor=link(title,'loja/#'+id)
+  anchor.append(arrow());jump.append(anchor)
+ }
+ $('#shelf').before(jump)
+}
+if($('#interfaces')){
+ const tools=make('div','ed-interface')
+ $('#findUI').before(tools)
+ const size=button('Ampliar prévias',()=>{
+  const large=$('#uiPacks').classList.toggle('ed-large')
+  size.setAttribute('aria-pressed',String(large));size.textContent=large?'Compactar prévias':'Ampliar prévias'
+ },'ed-pill')
+ tools.append($('#findUI'),$('#newUI'),size)
+}
+const sign=link('Kim Library','','ed-sign')
+extra.prepend(sign)
+const up=button('Voltar ao topo ↑',()=>{window.scrollTo({top:0,behavior:pause?'auto':'smooth'});$('#kim-header .word')?.focus({preventScroll:true})},'ed-pill')
+extra.append(up)
 const home=route===''
-const deep=(initial.hash&&!initial.searchParams.has('grupo'))||['pack','asc','cat','sub','id'].some(x=>initial.searchParams.has(x))
-if(!home&&(!labels[route]||deep||initial.searchParams.has('lista'))){
+if(!home&&(!labels[route]||root.classList.contains('li-classic'))){
  if(labels[route]){
   const back=link('← Explorar categorias',route+'/','li-back')
   $('#kim-header')?.after(back)
  }
  extra.append(pauseButton)
 }else{
- run().catch(error=>{console.error(error);root.classList.remove('li-explore');$('#li-hub')?.remove()})
+ const waiting=$('.ed-wait')
+ run().then(()=>waiting.remove()).catch(error=>{
+  console.error(error)
+  $('#li-hub')?.remove()
+  waiting.replaceChildren('Falha ao carregar o acervo. ',button('Tentar novamente',()=>location.reload(),'ed-pill'))
+ })
 }
 async function run(){
  const [catalog,asc,library]=await Promise.all(['showcase.json','ascendia/items.json','library.json'].map(p=>fetch(href(p)).then(r=>r.json())))
@@ -135,9 +191,29 @@ async function run(){
  }
  for(const x of all)x.key=clean([x.n,x.id,x.source,...x.tags,...x.path].join(' '))
  const hub=make('div','li-hub');hub.id='li-hub'
- const main=$('main')
- main.before(hub)
+ const main=$('#viewer-source')||$('main')
+ main.before(hub);hub.setAttribute('role','main')
  root.classList.add('li-explore')
+ // Normalize transparent padding only in small weapon previews.
+ const crops=new Map()
+ function trimWeapon(img){
+  const key=img.src
+  if(!crops.has(key)){
+   const canvas=make('canvas')
+   canvas.width=canvas.height=96
+   const ctx=canvas.getContext('2d')
+   ctx.drawImage(img,0,0,96,96)
+   const {data}=ctx.getImageData(0,0,96,96)
+   let left=96,top=96,right=0,bottom=0
+   for(let i=3;i<data.length;i+=4)if(data[i]>36){
+    const x=(i>>2)%96,y=i/384|0
+    left=Math.min(x,left);right=Math.max(x,right);top=Math.min(y,top);bottom=Math.max(y,bottom)
+   }
+   const size=Math.max(right-left,bottom-top)
+   crops.set(key,size>2&&size<73?Math.min(3.3,79/size):1)
+  }
+  img.style.scale=crops.get(key)
+ }
  const picture=x=>{
   if(!x.img)return make('span','li-placeholder','◇')
   if(!x.model&&x.pic?.[1]>1){
@@ -149,7 +225,7 @@ async function run(){
    f._play=()=>f.animate(arr,{duration:1000*n*n/fps,iterations:Infinity})
    return f
   }
-  const i=make('img');i.alt='';i.src=href(x.img);i.loading='lazy';i.decoding='async'
+  const i=make('img');i.alt='';if(x.kind==='armas'&&new URL(href(x.img)).origin===location.origin)i.onload=()=>trimWeapon(i);i.src=href(x.img);i.loading='lazy';i.decoding='async'
   i.onerror=()=>i.replaceWith(make('span','li-placeholder','◇'))
   return i
  }
@@ -190,12 +266,12 @@ async function run(){
   })
  }
  setInterval(()=>{if(!pause&&!document.hidden&&!$('dialog[open]'))for(const [el,step] of carousel)if(el.isConnected&&el.classList.contains('in-view')&&!el.matches(':hover,:focus-visible'))step()},4300)
- const hue=[256,179,320,219,36,148,290,197]
+ const hue=[210,197,220,204,212,190,218,197]
  function groupCard(title,items,i,action,caption){
   const b=button('',action,'li-card')
   b.style.setProperty('--h',hue[i%hue.length]);b.style.setProperty('--i',Math.min(8,i))
-  b.append(make('span','li-num',items.length.toLocaleString('pt-BR')+' '+(items.length===1?'item':'itens')),make('span','li-arrow','↗'))
-  trio(b,items)
+  b.append(make('span','li-num',items.length.toLocaleString('pt-BR')+' '+(items.length===1?'item':'itens')),make('span','li-arrow'))
+  b.lastChild.append(arrow());trio(b,items)
   const bottom=make('div','li-bottom')
   bottom.append(make('strong','',title),make('span','',caption||[...new Set(items.map(x=>x.path[1]))].slice(0,3).join('  ·  ')))
   b.append(bottom);return b
@@ -207,18 +283,39 @@ async function run(){
  if(home){
   hub.classList.add('li-home')
   const hero=make('section','li-hero'),copy=make('div','li-copy')
-  copy.append(make('div','li-kicker','KIM LIBRARY    /    ROBLOX STUDIO'),make('h1','','Biblioteca de criação'),make('p','','Explore modelos 3D, equipamentos e efeitos para o seu próximo jogo.'))
+  copy.append(make('div','li-kicker','Recursos para Roblox Studio'),make('h1','','Kim Library'),make('p','','Modelos 3D, roupas e efeitos visuais para criar seu próximo jogo.'))
   for(const s of ['#search','#results'])if($(s))copy.append($(s))
-  const orb=make('div','li-orb'),stage=make('div','li-scene')
-  orb.append(stage,link('Arcane Guardian  ↗','bonecos/?pack=ascendia&asc=2805','li-caption'))
+  $('#search-source')?.remove()
+  const actions=make('div','ed-actions'),main=link('Explorar modelos','bonecos/','ed-solid')
+  main.append(arrow());actions.append(main,link('Ver packs','loja/','ed-pill'));copy.append(actions)
+  const orb=make('div','li-orb'),stage=make('div','li-scene'),mark=make('div','signature')
+  mark.tabIndex=0;mark.role='button';mark.ariaLabel='Girar o símbolo 3D com as setas ou arrastando'
+  const fallback=make('img');fallback.src=href('assets/kim-k-64.png');fallback.alt='K';mark.append(fallback)
+  const deck=make('div','ed-deck'),caption=make('span','ed-label','01   /   K em vidro')
+  let session
+  const change=button('Ver personagem',async()=>{
+   const next=stage.hidden
+   stage.hidden=!next;mark.hidden=next
+   change.textContent=next?'Ver símbolo':'Ver personagem'
+   caption.replaceChildren(next?link('02 / Arcane Guardian ↗','bonecos/?pack=ascendia&asc=2805'):'01 / K em vidro')
+   if(!next){session?.abort();heroControls=null;stage.replaceChildren()}
+   if(next&&!stage.childElementCount){
+    session=new AbortController()
+    change.disabled=true
+    try{heroControls=await (await import(href('ascendia/orbit.js'))).show(stage,'2805',session.signal);motion()}
+    catch{stage.append(picture(all.find(x=>x.asc==='2805')))}
+    finally{change.disabled=false}
+   }
+  },'ed-switch')
+  stage.hidden=true;deck.append(caption,change);orb.append(mark,stage,deck)
   hero.append(copy,orb);hub.append(hero)
+  if(!navigator.connection?.saveData)import(href('prism/k.js')).then(m=>m.mount(mark)).catch(()=>{mark.removeAttribute('role');mark.tabIndex=-1})
   const bar=make('div','li-bar');bar.append(make('h2','','Explorar por coleção'),pauseButton);hub.append(bar)
   const cards=make('div','li-grid');hub.append(cards)
   Object.entries(labels).forEach(([key,title],i)=>cards.append(groupCard(title,all.filter(x=>x.kind===key),i,()=>location.assign(href(key+'/')))))
   const quick=make('div','li-extras')
   quick.append(link('Ascendia Online  ·  NOVO','bonecos/?pack=ascendia'),link('Assets gratuitos ↗','https://nextz0123.github.io/kim-roblox-gratis/'),link('Packs','loja/'))
   hub.append(quick);watch()
-  import(href('ascendia/orbit.js')).then(m=>m.show(stage,'2805',new AbortController().signal)).then(c=>{heroControls=c;motion()}).catch(()=>stage.append(picture(all.find(x=>x.asc==='2805'))))
   return
  }
  const list=all.filter(x=>x.kind===route)
@@ -229,19 +326,35 @@ async function run(){
  function reset(){limit=24;query='';choice='all';paint();window.scrollTo(0,0)}
  addEventListener('popstate',()=>{state=new URLSearchParams(location.search);reset()})
  const allowed=x=>x.pack==='free'||(!x.ramen&&!x.asc&&window.kimAccount?.allows(x.id))
- function view(x){
-  if(x.asc&&window.kimAscOpen){window.kimAscOpen(x.asc);return}
-  const item=x.ramen?$('[data-ramen="'+x.ramen+'"]'):$('[data-item="'+x.id+'"]')
-  if(item){
-   item.click()
-   history.replaceState({},'',href(route+'/')+(state.size?'?'+state:''))
-   return
-  }
-  location.assign(href(route+'/?lista=1'+(x.asc?'&pack=ascendia&asc='+x.asc:'#'+x.id.split('-')[1])))
+ let pendingItem
+ async function view(x){
+  if(x.ramen)return
+  pendingItem?.remove()
+  const status=make('div','ed-notice','Preparando visualizador...')
+  pendingItem=status
+  status.role='status'
+  const trigger=document.activeElement
+  const timer=setTimeout(()=>{if(status===pendingItem)trigger?.closest('.li-product')?.append(status)},250)
+  try{
+   if(!window.kimLoadViewer)await import(href('start.js?v=52'))
+   await window.kimLoadViewer()
+   if(x.asc)await window.kimAscReady
+   if(status!==pendingItem||!trigger.isConnected)return
+   if(x.asc)window.kimAscOpen(x.asc)
+   else if(!window.kimOpenItem(x.id))throw Error('Item indisponível')
+   status.remove()
+  }catch(error){
+   console.error(error)
+   if(status===pendingItem){
+    status.replaceChildren('Visualizador indisponível. ',button('Recarregar',()=>location.reload(),'ed-pill'))
+    hub.prepend(status)
+   }
+  }finally{clearTimeout(timer)}
  }
  function product(x){
   const card=make('div','li-product')
   const b=button('',()=>view(x),'li-open'),art=make('span','li-art')
+  if(x.ramen)b.dataset.ramen=x.ramen
   art.append(picture(x))
   const meta=make('small','',[...new Set([x.source,x.path[1]])].join('  ·  '))
   b.append(art,meta,make('strong','',x.n),make('span','li-action',allowed(x)?(x.model?'Girar em 3D  ↗':'Ver recurso  ↗'):'Ver pack  ↗'))
@@ -268,8 +381,16 @@ async function run(){
   for(const [key,label] of Object.entries({all:'Todos os itens',free:'Grátis',mine:'Disponíveis para mim',new:'Novidades',saved:'Favoritos',asc:'Ascendia Online'}))opts.add(new Option(label,key))
   opts.value=choice
   tools.append(input,opts,link('Visualização clássica ↗',route+'/?lista=1'))
-  hub.append(tools)
-  const result=make('div');hub.append(result)
+  const layout=make('div','edition-layout'),rail=make('div','ed-rail'),pane=make('section','ed-pane')
+  rail.append(make('div','ed-label',a?'Subcategorias':'Categorias'))
+  const cats=new Map()
+  for(const x of list)if(!a||x.path[0]===a){const name=x.path[a?1:0];cats.set(name,(cats.get(name)||0)+1)}
+  for(const [name,count] of [['Tudo',[...cats.values()].reduce((s,n)=>s+n,0)],...[...cats].sort((x,y)=>y[1]-x[1])]){
+   const tab=button(name,()=>name==='Tudo'?select(a):a?select(a,name):select(name))
+   tab.append(make('span','',count));tab.setAttribute('aria-pressed',String((b||'Tudo')===name));rail.append(tab)
+  }
+  if(a)rail.append(button('← Categorias',()=>select()))
+  const result=make('div');pane.append(tools,result);layout.append(rail,pane);hub.append(layout)
   function show(){
    carousel.clear();result.replaceChildren()
    const found=list.filter(x=>(!a||a===x.path[0])&&(!b||b===x.path[1])&&x.key.includes(clean(query))&&({free:x.pack==='free',mine:allowed(x),new:x.new,saved:saved.has(x.id),asc:x.asc,all:true})[choice])
@@ -285,7 +406,9 @@ async function run(){
    const bar=make('div','li-bar')
    bar.append(make('h2','',query?'Resultados':choice==='saved'?'Favoritos':b?'Todos os itens':'Explorar itens'),make('span','',found.length.toLocaleString('pt-BR')+' resultados'))
    const gallery=make('div','li-gallery')
-   result.append(bar,gallery)
+   const toggle=button('',()=>{localStorage.setItem('kim.layout',gallery.classList.contains('rows')?'grid':'rows');layoutMode()},'ed-pill')
+   function layoutMode(){const rows=localStorage.getItem('kim.layout')==='rows';gallery.classList.toggle('rows',rows);toggle.textContent=rows?'Ver grade':'Ver lista'}
+   layoutMode();bar.append(toggle);result.append(bar,gallery)
    const more=button('Carregar mais',()=>{limit+=24;append()},'li-more');result.append(more)
    function append(){
     found.slice(gallery.children.length,limit).forEach(x=>gallery.append(product(x)))

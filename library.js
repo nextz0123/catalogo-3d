@@ -33,7 +33,7 @@ async function details(x){
  }catch{d.append(el('p','Falha ao carregar downloads. Abra a ficha novamente.'))}
 }
 const grid=$('.catalog-grid')
-if(grid){
+if(grid||window.kimOpenItem){
  let folder=location.pathname.split('/').filter(Boolean).pop()
  const current=()=>map.get(folder+'-'+location.hash.slice(1))
  let bar=$('.dialog-top');bar.firstChild.textContent=''
@@ -42,8 +42,8 @@ if(grid){
  let b=[...grid.children].findIndex(b=>b.dataset.id===window.requestedItem)
  if(window.requestedItem&&b>=0&&grid.children[b]){window.requestedItem='';grid.children[b].click()}
  }
- new MutationObserver(direct).observe(grid,{childList:true});direct()
+ if(grid)new MutationObserver(direct).observe(grid,{childList:true});if(grid)direct()
  $('.model-dialog').addEventListener('close',()=>history.replaceState(null,'',location.pathname+location.search))
- window.addEventListener('hashchange',()=>{window.requestedItem=location.hash.slice(1);direct()})
+ if(grid)window.addEventListener('hashchange',()=>{window.requestedItem=location.hash.slice(1);direct()})
 }
 

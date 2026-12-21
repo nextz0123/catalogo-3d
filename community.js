@@ -91,7 +91,7 @@ if(config.url&&config.key){
   finally{login.disabled=false}
  }
  const sessionResult=await client.auth.getSession()
- if($('hub')&&sessionResult.data.session)import('./access.js?v=60').then(m=>m.panel(client)).then(()=>{if(location.hash==='#acessos')$('members')?.click()})
+ if($('hub')&&sessionResult.data.session)import('./access.js?v=61').then(m=>m.panel(client)).then(()=>{if(location.hash==='#acessos')$('members')?.click()})
 }
 if($('hub'))init().catch(()=>{$('notice').textContent='Não foi possível carregar a comunidade. Tente novamente.'})
 async function init(){

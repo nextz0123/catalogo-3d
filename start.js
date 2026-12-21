@@ -159,12 +159,30 @@ function addWindow(src){
  }
 }
 
-for(const old of document.querySelectorAll('script[type="kim"],script[type="kim-module"]')){
+async function activate(scripts){
+ for(const old of scripts){
  const tag=document.createElement('script')
- if(old.type==='kim-module')tag.type='module'
- if(old.src){
-  tag.src=old.src
-  await new Promise(resolve=>{tag.onload=resolve;tag.onerror=()=>{warn('Falha ao carregar o catálogo. Atualize a página.');resolve()};old.replaceWith(tag)})
-  addWindow(old.src)
- }else{tag.textContent=old.textContent;old.replaceWith(tag)}
+  if(old.type==='kim-module')tag.type='module'
+  if(old.src){
+   tag.src=old.src
+   await new Promise(resolve=>{tag.onload=resolve;tag.onerror=()=>{warn('Falha ao carregar o catálogo. Atualize a página.');resolve()};old.replaceWith(tag)})
+   addWindow(old.src)
+  }else{tag.textContent=old.textContent;old.replaceWith(tag)}
+ }
+}
+
+const scripts=Array.from(document.querySelectorAll('script[type="kim"],script[type="kim-module"]'))
+const viewer=document.getElementById('viewer-source')
+if(viewer&&document.documentElement.classList.contains('li-explore')){
+ const account=scripts.filter(tag=>tag.src.includes('/community.js'))
+ const deferred=scripts.filter(tag=>!account.includes(tag)&&!tag.src.includes('card-previews.js'))
+ let ready
+ window.kimLoadViewer=()=>ready??=(async()=>{
+  viewer.replaceWith(viewer.content)
+  await activate(deferred)
+ })()
+ await activate(account)
+}else{
+ if(viewer)viewer.replaceWith(viewer.content)
+ await activate(scripts)
 }
