@@ -19,7 +19,7 @@
 <h1>Recursos para criar<br>no Roblox Studio.</h1><p>Explore modelos 3D, roupas, interfaces e efeitos visuais para seus projetos no Roblox Studio e no Blender.</p>
 <form id="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" placeholder="Buscar por nome, habilidade ou ID" aria-label="Pesquisar no catálogo" autocomplete="off"><button>Explorar　→</button></form>
 <div id="results" hidden></div>
-<div class="quick">Experimente <a href="vfx/#1">Rasengan</a><a href="bonecos/#120">Sukuna</a><a href="bonecos/#197">Solo Hunter</a></div>
+<div class="quick"><a href="bonecos/?pack=ascendia">Ascendia Online <strong style="color:#ffcf56">NOVO</strong></a> Experimente <a href="vfx/#1">Rasengan</a><a href="bonecos/#120">Sukuna</a><a href="bonecos/#197">Solo Hunter</a></div>
 <a class="free-roblox" href="https://nextz0123.github.io/kim-roblox-gratis/" target="_blank" rel="noopener noreferrer" aria-label="Assets gratuitos para Roblox (abre em nova aba)">
 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M5 0 24 5 19 24 0 19ZM10 8.5 8.5 14 14 15.5 15.5 10Z"/></svg>
 Assets gratuitos para Roblox
@@ -56,6 +56,10 @@ Assets gratuitos para Roblox
     dir, id, label, terms: [label, ...(tags || [])].map(normalize)
   }));
 
+  fetch('ascendia/items.json').then(r=>r.json()).then(list=>{
+    for(const x of list) entries.push({dir:x.k,id:x.id,asc:true,label:x.n+' · Ascendia Online',terms:[x.n,x.c,'Ascendia Online',x.n.replaceAll(' ','')].map(normalize)})
+    if(query.value)updateResults()
+  }).catch(()=>{})
   function updateResults() {
     const term = normalize(query.value);
     results.replaceChildren();
@@ -63,13 +67,19 @@ Assets gratuitos para Roblox
     if (!term) return;
 
     const matches = document.createDocumentFragment();
-    for (const { dir, id, label, terms } of entries) {
+    for (const { dir, id, label, terms, asc } of entries) {
       if (String(id) !== term && !terms.some(text => text.includes(term))) continue;
       const link = document.createElement('a');
-      link.href = dir + '/#' + id;
+      link.href = asc ? dir+'/?pack=ascendia&asc='+id : dir + '/#' + id;
       link.textContent = label;
       const meta = document.createElement('small');
       meta.textContent = dir.toUpperCase() + ' · #' + id;
+      if(asc){
+        const badge=document.createElement('strong')
+        badge.textContent='NOVO'
+        badge.style.cssText='font-size:10px;color:#221500;background:#ffcf56;border-radius:5px;padding:3px 6px;margin-left:8px'
+        link.append(badge)
+      }
       link.append(meta);
       matches.append(link);
       if (matches.childElementCount === 40) break;

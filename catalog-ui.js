@@ -15,18 +15,19 @@
  modal.addEventListener('cancel',e=>{e.preventDefault();shut()})
  modal.addEventListener('click',e=>{if(e.target===modal)shut()})
  const {showcase,allows,root,names}=window.kimAccount
- const kind=location.pathname.split('/').filter(Boolean).pop()
+ const kind=location.pathname.replace(/index[.]html$/,'').split('/').filter(Boolean).pop()
  const filter=document.createElement('select')
  filter.className='pack-filter';filter.ariaLabel='Filtrar por acesso'
  filter.add(new Option('Todos os itens',''))
  const releases=[["ramen", "Hanabira · Ramen", "3D", 8], ["crimson", "Crimson · Slash", "VFX", 10], ["shinobi", "Shinobi · Personagens", "3D", 10], ["movimentos", "Shinobi · Animações", "3D", 16], ["mapa", "Mini Skies · Cenário", "3D", 36], ["voo", "Mini Skies · Aeronaves", "3D", 105], ["fx-lighting", "Shindo · Lighting", "VFX", 34], ["fx-replicatedstorage", "Shindo · ReplicatedStorage", "VFX", 2312], ["fx-startergui", "Shindo · StarterGui", "VFX", 4], ["fx-starterplayer", "Shindo · StarterPlayer", "VFX", 688], ["fx-workspace", "Shindo · Workspace", "VFX", 164], ["vfx", "Efeitos de cena", "VFX", 587], ["raios", "Texturas de raios", "VFX", 4]].filter(x=>kind==='vfx'&&x[2]==='VFX')
- if(releases.length||kind==='bonecos')filter.add(new Option('NEW · Novidades','new'))
+ filter.add(new Option('NEW · Novidades','new'))
+ filter.add(new Option('Ascendia Online · NOVO','ascendia'))
  filter.add(new Option('Disponíveis para mim','mine'))
  filter.add(new Option('Gratuitos','free'))
  for(const [key,name] of Object.entries({...names,full:'Acervo completo'})){
   if(Object.keys(showcase).some(id=>id.startsWith(kind+'-')&&showcase[id].pack===key))filter.add(new Option(name,key))
  }
- filter.value=new URLSearchParams(location.search).get('pack')||''
+ filter.value=new URLSearchParams(window.ascQuery||location.search).get('pack')||''
  const search=document.querySelector('#q,#find')
  const fields=kind==='vfx'
   ? ['.categories','.filters']
@@ -48,7 +49,7 @@
   details.append(summary,options)
   search.before(toolbar)
   toolbar.append(search,details)
-  if(filter.value)details.open=true
+  if(filter.value&&filter.value!=='ascendia')details.open=true
   details.addEventListener('keydown',event=>{
    if(event.key==='Escape'&&details.open){details.open=false;summary.focus()}
   })
@@ -71,8 +72,18 @@
   dialog.onclose=()=>{dialog.remove();history.replaceState(null,'',location.pathname+location.search)}
   document.body.append(dialog);dialog.showModal()
  }
+ const renderAscendia=window.setupAscendia?.({grid,filter,search,kind,root,refresh:update})||(()=>0)
  function update(){
   grid.replaceChildren()
+  if(filter.value==='ascendia'){
+   if(!renderAscendia()){
+    grid.append(elEmpty())
+    const count=document.querySelector('#count')
+    if(count)count.textContent='0'
+   }
+   return
+  }
+  function elEmpty(){const p=document.createElement('p');p.className='empty-cards';p.textContent='Nenhum resultado no Ascendia Online.';return p}
   if(kind==='bonecos'&&['','free','mine','new'].includes(filter.value)){
    const query=(search?.value||'').trim().toLowerCase()
    for(const [key,title] of Object.entries(window.kimRamen||{})){
@@ -97,6 +108,7 @@
    }
    const count=document.querySelector('#count')
    if(count)count.textContent=grid.children.length+' packs novos'
+   renderAscendia()
    if(!grid.children.length)grid.textContent='Nenhum pack novo com esse nome.'
    return
   }
@@ -139,6 +151,7 @@
   }
   const count=document.querySelector('#count')
   if(count)count.textContent=grid.children.length+' / '+Object.keys(showcase).filter(id=>id.startsWith(kind+'-')).length
+  renderAscendia()
   if(!grid.children.length){const p=document.createElement('p');p.className='empty-cards';p.textContent='Nenhum resultado. Ajuste a busca ou os filtros.';grid.append(p)}
  }
  let scheduled=false
