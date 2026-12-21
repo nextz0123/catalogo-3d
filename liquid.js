@@ -150,45 +150,9 @@ if(!home&&(!labels[route]||root.classList.contains('li-classic'))){
  })
 }
 async function run(){
- const [catalog,asc,library]=await Promise.all(['showcase.json','ascendia/items.json','library.json'].map(p=>fetch(href(p)).then(r=>r.json())))
- const lookup=new Map(library.map(x=>[x.id,x]))
- const all=[]
- function classify(kind,c,a,n,asc){
-  if(kind==='bonecos'){
-   if(!asc&&a&&!['Sem identificação','Cenário e testes'].includes(a))return ['Personagens',a]
-   if(['Animais','Montarias','Companheiros','Monstros e chefes'].includes(c))return ['Criaturas',c]
-   if(c.startsWith('Natureza'))return ['Natureza',c.split('/')[1]]
-   if(c.startsWith('Cenários')||c==='Mapa e NPCs')return ['Cenários',c.split('/')[1]||c]
-   if(c.includes('efeitos')||c==='VFX')return ['Malhas de efeitos',/sword|blade|arrow|slash|dagger|weapon/i.test(n)?'Armas e cortes':/fire|flame|burn|lava|water|ice|snow|storm|wind|lightning/i.test(n)?'Elementos':/aura|magic|spell|rune|energy/i.test(n)?'Auras e magia':'Outras malhas']
-   if(c==='Personagens'||c==='Skinned')return ['Personagens',asc?'Ascendia Online':'Outros personagens']
-   return ['Objetos e acessórios',c.split('/').pop()]
-  }
-  if(kind==='armas')return [/espada|foice|machado|adaga|kunai/i.test(c)?'Lâminas':/arco|proj|shuriken/i.test(c)?'À distância':/lança|cajado|martelo/i.test(c)?'Hastes e impacto':'Outras armas',c==='Outras armas'?(asc?'Ascendia Online':'Coleção Kim'):c]
-  if(kind==='roupas')return [/armadura|conjunto/i.test(c)?'Conjuntos':/capas|cabeça|cinto|acess|pescoço|escudo/i.test(c)?'Acessórios':'Peças de roupa',c==='Conjuntos'?(a||'Outros conjuntos'):c]
-  if(c.startsWith('Integrados/'))return ['Efeitos de modelos',c.split('/')[1]]
-  if(c.includes('/'))return c.split('/').slice(0,2)
-  if(/aura|energia|poder/i.test(c))return ['Energia',c]
-  if(/arma|combate|habilidade|movimento|projéteis/i.test(c))return ['Combate',c]
-  if(/ambiente|natureza|fogo|vento|água/i.test(c))return ['Natureza',c]
-  return [asc?'Técnicas especiais':'Outros efeitos',c||'Diversos']
- }
- for(const [id,x] of Object.entries(catalog)){
-  const [kind,num]=id.split('-')
-  if(!labels[kind])continue
-  const l=lookup.get(id),stub=x.stub||{}
-  const c=(kind==='vfx'?stub.tags?.[0]:stub.category)||l?.k?.[0]||stub.cat||'Outros'
-  const img=kind+'/'+(['bonecos','roupas'].includes(kind)?'Visualizador/':'previews/')+num+(kind==='vfx'?'-poster':'')+'.webp'
-  all.push({id,kind,n:x.n,source:x.a||'Kim Library',pack:x.pack,img,path:classify(kind,c,x.a,x.n,false),tags:[c,...(stub.tags||[])]})
- }
- for(const x of asc){
-  const pic=x.pics?.[0]
-  all.push({id:'asc-'+x.id,kind:x.k,n:x.n,pack:'free',source:'Ascendia Online',new:true,asc:x.id,model:x.model,pic,
-   img:x.model?'ascendia/thumb/'+x.id+'.webp':pic?'ascendia/img/'+pic[0]+'.webp':'',path:classify(x.k,x.c,'',x.n,true),tags:[x.c]})
- }
- const ramen=await fetch(href('ramen-data.js')).then(r=>r.text())
- for(const [key,n] of Object.entries(JSON.parse(ramen.slice(ramen.indexOf('{'),ramen.lastIndexOf('}')+1)))){
-  all.push({id:'ramen-'+key,kind:'bonecos',n,ramen:key,img:'bonecos/ramen/'+key+'.webp',source:'Hanabira',pack:'free',new:true,path:['Objetos e acessórios','Ramen'],tags:[]})
- }
+ const data=await fetch(href('catalog-index/'+(route||'home')+'.json?v=1')).then(r=>r.json())
+ const all=data.items,asc=data.details
+ if(!home)
  for(const x of all)x.key=clean([x.n,x.id,x.source,...x.tags,...x.path].join(' '))
  const hub=make('div','li-hub');hub.id='li-hub'
  const main=$('#viewer-source')||$('main')
@@ -214,28 +178,39 @@ async function run(){
   }
   img.style.scale=crops.get(key)
  }
- const picture=x=>{
+ const picture=(x,defer=false)=>{
   if(!x.img)return make('span','li-placeholder','◇')
   if(!x.model&&x.pic?.[1]>1){
    const f=make('span','li-sheet'),[id,n,fps]=x.pic
-   f.style.backgroundImage='url("'+href(x.img)+'")'
+   f.dataset.src=href(x.img)
    f.style.backgroundSize=n*100+'%'
    const arr=Array.from({length:n*n},(_,i)=>({backgroundPosition:(i%n)*100/(n-1)+'% '+Math.floor(i/n)*100/(n-1)+'%',easing:'steps(1,end)'}))
    arr.push(arr[0])
    f._play=()=>f.animate(arr,{duration:1000*n*n/fps,iterations:Infinity})
    return f
   }
-  const i=make('img');i.alt='';if(x.kind==='armas'&&new URL(href(x.img)).origin===location.origin)i.onload=()=>trimWeapon(i);i.src=href(x.img);i.loading='lazy';i.decoding='async'
+  const i=make('img');i.alt='';if(x.kind==='armas'&&new URL(href(x.img)).origin===location.origin)i.onload=()=>trimWeapon(i);i.decoding='async';if(defer)i.dataset.file=href(x.img);else{i.loading='lazy';i.src=href(x.img)}
   i.onerror=()=>i.replaceWith(make('span','li-placeholder','◇'))
   return i
  }
  const carousel=new Map()
  const observer=new IntersectionObserver(list=>{for(const r of list){
+  if(r.isIntersecting&&r.target.dataset.src){
+   r.target.style.backgroundImage='url("'+r.target.dataset.src+'")'
+   delete r.target.dataset.src
+  }
   r.target.classList.toggle('in-view',r.isIntersecting)
   if(r.isIntersecting&&!pause&&r.target._play&&!r.target.getAnimations().length)r.target._play()
   for(const a of r.target.getAnimations())if(r.target._play){if(!pause&&r.isIntersecting)a.play();else a.pause()}
  }})
- function watch(){observer.disconnect();hub.querySelectorAll('.li-card,.li-sheet').forEach(e=>observer.observe(e))}
+ const near=new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries)if(isIntersecting&&target.dataset.file){
+   target.src=target.dataset.file
+   delete target.dataset.file
+   near.unobserve(target)
+  }
+ },{rootMargin:'320px 0px'})
+ function watch(){near.disconnect();hub.querySelectorAll('img[data-file]').forEach(i=>near.observe(i));observer.disconnect();hub.querySelectorAll('.li-card,.li-sheet').forEach(e=>observer.observe(e))}
  function trio(parent,items){
   const seen=new Set(),unique=items.filter(x=>x.img&&!seen.has(x.img)&&seen.add(x.img))
   const sorted=unique.slice().sort((a,b)=>rank(a)-rank(b))
@@ -326,7 +301,7 @@ async function run(){
  function reset(){limit=24;query='';choice='all';paint();window.scrollTo(0,0)}
  addEventListener('popstate',()=>{state=new URLSearchParams(location.search);reset()})
  const allowed=x=>x.pack==='free'||(!x.ramen&&!x.asc&&window.kimAccount?.allows(x.id))
- let pendingItem
+ let openAsc, pendingItem
  async function view(x){
   if(x.ramen)return
   pendingItem?.remove()
@@ -336,11 +311,15 @@ async function run(){
   const trigger=document.activeElement
   const timer=setTimeout(()=>{if(status===pendingItem)trigger?.closest('.li-product')?.append(status)},250)
   try{
-   if(!window.kimLoadViewer)await import(href('start.js?v=52'))
-   await window.kimLoadViewer()
-   if(x.asc)await window.kimAscReady
+   if(x.asc){
+    if(!window.setupAscendia)await import(href('ascendia/catalog.js?v=5'))
+    openAsc??=window.setupAscendia({kind:route,root:scriptRoot})
+   }else{
+    if(!window.kimLoadViewer)await import(href('start.js?v=52'))
+    await window.kimLoadViewer()
+   }
    if(status!==pendingItem||!trigger.isConnected)return
-   if(x.asc)window.kimAscOpen(x.asc)
+   if(x.asc)openAsc(asc.find(item=>item.id===x.asc))
    else if(!window.kimOpenItem(x.id))throw Error('Item indisponível')
    status.remove()
   }catch(error){
@@ -355,7 +334,16 @@ async function run(){
   const card=make('div','li-product')
   const b=button('',()=>view(x),'li-open'),art=make('span','li-art')
   if(x.ramen)b.dataset.ramen=x.ramen
-  art.append(picture(x))
+  if(x.asc&&x.model&&!navigator.connection?.saveData){
+   const prepare=()=>{
+    if(!document.querySelector('link[data-orbit]')){
+     const hint=make('link');hint.rel='modulepreload';hint.href=href('ascendia/orbit.js');hint.dataset.orbit='1';document.head.append(hint)
+     const meta=make('link');meta.rel='preload';meta.href=href('ascendia/models.json');meta.as='fetch';meta.crossOrigin='anonymous';document.head.append(meta)
+    }
+   }
+   b.addEventListener('pointerenter',prepare,{once:true});b.addEventListener('focus',prepare,{once:true})
+  }
+  art.append(picture(x,true))
   const meta=make('small','',[...new Set([x.source,x.path[1]])].join('  ·  '))
   b.append(art,meta,make('strong','',x.n),make('span','li-action',allowed(x)?(x.model?'Girar em 3D  ↗':'Ver recurso  ↗'):'Ver pack  ↗'))
   if(x.new)b.append(make('span','li-new','NOVO'))

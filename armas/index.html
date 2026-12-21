@@ -1,4 +1,9 @@
 <!doctype html><html lang="pt-BR"><head>
+<link rel="preload" as="style" href="../prism/system.css">
+<link rel="preload" as="fetch" crossorigin href="../catalog-index/armas.json?v=1">
+<link rel="modulepreload" href="../supabase32.js">
+<link rel="preload" as="fetch" crossorigin href="../community.json">
+
 <meta charset="utf-8">
 <link rel="preload" href="../prism/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <script>window.kimArrival=location.href
@@ -7,7 +12,7 @@
  const classic=(location.hash&&!params.has('grupo'))||['pack','asc','cat','sub','id','lista'].some(key=>params.has(key))
  document.documentElement.classList.add(classic?'li-classic':'li-explore')
 }</script>
-<script type="module" src="../liquid.js?v=4"></script>
+<script type="module" src="../liquid.js?v=6"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="alternate" type="application/json" href="../vault/index.json" title="Kim Library Vault">
 <title>Armas 3D · Kim Library</title>
@@ -35,8 +40,8 @@
 <script type="kim" src="catalog.js?v=27"></script>
 <script type="kim" src="app.js?v=51"></script>
 <script type="kim" src="../motion.js?v=gold18"></script>
-<script type="kim" src="../ascendia/catalog.js?v=4"></script>
-<script type="kim" src="../catalog-ui.js?v=67"></script>
+<script defer src="../ascendia/catalog.js?v=5"></script>
+<script type="kim" src="../catalog-ui.js?v=68"></script>
 <script type="kim-module" src="../library.js?v=52"></script>
 <script type="kim-module" src="../community.js?v=60"></script>
 <script type="module" src="../start.js?v=52"></script>

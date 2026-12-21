@@ -25,6 +25,7 @@ function frame(t){
 }
 requestAnimationFrame(frame)
 async function download(slug){
+ if(!window.kimAccount)await import('../start.js?v=52')
  const a=window.kimAccount
  if(!a?.signedIn){say('Entre com Discord e solicite a liberação deste Vault ao administrador.');$('login').focus();return}
  try{
@@ -42,18 +43,19 @@ for(const [i,k] of ['vfx','models','skills'].entries()){
  el(b,'strong',types[k]+' ↗');el(b,'span',['Partículas, energia e impactos','Armas, criaturas e objetos','Sequências de combate'][i])
  btn(p,'Baixar originais · ZIP',()=>download(k))
 }
-await import('../start.js?v=52')
+import('../start.js?v=52').then(()=>{
 if(window.kimAccount?.role==='admin')for(const slug of ['models','skills','vfx']){
  const input=el($('notice'),'input');input.type='file';input.accept='.zip';input.hidden=true
  btn($('notice'),'Enviar '+slug,()=>input.click())
  input.onchange=async()=>{const f=input.files[0];if(!f||f.name!==slug+'.zip'||!confirm('Enviar '+f.name+' para o armazenamento privado?'))return
  const r=new FileReader();r.onload=async()=>{const {error}=await window.kimAccount.client.rpc('kim_vault_admin',{action:'upload',slug,archive:r.result.split(',')[1]});alert(error?'Falha ao enviar':'Pacote atualizado')};r.readAsDataURL(f)}
 }
+})
 function picture(p,a){
  if(!a.img){el(p,'p','Ficha do catálogo ↗');return}
  if(a.pic?.[1]>1){const s=el(p,'span','','sheet'),[,n,f]=a.pic;s.style.backgroundImage='url("'+a.img+'")';s.style.backgroundSize=n*100+'%'
  if(!document.documentElement.classList.contains('li-paused'))s.animate(Array.from({length:n*n},(_,j)=>({backgroundPosition:j%n*100/(n-1)+'% '+Math.floor(j/n)*100/(n-1)+'%',easing:'steps(1)'})),{duration:n*n*1000/(f||12),iterations:Infinity})
- }else{const i=el(p,'img');i.loading='lazy';i.src=a.img;i.alt=a.name;i.onerror=()=>i.replaceWith('Imagem indisponível')}
+ }else{const i=el(p,'img');i.loading='lazy';i.decoding='async';i.src=a.img;i.alt=a.name;i.onerror=()=>i.replaceWith('Imagem indisponível')}
 }
 function filters(){
  for(const [s,t,key] of [[cat,'Categorias','cat'],[format,'Formatos','format']]){

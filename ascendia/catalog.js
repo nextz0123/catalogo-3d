@@ -8,9 +8,9 @@ window.setupAscendia = function ({grid,filter,search,kind,root,refresh}) {
  const category = node('select','','asc-category')
  category.ariaLabel='Categoria do Ascendia Online'
  category.add(new Option('Ascendia · Todas as categorias',''))
- filter.after(category)
+ filter?.after(category)
  const more=node('div','','asc-more')
- grid.after(more)
+ grid?.after(more)
  const dialog=node('dialog','','asc-dialog')
  document.body.append(dialog)
  const badge=()=>node('span','NOVO','asc-new')
@@ -134,6 +134,7 @@ window.setupAscendia = function ({grid,filter,search,kind,root,refresh}) {
   }
   return matches.length
  }
+ if(!grid)return open
  category.onchange=()=>{if(category.value)filter.value='ascendia';refresh()}
  search?.addEventListener('input',refresh)
  window.kimAscReady=fetch(url('items.json')).then(r=>r.json()).then(data=>{

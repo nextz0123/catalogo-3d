@@ -73,7 +73,7 @@
   dialog.onclose=()=>{dialog.remove();history.replaceState(null,'',location.pathname+location.search)}
   document.body.append(dialog);dialog.showModal()
  }
- const renderAscendia=window.setupAscendia?.({grid,filter,search,kind,root,refresh:update})||(()=>0)
+ const renderAscendia=classic&&window.setupAscendia?.({grid,filter,search,kind,root,refresh:update})||(()=>0)
  if(!classic){
   window.kimOpenItem=id=>{
    const target=Array.from(source.children).find(b=>b.tagName==='BUTTON'&&kind+'-'+b.dataset.id===id)

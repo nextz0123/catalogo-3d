@@ -1,4 +1,9 @@
 <!doctype html><html lang="pt"><head>
+<link rel="preload" as="style" href="../prism/system.css">
+<link rel="preload" as="fetch" crossorigin href="../catalog-index/bonecos.json?v=1">
+<link rel="modulepreload" href="../supabase32.js">
+<link rel="preload" as="fetch" crossorigin href="../community.json">
+
 <meta charset="utf-8">
 <link rel="preload" href="../prism/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <script>window.kimArrival=location.href
@@ -7,7 +12,7 @@
  const classic=(location.hash&&!params.has('grupo'))||['pack','asc','cat','sub','id','lista'].some(key=>params.has(key))
  document.documentElement.classList.add(classic?'li-classic':'li-explore')
 }</script>
-<script type="module" src="../liquid.js?v=4"></script>
+<script type="module" src="../liquid.js?v=6"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <link rel="icon" href="../favicon.ico?v=kimk23" sizes="any">
@@ -75,7 +80,20 @@ button,select,input,a{border-radius:6px}aside{background:#15171d}aside>section{p
 
 <script type="kim">window.clothing=0</script>
 <script defer src="../ramen-data.js"></script>
-<script type="module" src="../ramen-view.js"></script>
+<script type="module">
+if(document.documentElement.classList.contains('li-classic'))import('../ramen-view.js')
+else {
+ const loadRamen=async e=>{
+  const card=e.target.closest('button[data-ramen]')
+  if(!card)return
+  e.stopImmediatePropagation()
+  await import('../ramen-view.js')
+  document.removeEventListener('click',loadRamen,true)
+  if(card.isConnected&&!document.querySelector('dialog[open]'))card.click()
+ }
+ document.addEventListener('click',loadRamen,true)
+}
+</script>
 <div class="ed-wait" role="status" aria-label="Carregando biblioteca"></div>
 <template id="viewer-source">
 <main><aside><section><div class="row"><h2>Modelos 3D</h2><span id="count"></span></div><select id="piece" aria-label="Tipo de modelo"><option value="">Personagens</option><option value="cabelos">Cabelos</option><option value="roupas">Roupas</option><option value="faces">Faces</option><option value="acessorios">Acessórios</option><option value="capas">Capas</option></select><input id="q" placeholder="Anime, personagem, peça ou ID" aria-label="Pesquisar"><select id="anime" aria-label="Filtrar por anime"><option value="">Todos os animes</option></select><select id="filter" aria-label="Filtrar categoria"><option value="">Todas as categorias</option></select><label><input id="complete" type="checkbox">Ocultar prévias incompletas</label></section><div id="list"></div></aside>
@@ -98,8 +116,8 @@ button,select,input,a{border-radius:6px}aside{background:#15171d}aside>section{p
 <script type="kim" src="../bonecos/Visualizador/app.js?v=51"></script>
 
 <script type="kim" src="../motion.js?v=gold18"></script>
-<script type="kim" src="../ascendia/catalog.js?v=4"></script>
-<script type="kim" src="../catalog-ui.js?v=67"></script>
+<script defer src="../ascendia/catalog.js?v=5"></script>
+<script type="kim" src="../catalog-ui.js?v=68"></script>
 <footer class="site-footer"><span>Feito por <strong>Kim</strong></span><a class="vault-footer-link" href="../ai/">Vault para IAs ↗</a></footer>
 <script type="kim-module" src="../library.js?v=52"></script>
 <script type="kim-module" src="../community.js?v=60"></script>
